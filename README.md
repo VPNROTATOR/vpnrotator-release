@@ -43,7 +43,7 @@
 
 ## Screenshots
 
-(<img width="1600" height="1100" alt="Brassiana_VPN_Rotator_System_Final" src="https://github.com/user-attachments/assets/80c0b753-e8d1-4f7f-bcb6-7ce1d9c2c0ba" />
+<img width="1600" height="1100" alt="Brassiana_VPN_Rotator_System_Final" src="https://github.com/user-attachments/assets/80c0b753-e8d1-4f7f-bcb6-7ce1d9c2c0ba" />
 <img width="667" height="841" alt="Képernyőkép 2026-12-03 100409" src="https://github.com/user-attachments/assets/50898c84-983a-4b8a-88a5-153e665a06fb" />
 <img width="618" height="467" alt="Képernyőkép 2026-12-03 100426" src="https://github.com/user-attachments/assets/78a9f22b-9dd6-45a1-a329-2e013508727e" />
 <img width="355" height="185" alt="Képernyőkép 2026-12-03 100527" src="https://github.com/user-attachments/assets/d08ada06-b7db-4c8c-b347-a0ac40b35353" />
