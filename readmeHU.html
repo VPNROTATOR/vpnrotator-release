@@ -1,0 +1,391 @@
+﻿<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <title>BASSIANA-VPN-ROTATOR - Fontos Tudnivalók</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; max-width: 840px; margin: 30px auto; padding: 20px; background-color: #faf9f8; }
+        h1 { color: #0078d4; border-bottom: 2px solid #0078d4; padding-bottom: 10px; margin-bottom: 20px; }
+        h2 { color: #2b579a; margin-top: 25px; }
+        
+        /* Felső BASSIANA Banner */
+        .hero-banner {
+            background: linear-gradient(110deg, #07120c 0%, #0d261a 55%, #16593b 100%);
+            border-radius: 8px;
+            padding: 28px 30px;
+            margin-bottom: 24px;
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            gap: 28px;
+            box-shadow: 0 4px 14px rgba(0,0,0,0.18);
+            border: 1px solid #1e6b47;
+            overflow: hidden;
+        }
+        .hero-logo {
+            flex-shrink: 0;
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            background: radial-gradient(circle, #388e3c 0%, #1b5e20 100%);
+            border: 4px solid #c5a832;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 54px;
+            font-weight: bold;
+            font-family: Georgia, serif;
+            color: #d4b942;
+            box-shadow: 0 0 0 8px rgba(197, 168, 50, 0.12), 0 0 0 18px rgba(46, 204, 113, 0.08);
+        }
+        .hero-content h1 { border: none; padding: 0; margin: 0 0 2px 0; color: #ffffff; font-size: 1.75em; letter-spacing: 1px; }
+        .hero-subtitle { color: #d4b942; font-size: 1.15em; font-weight: bold; letter-spacing: 1.5px; margin-bottom: 6px; }
+        .hero-tagline { color: #2ecc71; font-size: 0.8em; font-weight: bold; letter-spacing: 1.2px; margin-bottom: 14px; }
+        .hero-badges { display: flex; flex-wrap: wrap; gap: 10px; }
+        .hero-badge { border: 1px solid #c5a832; background: rgba(197, 168, 50, 0.12); color: #f1e08a; padding: 5px 12px; font-size: 0.75em; font-weight: bold; letter-spacing: 0.8px; border-radius: 3px; }
+        .hero-badge.teal { border-color: #2ecc71; background: rgba(46, 204, 113, 0.14); color: #7bed9f; }
+
+        /* Tálcamotor bemutató doboz */
+        .engine-box { background-color: #eef7f4; border-left: 5px solid #107c41; padding: 15px; margin: 20px 0; border-radius: 4px; }
+
+        /* Fejlesztés alatt címke */
+        .badge-dev { display: inline-block; background-color: #fff3cd; color: #b75c00; border: 1px solid #f5b041; font-weight: bold; font-size: 0.78em; padding: 1px 7px; border-radius: 4px; margin-left: 5px; text-transform: uppercase; vertical-align: middle; }
+
+        .alert { background-color: #fde7e9; border-left: 5px solid #d83b01; padding: 15px; margin: 20px 0; border-radius: 4px; }
+        .tray-box { background-color: #e3f2fd; border-left: 5px solid #0288d1; padding: 15px; margin: 20px 0; border-radius: 4px; }
+        .floating-box { background-color: #eef7f4; border-left: 5px solid #107c41; padding: 15px; margin: 20px 0; border-radius: 4px; }
+        .warning-webrtc { background-color: #fff8e1; border-left: 5px solid #ffb300; padding: 15px; margin: 20px 0; border-radius: 4px; }
+        .email-config { background-color: #f3effa; border-left: 5px solid #7a24db; padding: 15px; margin: 20px 0; border-radius: 4px; }
+        .check-leak { background-color: #f3f2f1; border-left: 5px solid #0078d4; padding: 15px; margin: 20px 0; border-radius: 4px; }
+        .card { background-color: #fff; padding: 20px; border-radius: 6px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); border: 1px solid #edebe9; }
+        ol, ul { padding-left: 20px; }
+        li { margin-bottom: 8px; }
+        code { background-color: #f3f2f1; padding: 2px 6px; border-radius: 4px; font-family: Consolas, monospace; font-size: 0.9em; }
+        a { color: #005a9e; font-weight: bold; text-decoration: none; }
+        a:hover { text-decoration: underline; color: #0078d4; }
+    </style>
+</head>
+<body><div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;background:#fff;padding:12px 16px;border-radius:10px;border:1px solid #cbd5e1;margin-bottom:18px;box-shadow:0 2px 8px rgba(0,0,0,.06);"><div><a style="text-decoration:none;padding:6px 12px;border-radius:6px;font-weight:bold;font-size:13px;background:#16593b;color:#fff;" href="readmeHU.html">🇭🇺 Magyar</a> <a style="text-decoration:none;padding:6px 12px;border-radius:6px;font-weight:bold;font-size:13px;background:#f1f5f9;color:#1e293b;" href="readmeEN-US.html">🇬🇧 English</a> </div></div>
+
+    <!-- LEGFELSŐ BASSIANA BANNER -->
+    <div class="hero-banner">
+        <div class="hero-logo">B</div>
+        <div class="hero-content">
+            <h1>BASSIANA-VPN-ROTATOR</h1>
+            <div class="hero-subtitle">SYSTEM</div>
+            <div class="hero-tagline">AUTOMATED WIREGUARD &amp; WARP TUNNELS &bull; ZERO BLOAT &bull; TRAY ENGINE</div>
+            <div class="hero-badges">
+                <span class="hero-badge">AUTO IP ROTATION</span>
+                <span class="hero-badge">BANKING MODE</span>
+                <span class="hero-badge teal">WARP FAILOVER</span>
+            </div>
+        </div>
+    </div>
+
+    <h1>Köszönjük, hogy a Bassiana-VPN-Rotator Rendszert választotta!</h1>
+    <p>A szoftver telepítés után <strong>10 napos teljes értékű próbaidővel (Trial)</strong> használható, amelyet követően érvényes szériakulccsal aktiválható a korlátlan működés.</div>
+
+    <!-- MI A PROGRAM? (TÁLCAMOTOR) -->
+    <div class="engine-box">
+        <strong style="color: #107c41; text-transform: uppercase;">MI EZ A PROGRAM? – KÖNNYŰSÚLYÚ WINDOWS TÁLCAMOTOR (TRAY ENGINE):</strong><br>
+        A <strong>Bassiana-VPN-Rotator</strong> egy erőforrás-kímélő, háttérben futó Windows <strong>tálcamotor</strong>, amely felesleges, memóriazabáló ablakok nélkül (<em>Zero Bloat</em>) automatizálja a WireGuard és a Cloudflare WARP titkosított alagutak kezelését:
+        <ul style="margin-top: 8px; margin-bottom: 0;">
+            <li><strong>Automatikus IP-rotáció:</strong> Az Ön által megadott időzítéssel (1–1440 perc között) cseréli a szervereket és a külső IP-címet.</li>
+            <li><strong>Bankolás mód (Rotáció szüneteltetése):</strong> Egy kattintással megállíthatja a szerverváltást (15, 30, 60 percre vagy 2 órára) úgy, hogy a VPN-védelem mindvégig aktív marad.</li>
+            <li><strong>Azonnali WARP átváltás (Failover):</strong> Kézi beavatkozással bármikor fix Cloudflare WARP alagútra válthat.</li>
+            <li><strong>Modern megjelenés &amp; 15 nyelv:</strong> Beépített <strong>Sötét mód (Dark Mode)</strong> és 15 választható kezelőfelületi nyelv.</li>
+            <li><strong>Automatikus szerver-pihentetés (Cooldown):</strong> Ha egy szerver átmenetileg nem elérhető, a motor automatikusan áthelyezi a konfigurációs (<code>.conf</code>) fájlt a <code>C:\VPN\Cooldown</code> mappába, majd <strong>12 óra elteltével</strong> (vagy ha elfogy minden aktív szerver, <strong>azonnal</strong>) visszatölti a körforgásba.</li>
+        </ul>
+    </div>
+    
+    <div class="alert">
+        <strong style="color: #d83b01;">FONTOS TÁJÉKOZTATÁS (A hálózat érvényessége):</strong> 
+        Maga a VPN Rotator program <u>soha nem jár le</u>, korlátlan ideig használhatja! Azonban a hálózati szolgáltatók biztonsági szabályzata miatt a letöltött és legenerált VPN konfigurációs (<code>.conf</code>) fájlok maximum 15 hónapig/1 évig érvényesek. 1 év letelte után a szoftver nem romlik el, csupán a konfigurációs fájlokat kell újra letöltenie/generálnia a folyamatos működéshez. A telepítő csomag 1-1 darab azonnal működő bemutató fájlt tartalmaz. A valódi, változatos IP-rotáláshoz javasolt legalább <strong>15 darab WireGuard</strong> és <strong>2 darab WARP</strong> fájlt elhelyezni a <code>C:\VPN</code> mappában ! 1 darab WARP1 fájlnak kötelező a megnevezése, mer nem fog kapcsolódni ! 
+    </div>
+    <div class="tray-box">
+        <h3 style="color: #005a9e; margin-top: 0; font-size: 16px; text-transform: uppercase;">
+            TÁLCAIKON (SYSTEM TRAY) FUNKCIÓK ÉS ÁLLAPOTJELZÉS:
+        </h3>
+        <p style="margin-bottom: 14px; line-height: 1.5;">
+            Telepítés és indítás után a program ikonja megjelenik a Windows tálcáján, az óra mellett (ha nem látszik, kattintson a felfelé mutató kis nyílra a rejtett ikonoknál). A tálcaikon színe és formája azonnal mutatja az aktuális védelmi állapotot:
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: stretch; margin-bottom: 16px;">
+            <div style="flex: 1; min-width: 190px; background: #fff; border: 1px solid #cce3de; border-radius: 6px; padding: 10px;">
+                <div style="background: #107c41; color: #fff; padding: 7px; border-radius: 4px; text-align: center; font-size: 13px; margin-bottom: 6px;">
+                    <strong>VÉDETT (WireGuard - Auto)</strong><br><span style="font-size: 11px;">IP: 45.82.64.228 (NL) <span style="display:inline-block;width:7px;height:7px;background:#7dff9b;border:1px solid #fff;border-radius:50%;vertical-align:middle;"></span><br><span style="font-size:12px;opacity:0.95;">Következő váltás: 09:09 perc</span></span>
+                </div>
+                <div style="font-size: 12.5px;">🟢 <strong>Zöld pajzs pipa:</strong> Automatikus WireGuard rotáció aktív, a kapcsolat védett.</div>
+            </div>
+            <div style="flex: 1; min-width: 190px; background: #fff; border: 1px solid #cce3de; border-radius: 6px; padding: 10px;">
+                <div style="background: #107c41; color: #fff; padding: 7px; border-radius: 4px; text-align: center; font-size: 13px; margin-bottom: 6px;">
+                    <strong>VÉDETT (WARP - Kézi)</strong><br><span style="font-size: 11px;">IP: 104.xxx.xxx.103 (US)</span>
+                </div>
+                <div style="font-size: 12.5px;">🔄 <strong>Kék-narancs pajzs:</strong> Fix Cloudflare WARP alagútra váltott kézi üzemmód.</div>
+            </div>
+            <div style="flex: 1; min-width: 190px; background: #fff; border: 1px solid #f1c0c0; border-radius: 6px; padding: 10px;">
+                <div style="background: #c50f1f; color: #fff; padding: 7px; border-radius: 4px; text-align: center; font-size: 13px; margin-bottom: 6px;">
+                    <strong>VPN ROTÁCIÓ LEÁLLT</strong><br><span style="font-size: 11px;">Valós IP: 88.xxx.xxx.x (EN)</span>
+                </div>
+                <div style="font-size: 12.5px;">🔴 <strong>Piros ikon:</strong> Figyelmeztetés! A rotáció leállt, a valódi IP-cím látható.</div>
+            </div>
+        </div>
+
+        <ul style="margin: 0 0 18px 0; padding-left: 20px; line-height: 1.5; font-size: 13.5px;">
+            <li style="margin-bottom: 6px;"><strong>Állapot ellenőrzése (Egér rámutatás):</strong> Az ikon fölé húzva az egeret színes buborékban megjelenik az aktuális mód, az IP-cím, az országkód és a <strong>következő váltásig hátralévő idő</strong>. A buborékra <strong>kattintva az IP-cím azonnal a vágólapra másolódik</strong>.</li>
+            <li><strong>Gyorsmenü (Jobb kattintás a tálcaikonon):</strong> A helyi menüből az összes vezérlési funkció azonnal elérhető:
+                <ul style="margin-top: 6px; line-height: 1.6;">
+                    <li><strong>Rotáció szüneteltetése (IP megtartása):</strong> Azonnali kézi szüneteltetés az aktuális IP-cím megtartásához.</li>
+                    <li><strong>Azonnali frissítés – IP is:</strong> Azonnal lekérdezi a jelenlegi külső IP-címet, országkódot és az alagút állapotát.</li>
+                    <li><strong>Következő WireGuard szerver most:</strong> Megszakítja a várakozást, és azonnal egy új, véletlenszerű WireGuard szerverre vált.</li>
+                    <li><strong>Konkrét szerver kiválasztása (Manuális választás):</strong> Országzászlókkal ellátott almenüben kinyitja a <code>C:\VPN</code> mappában található összes elérhető <code>.conf</code> szerverprofil listáját (pl. Holland, Lengyel, Norvég, Román, Svájc, USA, Japán), így egyetlen kattintással pontosan a kívánt országra kapcsolódhat.</li>
+                    <li><strong>Rotáció szüneteltetése (Bankolás)...:</strong> Grafikus ablakban időzített szünetet (<strong>15 perc, 30 perc, 60 perc vagy 2 óra</strong>) állít be az automatikus szerverváltásra, miközben az aktív VPN-kapcsolat megszakítás nélkül élve marad. Ideális online bankoláshoz, vásárláshoz vagy videóhívásokhoz (a szünet bármikor feloldható a <em>„Szünet feloldása most”</em> gombbal).</li>
+                    <li><strong>Átváltás WARP-ra (WireGuard KI) / Vissza WireGuardra:</strong> Egy kattintással átkapcsol a fix Cloudflare WARP alagút és az automatikus WireGuard rotáció között.</li>
+                    <li><strong>VPN kivételek (Weboldalak)...</strong> <span class="badge-dev">🚧 Fejlesztés alatt</span>: Ezzel a funkcióval a jövőben megadhat majd olyan weboldalakat, amelyek megkerülik a VPN-t (Split Tunneling). <em>(A menüpont jelenleg még aktív fejlesztés alatt áll.)</em></li>
+                    <li><strong>Naplófájl megnyitása – LOG:</strong> Megnyitja a részletes működési naplót az események és váltások ellenőrzéséhez.</li>
+                    <li><strong>Config mappa megnyitása (C:\VPN):</strong> Közvetlenül megnyitja a program mappáját, ahová új <code>.conf</code> szerverfájlokat másolhat be.</li>
+                    <li><strong>E-mail riasztás beállítása:</strong> Grafikus ablakban konfigurálható a Gmail-alapú értesítés váratlan leállás vagy szerverhiba esetére.</li>
+                    <li><strong>Rotáció idejének beállítása...:</strong> Egyedi szerverváltási időközt állíthat be <strong>1 és 1440 perc</strong> (24 óra) között.</li>
+                    <li><strong>IP &amp; WebRTC szivárgásteszt:</strong> Megnyitja a böngészőben a független szivárgás-ellenőrző oldalt a védelem azonnali teszteléséhez.</li>
+                    <li><strong>Súgó &amp; Útmutató / Névjegy &amp; Regisztráció:</strong> Megnyitja ezt a dokumentációt, illetve a 10 napos próbaidő állapotát és a szériakulcsos aktiváló ablakot.</li>
+                    <li><strong>Indítás a Windows-zal &amp; Sötét mód:</strong> Ki- vagy bekapcsolja az automatikus rendszerindítást, illetve a modern Sötét mód (Dark Mode) témát.</li>
+                    <li><strong>Nyelv (Language):</strong> Újraindítás nélkül vált a <strong>15 támogatott nyelv</strong> (Magyar, English, Deutsch, Español, Русский, Français, Italiano, Polski, Română, Português, Türkçe, Čeština, Slovenčina, Hrvatski, Srpski) között.</li>
+                </ul>
+            </li>
+        </ul>
+
+        <!-- TELJES SÖTÉT MÓDÚ MENÜRENDSZER (CSÖKKENŐ LÉPCSŐS SORRENDBEN) -->
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-end; gap: 14px; margin-top: 16px; font-family: 'Segoe UI', sans-serif; font-size: 12px;">
+            
+                        <!-- 1. LEGMAGASABB: Főmenü (Megújult dizájn) -->
+            <div style="width: 265px; background: #202124; color: #e8eaed; border: 1px solid #3c4043; border-radius: 6px; padding: 0 0 6px 0; box-shadow: 0 4px 12px rgba(0,0,0,0.35); overflow: hidden;">
+                <div style="background: #146c38; color: #ffd166; font-weight: bold; text-align: center; padding: 6px 10px; letter-spacing: 0.5px; font-size: 11.5px;">BASSIANA VPN ROTATOR</div>
+                <div style="padding: 5px 12px; font-weight: bold;">Rotáció szüneteltetése - IP cím megtartása</div>
+                <div style="padding: 4px 12px;">Azonnali frissítés - IP is</div>
+                <div style="padding: 4px 12px;">Következő WireGuard szerver most</div>
+                <div style="padding: 5px 12px; background: #1e466e; color: #fff; font-weight: bold; display: flex; justify-content: space-between;"><span>Konkrét szerver kiválasztása</span><span>▸</span></div>
+                <div style="padding: 5px 12px; display: flex; justify-content: space-between;"><span>Kedvenc országok (CH, NL, NO, PL)</span><span>▸</span></div>
+                <div style="padding: 5px 12px; font-weight: bold; display: flex; justify-content: space-between; align-items: center;"><span>Rotáció szüneteltetése - Bankolás</span><span style="background: #188741; color: #fff; border-radius: 50%; width: 18px; height: 18px; display: inline-flex; align-items: center; justify-content: center; font-size: 10px;">🛡</span></div>
+                <div style="padding: 6px 12px; background: linear-gradient(115deg, #104e8b 0%, #104e8b 54%, #e6edf3 54.4%, #e6edf3 55%, #d96b00 55.4%, #d96b00 100%); color: #fff; font-weight: bold; display: flex; justify-content: space-between; align-items: center;"><span>Átváltás WARP-ra - WireGuard KI</span><span style="background: #f6821f; border: 1px solid #fff; border-radius: 50%; width: 16px; height: 16px; display: inline-flex; align-items: center; justify-content: center; font-size: 10px;">⚡</span></div>
+                <div style="border-top: 1px solid #3c4043; margin: 4px 0;"></div>
+                <div style="padding: 4px 12px;">Naplófájl megnyitása - LOG</div>
+                <div style="padding: 5px 12px; background: #1e466e; color: #fff; font-weight: bold;">Config mappa megnyitása C:\VPN</div>
+                <div style="padding: 4px 12px; display: flex; justify-content: space-between;"><span>E-mail riasztás beállítása</span><span>▸</span></div>
+                <div style="padding: 4px 12px;">Rotáció idejének beállítása...</div>
+                <div style="padding: 5px 12px; background: #1e466e; color: #fff; font-weight: bold; display: flex; justify-content: space-between;"><span>Adatforgalom-korlát</span><span>▸</span></div>
+                <div style="padding: 4px 12px;">IP &amp; WebRTC szivárgásteszt</div>
+                <div style="padding: 4px 12px;">Súgó &amp; Útmutató megnyitása</div>
+                <div style="padding: 5px 12px; background: #1e466e; color: #fff; font-weight: bold;">Névjegy &amp; Regisztráció</div>
+                <div style="border-top: 1px solid #3c4043; margin: 4px 0;"></div>
+                <div style="padding: 4px 12px;">[✓] Sötét mód</div>
+                <div style="padding: 5px 12px; background: #c50f1f; color: #fff; font-weight: bold; display: flex; justify-content: space-between; align-items: center;"><span>Nyelv (Language)</span><span>🇭🇺 🇬🇧 🇩🇪 ▸</span></div>
+                <div style="padding: 6px 12px; background: #188741; color: #fff; font-weight: bold; margin-top: 2px;">Kilépés</div>
+            </div>
+
+            <!-- 2. KÖZEPES MAGASSÁGÚ: Kiugró Nyelvválasztás (15 nyelv) -->
+            <div style="width: 155px; background: #202124; color: #e8eaed; border: 1px solid #3c4043; border-radius: 6px; padding: 6px 0; box-shadow: 0 4px 12px rgba(0,0,0,0.3); font-size: 11.5px;">
+                <div style="padding: 3px 10px; background: #2b593f; font-weight: bold;">🇭🇺 Magyar &#10003;</div>
+                <div style="padding: 3px 10px;">🇬🇧 English</div>
+                <div style="padding: 3px 10px;">🇩🇪 Deutsch</div>
+                <div style="padding: 3px 10px;">🇪🇸 Español</div>
+                <div style="padding: 3px 10px;">🇷🇺 Русский</div>
+                <div style="padding: 3px 10px;">🇫🇷 Français</div>
+                <div style="padding: 3px 10px;">🇮🇹 Italiano</div>
+                <div style="padding: 3px 10px;">🇵🇱 Polski</div>
+                <div style="padding: 3px 10px;">🇷🇴 Română</div>
+                <div style="padding: 3px 10px;">🇵🇹 Português</div>
+                <div style="padding: 3px 10px;">🇹🇷 Türkçe</div>
+                <div style="padding: 3px 10px;">🇨🇿 Čeština</div>
+                <div style="padding: 3px 10px;">🇸🇰 Slovenčina</div>
+                <div style="padding: 3px 10px;">🇭🇷 Hrvatski</div>
+                <div style="padding: 3px 10px;">🇷🇸 Srpski</div>
+            </div>
+
+            <!-- 3. LEGALACSONYABB: Kiugró Ország/Szerver választás -->
+            <div style="width: 150px; background: #202124; color: #e8eaed; border: 1px solid #3c4043; border-radius: 6px; padding: 6px 0; box-shadow: 0 4px 12px rgba(0,0,0,0.3); font-size: 11.5px;">
+                <div style="padding: 3px 10px;">🇳🇱 HollandFREE1</div>
+                <div style="padding: 3px 10px;">🇳🇱 HollandFREE12</div>
+                <div style="padding: 3px 10px;">🇳🇱 HollandFREE50</div>
+                <div style="padding: 3px 10px;">🇵🇱 LengyelFREE1</div>
+                <div style="padding: 3px 10px;">🇳🇴 NorvegFREE2</div>
+                <div style="padding: 3px 10px;">🇷🇴 RomanFREE5</div>
+                <div style="padding: 3px 10px; background: #2b593f; font-weight: bold;">🇨🇭 SvajcFREE9 &#10003;</div>
+                <div style="padding: 3px 10px;">🇨🇦 wg-CA-FREE-30</div>
+                <div style="padding: 3px 10px;">🇯🇵 wg-JP-FREE-28</div>
+                <div style="padding: 3px 10px;">🇺🇸 wg-US-FREE-27</div>
+            </div>
+
+        </div>
+    </div>
+    <!-- KÜLÖN BLOKK: LEBEGŐ VEZÉRLŐABLAKOK (BANKOLÁS ÉS IDŐZÍTÉS) -->
+    <div class="floating-box">
+        <h3 style="color: #107c41; margin-top: 0; font-size: 16px; text-transform: uppercase;">
+            LEBEGŐ VEZÉRLŐABLAKOK (BANKOLÁS ÉS IDŐZÍTÉS):
+        </h3>
+        <p style="margin-bottom: 14px; font-size: 13.5px;">
+            A tálcamenüből megnyitható gyorsbeállító ablakokkal fájlok szerkesztése nélkül szabályozhatja a szüneteltetést és a szerverváltás gyakoriságát:
+        </div>
+
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 22px; align-items: center; margin-bottom: 14px; font-family: 'Segoe UI', sans-serif;">
+            
+            <!-- Bankolás lebegő ablak -->
+            <div style="width: 330px; background: #202124; color: #fff; border: 1px solid #3c4043; border-radius: 6px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.25); font-size: 12.5px;">
+                <div style="background: #107c41; padding: 7px 12px; font-weight: bold; display: flex; justify-content: space-between;">
+                    <span>Rotáció szüneteltetése (Bankolás)</span><span style="background: #c50f1f; padding: 0 6px; border-radius: 2px;">X</span>
+                </div>
+                <div style="padding: 12px;">
+                    <div style="margin-bottom: 10px; font-weight: bold; font-size: 12px;">Válaszd ki, mennyi ideig ne váltson szervert a program (A jelenlegi VPN kapcsolat aktív marad):</div>
+                    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; text-align: center; font-weight: bold;">
+                        <div style="background: #107c41; border: 1px solid #2ecc71; padding: 6px; border-radius: 3px;">15 perc</div>
+                        <div style="background: #107c41; border: 1px solid #2ecc71; padding: 6px; border-radius: 3px;">30 perc</div>
+                        <div style="background: #107c41; border: 1px solid #2ecc71; padding: 6px; border-radius: 3px;">60 perc</div>
+                    </div>
+                    <div style="display: grid; grid-template-columns: 1fr 2fr; gap: 6px; text-align: center; font-weight: bold; margin-top: 6px;">
+                        <div style="background: #107c41; border: 1px solid #2ecc71; padding: 6px; border-radius: 3px;">2 óra</div>
+                        <div style="background: #c26d00; border: 1px solid #f39c12; padding: 6px; border-radius: 3px; color: #111;">Szünet feloldása most</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Időzítés lebegő ablak -->
+            <div style="width: 265px; background: #202124; color: #fff; border: 1px solid #3c4043; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.25); font-size: 12.5px;">
+                <div style="background: #f3f2f1; color: #111; padding: 6px 12px; font-weight: bold; display: flex; justify-content: space-between;">
+                    <span>Rotáció időzítése (perc)</span><span>&#10005;</span>
+                </div>
+                <div style="padding: 14px;">
+                    <div style="margin-bottom: 8px; font-size: 12px;">Szerverváltás ideje (1 - 1440 perc):</div>
+                    <div style="display: flex; gap: 8px;">
+                        <div style="background: #111; border: 1px solid #555; padding: 4px 10px; width: 70px;">120</div>
+                        <div style="background: #2d2d2d; border: 1px solid #555; padding: 4px 16px; font-weight: bold; text-align: center; flex: 1;">Mentés</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <ul style="margin: 0; padding-left: 20px; font-size: 13.5px;">
+            <li><strong>Rotáció szüneteltetése (Bankolás):</strong> A zöld gombokkal azonnali időzített szünetet indíthat (az aktuális IP-cím megmarad), a narancssárga <em>„Szünet feloldása most”</em> gombbal pedig bármikor visszakapcsolhatja az automatikus váltást.</li>
+            <li><strong>Rotáció időzítése (perc):</strong> Adja meg percben, milyen gyakran váltson szervert a program (pl. <code>120</code> = 2 óránként), majd kattintson a <strong>Mentés</strong> gombra.</li>
+        </ul>
+    </div>
+
+    <div class="warning-webrtc">
+        <strong style="color: #b78103;">TOVÁBBI SZÜKSÉGES BIZTONSÁGI BEÁLLÍTÁS – WebRTC Szivárgás elleni védelem:</strong><br>
+        Hiába fut a háttérben a VPN rotáció, a modern böngészők egy beépített technológia (WebRTC) miatt a háttérben <strong>elárulhatják az Ön valódi, eredeti IP-címét</strong> az adatgyűjtő oldalaknak! (Pl. YouTube és más videómegosztó oldalak)
+        <br><br>
+        A teljes névtelenséghez és a profilozók félretájékoztatáshoz <strong>erősen ajánlott</strong> telepíteni a <strong>WebRTC Control</strong> nevű ingyenes kiegészítőt a böngészőjébe, amely egyetlen kattintással lezárja ezt a biztonsági rést:
+        <ul>
+            <li><a href="https://google.com" target="_blank">Google Chrome / Edge / Opera / Brave kiegészítő letöltése</a></li>
+            <li><a href="https://mozilla.org" target="_blank">Mozilla Firefox kiegészítő letöltése</a></li>
+        </ul>
+        <em>Telepítés után győződjön meg róla, hogy a bővítmény ikonja kékre/aktívra váltott, így a szivárgás teljesen megszűnik!</em>
+    </div>
+
+    <div class="email-config">
+        <strong style="color: #7a24db;">PROFI RENDSZERÉRTESÍTÉSEK – E-mail riasztás (Opcionális):</strong><br>
+        A szoftver tartalmaz egy beépített automata e-mail modult. Ha szeretne azonnali figyelmeztetést kapni arról, ha a számítógépet leállították, ha egy VPN szerver megszakadt, vagy ha a gép váratlan leállás után újraindult, egyszerűen beállíthat egy Gmail értesítőt.
+        <br><br>
+        <strong>Beállítás lépésről lépésre (fájlok szerkesztése nélkül):</strong>
+        <ol style="margin-top: 8px; margin-bottom: 12px;">
+            <li>Kattintson <strong>jobb egérgombbal</strong> a Windows tálcán lévő <strong>Bassiana (B)</strong> ikonra, és válassza az <strong>„E-mail riasztás beállítása”</strong> menüpontot.</li>
+            <li>Adja meg a <strong>Küldő Gmail címét</strong>, az <strong>Értesítendő címet</strong> és a <strong>Gmail felhasználónevét</strong>.</li>
+            <li>Az <strong>Alkalmazásjelszó</strong> mezőbe írja be a Google-fiókjában (<em>Biztonság &rarr; Kétlépcsős azonosítás &rarr; Alkalmazásjelszavak</em>) generált 16 karakteres kódot. <strong style="color: #d83b01;">Fontos:</strong> Nem a sima Gmail belépési jelszót kell megadni! A szóközöket a program automatikusan törli, és csillagozva védi a jelszót (a <em>„Jelszó megjelenítése”</em> pipával ellenőrizheti).</li>
+            <li>Opcionálisan adjon meg egy <strong>Gép jelzést</strong> (pl. <code>Lenovo</code>, <code>Dell</code> vagy <code>PC-1</code>), ha több számítógépen is használja a programot.</li>
+            <li>Kattintson a kék <strong>„Teszt e-mail”</strong> gombra! Ha megérkezett a próbalevél, nyomja meg a zöld <strong>„Mentés”</strong> gombot (az adatok biztonságosan a <code>C:\VPN\config.json</code> fájlba kerülnek).</li>
+        </ol>
+        <em>Tipp: Se a VPN rotációnak, se az asztali tálcaikonnak <strong>nem feltétele ez a beállítás</strong>. Ha üresen hagyod vagy nem nyúlsz hozzá, a szoftvercsomag akkor is 100%-os biztonsággal teszi a dolgát a háttérben!</em>
+    </div>
+
+    <h2>1. WireGuard konfigurációk (.conf) beszerzése</h2>
+<p>A program bármelyik szabványos WireGuard-kompatibilis VPN-szolgáltató (ingyenes vagy előfizetéses/Pro csomag) vagy saját szerver által generált <code>.conf</code> fájlokkal használható:</p>
+<ul>
+    <li>Jelentkezzen be a választott VPN-szolgáltatója fiókjába (vagy saját szerverének kezelőfelületére).</li>
+    <li>Navigáljon a <strong>WireGuard konfiguráció generálás / letöltés</strong> (<em>Manual setup / WireGuard configuration</em>) menüpontra.</li>
+    <li>Válasszon ki tetszőleges országokat és szervereket, majd töltse le a kész <code>.conf</code> fájlokat (a változatos IP-rotáláshoz legalább 10–15 különböző szerverprofil javasolt).</li>
+    <li>Másolja a letöltött <code>.conf</code> fájlokat közvetlenül a <code>C:\VPN</code> mappába.</li>
+</ul>
+    </div>
+
+    <div class="check-leak">
+        <strong style="color: #0078d4;">ELLENŐRIZZE A BIZTONSÁGOT – Szivárgás és IP teszt:</strong><br>
+        Miután elindította a rotációt és bekapcsolta a WebRTC Control kiegészítőt, látogasson el az alábbi független ellenőrző oldalakra. Ha a teszteken sehol nem jelenik meg a saját internetszolgáltatója vagy a valódi IP-címe, a védelem 100%-os:
+        <ul>
+            <li><a href="https://ipleak.net" target="_blank">IPLeak.net – Teljes IP és WebRTC szivárgás ellenőrzés</a></li>
+            <li><a href="https://browserleaks.com" target="_blank">BrowserLeaks.com – Dedikált WebRTC tesztoldal</a></li>
+        </ul>
+    </div>
+
+    <!-- ÚJ BLOKK: ÉLŐ FORGALOMFIGYELŐ ÉS ADATFORGALOM-KORLÁT -->
+    <div class="floating-box">
+        <h3 style="color: #107c41; margin-top: 0; font-size: 16px; text-transform: uppercase;">
+            ADATFORGALOM-KORLÁT ÉS ÉLŐ SEBESSÉGFIGYELÉS (MEGSZAKÍTÁSMENTES LETÖLTÉSEK):
+        </h3>
+        <p style="margin-bottom: 14px; font-size: 13.5px;">
+            A rendszer folyamatosan méri a WireGuard alagúton átmenő élő adatforgalmat. Ha letöltés, feltöltés vagy videóstream közben lejár a rotációs idő, a program <strong>automatikusan elhalasztja a szerverváltást</strong>, amíg a forgalom a beállított küszöbérték alá nem csökken (eközben a tálcaikon is stabilan zöld marad):
+        </div>
+
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 22px; align-items: center; margin-bottom: 10px; font-family: 'Segoe UI', sans-serif;">
+
+            <!-- Kiugró élő forgalomfigyelő almenü -->
+            <div style="width: 230px; background: #202124; color: #e8eaed; border: 1px solid #3c4043; border-radius: 6px; padding: 6px 0; box-shadow: 0 4px 12px rgba(0,0,0,0.28); font-size: 12.5px;">
+                <div style="padding: 5px 12px; color: #6effa0; font-weight: bold;">📶 Élő forgalom: 1 420 KB/s</div>
+                <div style="padding: 4px 12px; color: #dcf5e8; font-weight: bold;">🛡️ Korlát: 500 KB/s</div>
+                <div style="border-top: 1px solid #3c4043; margin: 5px 0;"></div>
+                <div style="padding: 5px 12px; font-weight: bold;">⚙️ Adatforgalom-korlát...</div>
+            </div>
+
+            <!-- Adatforgalom-korlát lebegő ablak -->
+            <div style="width: 390px; background: #202124; color: #fff; border: 2px solid #188741; border-radius: 6px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.28); font-size: 12.5px;">
+                <div style="background: #188741; padding: 7px 12px; font-weight: bold; display: flex; justify-content: space-between;">
+                    <span>Adatforgalom-korlát</span><span style="background: #d71919; padding: 0 7px; border-radius: 2px;">X</span>
+                </div>
+                <div style="padding: 12px;">
+                    <div style="margin-bottom: 10px; font-weight: bold; color: #e8eaed;">☑️ Ne váltson szervert nagy adatforgalom felett</div>
+                    <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 12px;">
+                        <div style="flex: 1; height: 6px; background: #3c4043; border-radius: 3px; position: relative;">
+                            <div style="width: 22%; height: 100%; background: #2ecc71; border-radius: 3px;"></div>
+                        </div>
+                        <div style="background: #111; border: 1px solid #555; padding: 3px 10px; border-radius: 3px; font-weight: bold;">500</div>
+                        <span style="font-weight: bold;">KB/s</span>
+                    </div>
+                    <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; text-align: center; font-weight: bold; font-size: 11.5px;">
+                        <div style="background: #3c444c; padding: 6px; border-radius: 3px;">250 KB/s</div>
+                        <div style="background: #3c444c; padding: 6px; border-radius: 3px;">500 KB/s</div>
+                        <div style="background: #3c444c; padding: 6px; border-radius: 3px;">1 MB/s</div>
+                        <div style="background: #3c444c; padding: 6px; border-radius: 3px;">2.5 MB/s</div>
+                    </div>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; text-align: center; font-weight: bold; margin-top: 10px;">
+                        <div style="background: #188741; padding: 6px; border-radius: 3px;">Mentés</div>
+                        <div style="background: #4b555f; padding: 6px; border-radius: 3px;">Bezárás</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <div class="floating-box"><h3 style="color:#107c41;margin-top:0;font-size:16px;text-transform:uppercase;">ORSZÁGSZŰRÉS, ÉLŐ SZERVER-ÁLLAPOTJELZÉS ÉS EMAIL KAPCSOLÓ:</h3><p style="margin-bottom:12px;font-size:13.5px;"><strong>Univerzális WireGuard kompatibilitás (Free és Pro szolgáltatók):</strong> A rendszer <strong>bármilyen szabványos WireGuard (<code>.conf</code>) konfigurációs fájllal működik</strong> — legyen szó bármilyen ingyenes vagy előfizetéses WireGuard-kompatibilis VPN-szolgáltatóról, vagy saját bérelt VPS szerverről. Akár több szolgáltató fájljait is keverheted a <code>C:\VPN</code> mappában.</div><div style="display:flex;flex-wrap:wrap;justify-content:center;gap:18px;align-items:flex-start;margin:16px 0;font-family:'Segoe UI',sans-serif;"><div style="width:225px;background:#202124;color:#e8eaed;border:1px solid #3c4043;border-radius:6px;padding:6px 0;box-shadow:0 4px 12px rgba(0,0,0,0.28);font-size:12px;"><div style="padding:5px 12px;border-bottom:1px solid #3c4043;color:#9aa0a6;">Minden ország (Szűrés ki)</div><div style="padding:5px 12px;background:#188741;color:#fff;font-weight:bold;display:flex;justify-content:space-between;"><span>🇳🇱 Hollandia (NL)</span><span>✔</span></div><div style="padding:5px 12px;display:flex;justify-content:space-between;"><span>🇳🇴 Norvégia (NO)</span><span>✔</span></div><div style="padding:5px 12px;"><span>🇨🇭 Svájc (CH)</span></div><div style="padding:5px 12px;"><span>🇺🇸 Egyesült Államok (US)</span></div></div><div style="width:225px;background:#202124;color:#e8eaed;border:1px solid #3c4043;border-radius:6px;padding:6px 0;box-shadow:0 4px 12px rgba(0,0,0,0.28);font-size:12px;"><div style="padding:5px 12px;display:flex;justify-content:space-between;align-items:center;"><span>🇳🇱 HollandFREE88 ✔</span><span style="color:#2ecc71;font-size:14px;">●</span></div><div style="padding:5px 12px;display:flex;justify-content:space-between;align-items:center;"><span>🇳🇴 wg-NO-FREE-4</span><span style="color:#2ecc71;font-size:14px;">●</span></div><div style="padding:5px 12px;display:flex;justify-content:space-between;align-items:center;"><span>🇺🇸 wg-US-FREE-27</span><span style="color:#f1c40f;font-size:14px;">●</span></div><div style="padding:5px 12px;display:flex;justify-content:space-between;align-items:center;"><span>🇯🇵 wg-JP-FREE-28</span><span style="color:#e74c3c;font-size:14px;">●</span></div></div><div style="width:190px;background:#202124;color:#e8eaed;border:1px solid #3c4043;border-radius:6px;padding:10px;box-shadow:0 4px 12px rgba(0,0,0,0.28);font-size:12px;text-align:center;"><div style="font-weight:bold;margin-bottom:8px;color:#fff;">Email riasztás beállítások</div><div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:6px;font-weight:bold;"><div style="background:#188741;padding:6px;border-radius:4px;color:#fff;">✔ BE</div><div style="background:#c50f1f;padding:6px;border-radius:4px;color:#fff;">KI</div></div><div style="background:#3c4043;padding:6px;border-radius:4px;font-weight:bold;">⚙ SMTP...</div></div></div><ul style="margin:0;padding-left:20px;font-size:13.5px;"><li><strong>Kedvenc országok szűrő:</strong> Pipálj be egy vagy több kívánt országot (pl. <code>NL, NO</code>), így az automatikus rotálás kizárólag ezek szerverei közül választ. A <em>„Minden ország (Szűrés ki)”</em> gombbal bármikor visszaállítható a teljes szerverlista.</li><li><strong>Élő szerver-állapotjelző pöttyök:</strong> A <em>„Konkrét szerver kiválasztása”</em> lista jobb szélén élő jelzés mutatja a szerverek állapotát: <strong style="color:#107c41;">Zöld</strong> (gyors, elérhető), <strong style="color:#b78103;">Sárga</strong> (élő, de magasabb válaszidő, pl. tengerentúli), <strong style="color:#c50f1f;">Piros</strong> (túlterhelt vagy nem válaszol).</li><li><strong>Email riasztás gyors kapcsoló (BE / KI):</strong> Ha otthonról használod a gépet és nincs szükséged értesítésekre, egy kattintással kikapcsolhatod (<strong>KI</strong>). Kikapcsolt állapotban a gép újraindításakor sem indul el az email küldés, amíg vissza nem kapcsolod (<strong>BE</strong>).</li></ul></div>
+    <div style="max-width: 960px; margin: 28px auto 32px auto; padding: 20px 24px; background: #f4faf6; border: 2px solid #188741; border-radius: 8px; box-shadow: 0 3px 10px rgba(0,0,0,0.06); font-family: 'Segoe UI', Tahoma, sans-serif; color: #1b2e24;">
+        <h3 style="margin: 0 0 10px 0; color: #125c32; font-size: 17px; display: flex; align-items: center; gap: 8px;">
+            <span>⚖️</span> <span>Felhasznált nyílt / ingyenes komponensek és Szellemi tulajdon</span>
+        </h3>
+        <p style="margin: 0 0 10px 0; line-height: 1.6; font-size: 14px;">
+            A <strong>Bassiana VPN Rotator</strong> telepítőcsomagja és működése az alábbi ingyenesen elérhető, hivatalos szoftverkomponensek felhasználásával készült:
+        </div>
+        <ul style="margin: 0 0 12px 20px; padding: 0; line-height: 1.7; font-size: 14px;">
+            <li><strong>Inno Setup telepítőrendszer:</strong> <a href="https://jrsoftware.org" target="_blank" rel="noopener noreferrer" style="color: #188741; font-weight: bold; text-decoration: underline;">https://jrsoftware.org</a></li>
+            <li><strong>WireGuard 1.1.1 VPN kliens és alagútkezelő:</strong> <a href="https://wireguard.com" target="_blank" rel="noopener noreferrer" style="color: #188741; font-weight: bold; text-decoration: underline;">https://wireguard.com</a></li>
+        </ul>
+        <div style="margin-top: 14px; padding: 14px 18px; background: linear-gradient(135deg, #132a1e 0%, #1b4332 100%); border-left: 5px solid #2ecc71; border-radius: 6px; color: #f1f8f4; font-size: 14.5px; line-height: 1.65; font-weight: 600; box-shadow: 0 3px 8px rgba(0,0,0,0.14);">🛡️ 
+            Minden további szoftverelem, beleértve a VPN-rotációs motort, az adatforgalom-figyelő és Kill-Switch rendszert, a Windows tálca-alkalmazást, a leállítás-értesítő szolgáltatást, valamint a felületi és licencvédelmi megoldásokat, a fejlesztő <span style="color: #ffd166 !important; font-weight: 800; letter-spacing: 0.4px;">Bassiana-VPN-Software</span> kizárólagos saját szellemi terméke.
+        </div>
+    </div>
+<hr><div style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px;padding:16px;font-size:13px;color:#334155;margin-top:20px;"><p style="margin:0 0 8px 0;"><strong>Szellemi tulajdon és Felelősségkorlátozás (EULA):</strong> A Bassiana VPN Rotator a <strong>BASSIANA-SOFTWARE-SYSTEM</strong> kizárólagos szellemi tulajdona. Minden jog fenntartva. A szoftver jelenlegi állapotában (AS-IS) kerül átadásra. A <strong>BASSIANA-SOFTWARE-SYSTEM</strong> nem vállal semmilyen anyagi vagy jogi felelősséget a szoftver működéséből, hálózati kimaradásból, adatvesztésből, vagy helytelen, szakszerűtlen használatból eredő közvetlen vagy közvetett károkért.</p><p style="margin:0;"><strong>Támogatás és HWID-csere:</strong> A licenc egyetlen számítógép hardverazonosítójához (HWID) kötött. Windows-újratelepítés vagy hardvercsere esetén az eredeti rendelési azonosító és az új HWID megadásával díjmentes cserekulcs igényelhető.</p></div></body>
+</html>
+
+
+
+
+
+
+
+
+
