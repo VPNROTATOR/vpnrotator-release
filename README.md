@@ -1,9 +1,10 @@
-# vpnrotator-release
 # Bassiana VPN Rotator
 
 **Automated, lightweight Windows system tray utility for continuous privacy and dynamic IP management over WireGuard tunnels — complete with Cloudflare WARP fallback.**
 
-[![Download Latest Release](https://shields.io)](../../releases/latest)
+[![Download Latest Release](https://img.shields.io/badge/Download-Latest%20Release%20(v37.2)-brightgreen?style=for-the-badge&logo=windows)](../../releases/latest)
+[![Total Downloads](https://img.shields.io/github/downloads/VPNROTATOR/vpnrotator-release/total?style=for-the-badge&color=blue)](../../releases)
+
 
 ---
 
