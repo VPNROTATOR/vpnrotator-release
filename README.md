@@ -1,1 +1,56 @@
 # vpnrotator-release
+# Bassiana VPN Rotator
+
+**Automated, lightweight Windows system tray utility for continuous privacy and dynamic IP management over WireGuard tunnels — complete with Cloudflare WARP fallback.**
+
+[![Download Latest Release](https://shields.io)](../../releases/latest)
+
+---
+
+## Overview
+
+**Bassiana VPN Rotator** runs quietly in your Windows system tray and automatically rotates your WireGuard VPN connections at customizable intervals. Whether you use **Free** VPN configs, **Pro/Paid** subscriptions, or your own **self-hosted VPS**, it keeps your IP address fresh without interrupting active downloads or sensitive sessions.
+
+---
+
+## Key Features
+
+* **Universal WireGuard Compatibility:** Works with standard `.conf` files from **any VPN provider** (Free tiers, Pro subscriptions, or custom VPS servers).
+* **Automated IP Rotation:** Cycles through your WireGuard configurations (`C:\VPN`) on a custom schedule.
+* **Cloudflare WARP Fallback:** Seamlessly switches to WARP whenever WireGuard is turned off or unavailable, ensuring zero-gap protection.
+* **Smart Traffic-Aware Switching (Traffic Limit):** Monitors real-time bandwidth (`KB/s`) and pauses server rotation during active downloads, streaming, or heavy transfers (adjustable from `250 KB/s` to `2.5 MB/s+`).
+* **Banking Mode (Timed Rotation Pause):** Locks your current IP address for **15 min, 30 min, 60 min, or 2 hours** so online banking, payments, and logins are never interrupted mid-session.
+* **Country Filtering & Favorites:** Restrict automatic rotation to specific countries (e.g., CH, NL, NO, PL, US, JP) or pick any server manually with one click.
+* **Leak Protection & Alerts:** Built-in **IP & WebRTC Leak Test**, live system tray status indicator with countdown timer, detailed logs, and optional **SMTP Email Alerts**.
+* **Dark Mode & 15 Languages:** Full Dark Mode interface localized into **15 languages** (English, Hungarian, German, Spanish, Russian, French, Italian, Polish, Romanian, Portuguese, Turkish, Czech, Slovak, Croatian, and Serbian).
+
+---
+
+## Quick Start
+
+1. **[Download the latest installer](../../releases/latest)** from the **Releases** page.
+2. Place your WireGuard `.conf` files into `C:\VPN` (or click **Open Config Folder** directly from the app menu).
+3. Launch **Bassiana VPN Rotator** from the Windows system tray and configure your preferred rotation interval.
+
+---
+
+## Licensing
+
+* **10-Day Free Trial:** Try all features with no restrictions for 10 days.
+* **Activation:** A license key is required after the trial period (available via Gumroad inside the *About & Registration* window).
+
+---
+
+## Screenshots
+
+*(<img width="1600" height="1100" alt="Brassiana_VPN_Rotator_System_Final" src="https://github.com/user-attachments/assets/80c0b753-e8d1-4f7f-bcb6-7ce1d9c2c0ba" />
+<img width="667" height="841" alt="Képernyőkép 2026-12-03 100409" src="https://github.com/user-attachments/assets/50898c84-983a-4b8a-88a5-153e665a06fb" />
+<img width="618" height="467" alt="Képernyőkép 2026-12-03 100426" src="https://github.com/user-attachments/assets/78a9f22b-9dd6-45a1-a329-2e013508727e" />
+<img width="355" height="185" alt="Képernyőkép 2026-12-03 100527" src="https://github.com/user-attachments/assets/d08ada06-b7db-4c8c-b347-a0ac40b35353" />
+<img width="647" height="792" alt="Képernyőkép 2026-12-03 100548" src="https://github.com/user-attachments/assets/d104ea63-867a-4d03-afdf-a670aa419035" />
+<img width="617" height="210" alt="Képernyőkép 2026-12-03 100617" src="https://github.com/user-attachments/assets/74f46926-bce2-4289-95fd-c1a4cbec2498" />
+<img width="717" height="302" alt="Képernyőkép 2026-12-03 100643" src="https://github.com/user-attachments/assets/d7e6b995-b796-41d2-821e-aa5a85f1b1fd" />
+<img width="392" height="260" alt="Képernyőkép 2026-12-03 100708" src="https://github.com/user-attachments/assets/3a65fbe4-6f0e-485c-8079-e065a0b00fa8" />
+<img width="438" height="252" alt="Képernyőkép 2026-12-03 100808" src="https://github.com/user-attachments/assets/edef68c5-36e4-4df1-995e-105e92566fac" />
+<img width="727" height="166" alt="Képernyőkép 2026-12-03 100830" src="https://github.com/user-attachments/assets/18b07553-49e3-4fc5-b969-eb19a2956651" />
+Húzd ide a képernyőképeket a szövegdobozba!)*
