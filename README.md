@@ -41,7 +41,10 @@
 ## Licensing
 
 * **10-Day Free Trial:** Try all features with no restrictions for 10 days.
-* **Activation:** A license key is required after the trial period (available via Gumroad inside the *About & Registration* window).
+* **HWID-Bound Activation:** After the trial period, a license key is required (available via Gumroad inside the *About & Registration* window). Each license key is bound to a single PC's unique Hardware ID (**HWID**).
+* **Hardware Change / Reinstall:** We understand that PC upgrades and occasional Windows reinstalls happen—free replacement keys are happily provided upon sharing your original order ID and new HWID *(within reasonable limits; frequent or recurring monthly resets cannot be covered)*.
+
+
 
 ---
 
