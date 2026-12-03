@@ -53,4 +53,4 @@
 <img width="392" height="260" alt="Képernyőkép 2026-12-03 100708" src="https://github.com/user-attachments/assets/3a65fbe4-6f0e-485c-8079-e065a0b00fa8" />
 <img width="438" height="252" alt="Képernyőkép 2026-12-03 100808" src="https://github.com/user-attachments/assets/edef68c5-36e4-4df1-995e-105e92566fac" />
 <img width="727" height="166" alt="Képernyőkép 2026-12-03 100830" src="https://github.com/user-attachments/assets/18b07553-49e3-4fc5-b969-eb19a2956651" />
-Húzd ide a képernyőképeket a szövegdobozba!)*
+
