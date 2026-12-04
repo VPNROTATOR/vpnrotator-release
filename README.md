@@ -26,7 +26,7 @@
 * **Smart Traffic-Aware Switching (Traffic Limit):** Monitors real-time bandwidth (`KB/s`) and pauses server rotation during active downloads, streaming, or heavy transfers (adjustable from `250 KB/s` to `2.5 MB/s+`).
 * **Banking Mode (Timed Rotation Pause):** Locks your current IP address for **15 min, 30 min, 60 min, or 2 hours** so online banking, payments, and logins are never interrupted mid-session.
 * **Country Filtering & Favorites:** Restrict automatic rotation to specific countries (e.g., CH, NL, NO, PL, US, JP) or pick any server manually with one click.
-* **Leak Protection & Alerts:** Built-in **IP & WebRTC Leak Test**, live system tray status indicator with countdown timer, detailed logs, and optional **SMTP Email Alerts**.
+* **Leak Check & Alerts:** One-click IP, DNS & WebRTC leak test shortcut (via ipleak.net), live system tray status indicator with countdown timer, detailed logs, and optional SMTP Email Alerts.
 * **Dark Mode & 15 Languages:** Full Dark Mode interface localized into **15 languages** (English, Hungarian, German, Spanish, Russian, French, Italian, Polish, Romanian, Portuguese, Turkish, Czech, Slovak, Croatian, and Serbian).
 
 ---
