@@ -20,7 +20,7 @@
 
 👉 **[Watch Full 7-Minute Demo Video on YouTube](https://www.youtube.com/watch?v=rvjGzi-8P5g)**
 
-
+[![Watch Video Walkthrough on YouTube](https://shields.io)](https://www.youtube.com/watch?v=rvjGzi-8P5g)
 ---
 ## Key Features
 
