@@ -17,8 +17,6 @@
 **Bassiana VPN Rotator** runs quietly in your Windows system tray and automatically rotates your WireGuard VPN connections at customizable intervals. Whether you use **Free** VPN configs, **Pro/Paid** subscriptions, or your own **self-hosted VPS**, it keeps your IP address fresh without interrupting active downloads or sensitive sessions.
 ## Overview
 
-**Bassiana VPN Rotator** runs quietly in your Windows system tray and automatically rotates your WireGuard VPN connections at customizable intervals. Whether you use **Free** VPN configs, **Pro/Paid** subscriptions, or your own **self-hosted VPS**, it keeps your IP address fresh without interrupting active downloads or sensitive sessions.
-
 ### 🎥 Video Walkthrough
 
 [![Auto-Rotate WireGuard IP & Cloudflare WARP Failover on Windows](https://youtube.com)](https://www.youtube.com/watch?v=rvjGzi-8P5g)
