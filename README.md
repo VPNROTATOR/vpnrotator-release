@@ -15,7 +15,6 @@
 ## Overview
 
 **Bassiana VPN Rotator** runs quietly in your Windows system tray and automatically rotates your WireGuard VPN connections at customizable intervals. Whether you use **Free** VPN configs, **Pro/Paid** subscriptions, or your own **self-hosted VPS**, it keeps your IP address fresh without interrupting active downloads or sensitive sessions.
-## Overview
 
 ### 🎥 Video Walkthrough
 
