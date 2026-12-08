@@ -18,7 +18,7 @@
 
 ### 🎥 Video Walkthrough
 
-[![Auto-Rotate WireGuard IP & Cloudflare WARP Failover on Windows](https://youtube.com)](https://www.youtube.com/watch?v=rvjGzi-8P5g)
+[![Watch Video Walkthrough on YouTube](https://shields.io)](https://youtube.com)](https://www.youtube.com/watch?v=rvjGzi-8P5g)
 
 
 
