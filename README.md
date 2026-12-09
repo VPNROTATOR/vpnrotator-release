@@ -4,6 +4,7 @@
 
 [![Download Latest Release](https://img.shields.io/badge/Download-Latest%20Release%20(v37.2)-brightgreen?style=for-the-badge&logo=windows)](../../releases/latest)
 [![Buy Lifetime License](buy_button.png)](https://kotya6.gumroad.com/l/dacvu)
+[![WinGet](https://img.shields.io/winget/v/Bassiana-VPN-Software.BassianaVPNRotator?style=for-the-badge&logo=windows)
 [![Total Downloads](https://img.shields.io/github/downloads/VPNROTATOR/vpnrotator-release/total?style=for-the-badge&color=blue)](../../releases)
 [![User Guide](https://img.shields.io/badge/Read-User%20Guide%20%26%20Help-orange?style=for-the-badge&logo=bookstack)](https://vpnrotator.github.io/vpnrotator-release/readmeEN-US.html)
 
