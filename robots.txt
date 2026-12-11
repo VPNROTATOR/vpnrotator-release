@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vpnrotator.github.io/vpnrotator-release/sitemap.xml
