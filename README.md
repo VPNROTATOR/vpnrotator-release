@@ -18,7 +18,10 @@
 
 The log snippet below demonstrates how **Bassiana VPN Rotator** protects active downloads and automatically recovers from dead VPN tunnels without user intervention:
 
-> **Note:** The `v38.5.0.0` installer is currently undergoing routine Microsoft verification and will be available shortly. In the meantime, the stable `v37.2` release is ready to download above.
+> [!IMPORTANT]
+> **v38.5.0.0 Release Status:** The new installer is currently undergoing routine Microsoft verification and will be available shortly. **In the meantime, please download the stable `v37.2` release using the green button above.**
+
+
 
 
 
