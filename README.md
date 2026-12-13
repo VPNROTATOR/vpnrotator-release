@@ -18,6 +18,10 @@
 
 The log snippet below demonstrates how **Bassiana VPN Rotator** protects active downloads and automatically recovers from dead VPN tunnels without user intervention:
 
+> **Note:** The `v38.5.0.0` installer is currently undergoing routine Microsoft verification and will be available shortly. In the meantime, the stable `v37.2` release is ready to download above.
+
+
+
 ```text
 [2026-12-13 17:41:23] [TRAFFIC GUARD] High bandwidth usage detected (4988 KB/s > 500 KB/s), server switch postponed...
 [2026-12-13 17:41:36] [TRAFFIC GUARD] Traffic dropped below threshold, resuming server rotation...
