@@ -83,3 +83,28 @@
 <img width="438" height="252" alt="Képernyőkép 2026-12-03 100808" src="https://github.com/user-attachments/assets/edef68c5-36e4-4df1-995e-105e92566fac" />
 <img width="727" height="166" alt="Képernyőkép 2026-12-03 100830" src="https://github.com/user-attachments/assets/18b07553-49e3-4fc5-b969-eb19a2956651" />
 <img width="376" height="456" alt="Email Alert Settings AOL" src="email_alert_settings_aol.png" />
+
+### Live Log Example: Smart Traffic Guard & Self-Healing Watchdog in Action
+
+The log snippet below demonstrates how **Bassiana VPN Rotator** protects active downloads and automatically recovers from dead VPN tunnels without user intervention:
+
+```text
+[2026-12-13 17:41:23] [TRAFFIC GUARD] High bandwidth usage detected (4988 KB/s > 500 KB/s), server switch postponed...
+[2026-12-13 17:41:36] [TRAFFIC GUARD] Traffic dropped below threshold, resuming server rotation...
+[2026-12-13 17:41:39] Connecting new tunnel: NL-Server-01
+[2026-12-13 17:41:43] Switch successful: NL-Server-01 | Successful: 8, Failed: 0
+[2026-12-13 17:51:49] Connecting new tunnel: NL-Server-02
+[2026-12-13 17:51:53] Switch successful: NL-Server-02 | Successful: 9, Failed: 0
+[2026-12-13 18:01:59] Connecting new tunnel: NO-Server-01
+[2026-12-13 18:02:03] Switch successful: NO-Server-01 | Successful: 10, Failed: 0
+[2026-12-13 18:02:30] WATCHDOG: No outbound internet access via the VPN tunnel -> Immediate server switch.
+[2026-12-13 18:02:36] Connecting new tunnel: NL-Server-03
+[2026-12-13 18:02:41] Switch successful: NL-Server-03 | Successful: 11, Failed: 0
+[2026-12-13 18:12:47] Connecting new tunnel: NO-Server-02
+[2026-12-13 18:12:51] Switch successful: NO-Server-02 | Successful: 12, Failed: 0
+```
+
+**What happened here?**
+1. **Traffic Guard (`17:41:23`):** Detected a ~5 MB/s transfer and waited 13 seconds until it finished so your download wouldn't break.
+2. **Watchdog Recovery (`18:02:30`):** Although `NO-Server-01` established a WireGuard handshake, it had no outbound internet access. Within **27 seconds**, the Watchdog detected the dead tunnel, flushed it, and switched to `NL-Server-03` with zero failed rotations (`Failed: 0`).
+
