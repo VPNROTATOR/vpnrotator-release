@@ -8,6 +8,14 @@
 [![User Guide](https://img.shields.io/badge/Read-User%20Guide%20%26%20Help-orange?style=for-the-badge&logo=bookstack)](https://vpnrotator.github.io/vpnrotator-release/readmeEN-US.html)
 
 
+### What's New in v38.5.0.0
+
+* **Built-in Email Notifications:** Added support for sending email alerts via all major email providers (including AOL, Mac/iCloud, Comcast, Gmail, Outlook, and custom SMTP servers).
+* **Self-Healing Process Watchdog:** If the main rotation executable is terminated (via Task Manager or due to a system error), the Watchdog automatically restarts it within **5 seconds**. Stopping the Watchdog manually is protected and requires **Administrator privileges**.
+* **Connection & Tunnel Health Monitoring:** The Watchdog continuously monitors server connectivity. If a connection drops, the WireGuard tunnel freezes, or internet access is lost, it detects the issue within **1 minute**, automatically flushes/cleans the stuck tunnel, and switches to the next available server.
+
+
+
 
 
 ---
