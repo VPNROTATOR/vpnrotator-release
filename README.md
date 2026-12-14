@@ -21,6 +21,8 @@ The log snippet below demonstrates how **Bassiana VPN Rotator** protects active 
 > [!IMPORTANT]
 > **v38.5.0.0 Release Status:** The new installer is currently undergoing routine Microsoft verification and will be available shortly. **In the meantime, please download the stable `v37.2` release using the green button above.**
 
+> [!NOTE]
+> **v38.5.0.0 Release Update:** The routine Microsoft verification has been successfully completed. The new installer will be uploaded shortly. Thank you for your patience!
 
 
 
