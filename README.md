@@ -41,7 +41,7 @@ The log snippet below demonstrates how **Bassiana VPN Rotator** protects active 
 
 
 
-
+<img width="376" height="456" alt="Email Alert Settings AOL" src="email_alert_settings_aol.png" />
 ---
 
 ## Overview
