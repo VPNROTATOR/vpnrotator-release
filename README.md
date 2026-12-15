@@ -49,7 +49,6 @@ Older or traditional email providers also work directly with your regular email 
 <pre><code>scoop bucket add bassiana https://github.com/VPNROTATOR/scoop-bassiana
 scoop install bassiana/bassiana-vpn-rotator</code></pre>
 
-```
 
 ## Overview
 
