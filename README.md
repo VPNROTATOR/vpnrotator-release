@@ -45,8 +45,13 @@ The log snippet below demonstrates how **Bassiana VPN Rotator** protects active 
 <h3><strong>It even works with 30-year-old SMTP providers ! It automatically fills in the settings for known SMTP providers.</strong></h3>
 Older or traditional email providers also work directly with your regular email address and login password (no App Password required if your provider supports standard SMTP authentication).
 
-scoop bucket add bassiana [https://github.com/VPNROTATOR/scoop-bassiana/tree/main/bucket]
+### Install via Scoop (Windows)
+
+```powershell
+scoop bucket add bassiana https://github.com
 scoop install bassiana/bassiana-vpn-rotator
+```
+
 
 
 ## Overview
