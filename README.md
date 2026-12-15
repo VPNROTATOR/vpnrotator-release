@@ -90,7 +90,7 @@ Older or traditional email providers also work directly with your regular email 
 * **HWID-Bound Activation:** After the trial period, a license key is required (**[Buy Lifetime License on Official Store](https://kotya6.gumroad.com/l/dacvu)** or via the *About & Registration* window). Each license key is bound to a single PC's unique Hardware ID (**HWID**).
 * **Hardware Change / Reinstall:** We understand that PC upgrades and occasional Windows reinstalls happen—free replacement keys are happily provided upon sharing your original order ID and new HWID *(within reasonable limits; frequent or recurring monthly resets cannot be covered)*.
 
-### 👉 **[Buy Lifetime License on Official Store ()](https://kotya6.gumroad.com/l/dacvu)**
+### 👉 **[Buy Lifetime License on Official Store ](https://kotya6.gumroad.com/l/dacvu)**
 
 
 
