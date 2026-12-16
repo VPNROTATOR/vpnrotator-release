@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
@@ -220,10 +220,10 @@
     <!-- SEPARATE BLOCK: FLOATING CONTROL WINDOWS (BANKING & INTERVAL) -->
     <div class="floating-box">
         <h3 style="color: #107c41; margin-top: 0; font-size: 16px; text-transform: uppercase;">
-            FLOATING CONTROL WINDOWS (MODO BANCARIO &amp; ROTATION INTERVAL):
+            FLOATING CONTROL WINDOWS (BANKING MODE &amp; ROTATION INTERVAL):
         </h3>
         <p style="margin-bottom: 14px; font-size: 13.5px;">
-            Mediante las ventanas emergentes de configuración rápida accesibles desde el menú de la bandeja, puede gestionar las pausas de rotación y la frecuencia de cambio sin necesidad de editar archivos de configuración:
+            Using the quick-setup popup windows accessible from the tray menu, you can manage rotation pauses and switching frequency without ever editing configuration files:
         </p>
 
         <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 22px; align-items: center; margin-bottom: 14px; font-family: 'Segoe UI', sans-serif;">
@@ -231,18 +231,18 @@
             <!-- Banking Floating Window -->
             <div style="width: 330px; background: #202124; color: #fff; border: 1px solid #3c4043; border-radius: 6px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.25); font-size: 12.5px;">
                 <div style="background: #107c41; padding: 7px 12px; font-weight: bold; display: flex; justify-content: space-between;">
-                    <span>Pausar rotación (Modo Bancario)</span><span style="background: #c50f1f; padding: 0 6px; border-radius: 2px;">X</span>
+                    <span>Pause Rotation (Banking Mode)</span><span style="background: #c50f1f; padding: 0 6px; border-radius: 2px;">X</span>
                 </div>
                 <div style="padding: 12px;">
-                    <div style="margin-bottom: 10px; font-weight: bold; font-size: 12px;">Seleccione cuánto tiempo debe pausar el programa el cambio de servidor (su conexión VPN actual permanece activa):</div>
+                    <div style="margin-bottom: 10px; font-weight: bold; font-size: 12px;">Select how long the program should pause server switching (Your current VPN connection remains active):</div>
                     <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; text-align: center; font-weight: bold;">
                         <div style="background: #107c41; border: 1px solid #2ecc71; padding: 6px; border-radius: 3px;">15 min</div>
                         <div style="background: #107c41; border: 1px solid #2ecc71; padding: 6px; border-radius: 3px;">30 min</div>
                         <div style="background: #107c41; border: 1px solid #2ecc71; padding: 6px; border-radius: 3px;">60 min</div>
                     </div>
                     <div style="display: grid; grid-template-columns: 1fr 2fr; gap: 6px; text-align: center; font-weight: bold; margin-top: 6px;">
-                        <div style="background: #107c41; border: 1px solid #2ecc71; padding: 6px; border-radius: 3px;">2 horas</div>
-                        <div style="background: #c26d00; border: 1px solid #f39c12; padding: 6px; border-radius: 3px; color: #111;">Reanudar pausa ahora</div>
+                        <div style="background: #107c41; border: 1px solid #2ecc71; padding: 6px; border-radius: 3px;">2 hours</div>
+                        <div style="background: #c26d00; border: 1px solid #f39c12; padding: 6px; border-radius: 3px; color: #111;">Resume Pause Now</div>
                     </div>
                 </div>
             </div>
@@ -250,13 +250,13 @@
             <!-- Rotation Interval Floating Window -->
             <div style="width: 265px; background: #202124; color: #fff; border: 1px solid #3c4043; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.25); font-size: 12.5px;">
                 <div style="background: #f3f2f1; color: #111; padding: 6px 12px; font-weight: bold; display: flex; justify-content: space-between;">
-                    <span>Intervalo de rotación (minutos)</span><span>&#10005;</span>
+                    <span>Rotation Interval (minutes)</span><span>&#10005;</span>
                 </div>
                 <div style="padding: 14px;">
-                    <div style="margin-bottom: 8px; font-size: 12px;">Intervalo de cambio de servidor (1 - 1440 min):</div>
+                    <div style="margin-bottom: 8px; font-size: 12px;">Server switching interval (1 - 1440 min):</div>
                     <div style="display: flex; gap: 8px;">
                         <div style="background: #111; border: 1px solid #555; padding: 4px 10px; width: 70px;">120</div>
-                        <div style="background: #2d2d2d; border: 1px solid #555; padding: 4px 16px; font-weight: bold; text-align: center; flex: 1;">Guardar</div>
+                        <div style="background: #2d2d2d; border: 1px solid #555; padding: 4px 16px; font-weight: bold; text-align: center; flex: 1;">Save</div>
                     </div>
                 </div>
             </div>
@@ -264,35 +264,35 @@
         </div>
 
         <ul style="margin: 0; padding-left: 20px; font-size: 13.5px;">
-            <li><strong>Pausar rotación (Modo Bancario):</strong> Click any green button to start an instant timed pause (your current IP address is preserved), or click the orange <em>"Reanudar pausa ahora"</em> button anytime to restore automatic rotation.</li>
-            <li><strong>Intervalo de rotación (minutos):</strong> Enter in minutes how often the software should switch servers (e.g., <code>120</code> = every 2 hours), then click <strong>Guardar</strong>.</li>
+            <li><strong>Pause Rotation (Banking Mode):</strong> Click any green button to start an instant timed pause (your current IP address is preserved), or click the orange <em>"Resume Pause Now"</em> button anytime to restore automatic rotation.</li>
+            <li><strong>Rotation Interval (minutes):</strong> Enter in minutes how often the software should switch servers (e.g., <code>120</code> = every 2 hours), then click <strong>Save</strong>.</li>
         </ul>
     </div>
 
     <div class="warning-webrtc">
-        <strong style="color: #b78103;">CONFIGURACIÓN DE SEGURIDAD ADICIONAL REQUERIDA – Protección contra fugas WebRTC:</strong><br>
-        Incluso con la rotación VPN ejecutándose en segundo plano, los navegadores web modernos utilizan una tecnología integrada (WebRTC) que puede <strong>exponer su dirección IP real y original</strong> en segundo plano a sitios web que recopilan datos (p. ej., YouTube y otras plataformas de vídeo).
+        <strong style="color: #b78103;">ADDITIONAL REQUIRED SECURITY SETTING – WebRTC Leak Protection:</strong><br>
+        Even with VPN rotation running in the background, modern web browsers use a built-in technology (WebRTC) that can <strong>expose your real, original IP address</strong> in the background to data-harvesting websites! (e.g., YouTube and other video-sharing platforms)
         <br><br>
-        Para lograr un anonimato completo y evitar la creación de perfiles del navegador, se <strong>recomienda encarecidamente</strong> instalar la extensión gratuita <strong>WebRTC Control</strong> en su navegador, que cierra esta brecha de seguridad con un solo clic:
+        For complete anonymity and to prevent browser profiling, it is <strong>strongly recommended</strong> to install the free <strong>WebRTC Control</strong> extension in your browser, which closes this security loophole with a single click:
         <ul>
-            <li><a href="https://google.com" target="_blank">Descargar extensión para Google Chrome / Edge / Opera / Brave</a></li>
-            <li><a href="https://mozilla.org" target="_blank">Descargar extensión para Mozilla Firefox</a></li>
+            <li><a href="https://google.com" target="_blank">Download extension for Google Chrome / Edge / Opera / Brave</a></li>
+            <li><a href="https://mozilla.org" target="_blank">Download extension for Mozilla Firefox</a></li>
         </ul>
-        <em>Después de la instalación, asegúrese de que el icono de la extensión se vuelva azul/activo para que las fugas de WebRTC queden completamente bloqueadas.</em>
+        <em>After installation, make sure the extension icon turns blue/active so that WebRTC leaks are completely blocked!</em>
     </div>
 
     <div class="email-config">
-        <strong style="color: #7a24db; font-size: 15px;">NOTIFICACIONES PRO DEL SISTEMA – Alertas por correo electrónico multiproveedor (Opcional):</strong><br>
-        El software incluye un módulo SMTP automatizado integrado. Reciba alertas instantáneas cada vez que se apague su PC, se desconecte un servidor VPN o el equipo se reinicie tras un corte de energía inesperado.
+        <strong style="color: #7a24db; font-size: 15px;">PRO SYSTEM NOTIFICATIONS – Multi-Provider E-mail Alerts (Optional):</strong><br>
+        The software includes a built-in automated SMTP e-mail module. Receive instant alerts whenever your PC is shut down, a VPN server disconnects, or the computer restarts after an unexpected power loss.
         <br><br>
-        <strong>Principales proveedores compatibles (detección automática de SMTP y puerto):</strong>
+        <strong>Supported Major Providers (Automatic SMTP &amp; Port Detection):</strong>
         <table style="width: 100%; border-collapse: collapse; margin: 10px 0 14px 0; font-size: 13px; background: #ffffff; border: 1px solid #d2c2eb;">
             <thead>
                 <tr style="background: #16593b; color: #ffffff; text-align: left;">
-                    <th style="padding: 7px 10px;">Proveedor</th>
-                    <th style="padding: 7px 10px;">Dominios compatibles</th>
-                    <th style="padding: 7px 10px;">Servidor SMTP automático</th>
-                    <th style="padding: 7px 10px;">Puerto</th>
+                    <th style="padding: 7px 10px;">Provider</th>
+                    <th style="padding: 7px 10px;">Supported Domains</th>
+                    <th style="padding: 7px 10px;">Auto SMTP Host</th>
+                    <th style="padding: 7px 10px;">Port</th>
                 </tr>
             </thead>
             <tbody>
@@ -302,65 +302,65 @@
                 <tr style="border-bottom: 1px solid #eee; background: #f9fbfa;"><td style="padding: 6px 10px;"><strong>AOL</strong></td><td style="padding: 6px 10px;">@aol.com</td><td style="padding: 6px 10px;"><code>smtp.aol.com</code></td><td style="padding: 6px 10px;">587</td></tr>
                 <tr style="border-bottom: 1px solid #eee;"><td style="padding: 6px 10px;"><strong>Apple</strong></td><td style="padding: 6px 10px;">@icloud.com, @me.com, @mac.com</td><td style="padding: 6px 10px;"><code>smtp.mail.me.com</code></td><td style="padding: 6px 10px;">587</td></tr>
                 <tr style="border-bottom: 1px solid #eee; background: #f9fbfa;"><td style="padding: 6px 10px;"><strong>Comcast</strong></td><td style="padding: 6px 10px;">@comcast.net</td><td style="padding: 6px 10px;"><code>smtp.comcast.net</code></td><td style="padding: 6px 10px;">587</td></tr>
-                <tr><td style="padding: 6px 10px;"><strong>SMTP personalizado</strong></td><td style="padding: 6px 10px;">Cualquier dominio corporativo o privado</td><td style="padding: 6px 10px;"><code>smtp.yourdomain.com</code> (Editable)</td><td style="padding: 6px 10px;">587 / 465</td></tr>
+                <tr><td style="padding: 6px 10px;"><strong>Custom SMTP</strong></td><td style="padding: 6px 10px;">Any corporate or private domain</td><td style="padding: 6px 10px;"><code>smtp.yourdomain.com</code> (Editable)</td><td style="padding: 6px 10px;">587 / 465</td></tr>
             </tbody>
         </table>
-        <strong>Configuración paso a paso (no requiere edición manual de archivos):</strong>
+        <strong>Step-by-step setup (no manual file editing required):</strong>
         <ol style="margin-top: 8px; margin-bottom: 12px;">
-            <li><strong>Haga clic con el botón derecho</strong> en el icono del <strong>Escudo Verde</strong> en la bandeja del sistema de Windows y seleccione <strong>"Configuración de alertas por correo"</strong>.</li>
-            <li>Enter the <strong>Sender E-mail Address</strong> and the <strong>Recipient E-mail Address</strong>. The <strong>SMTP Username</strong>, <strong>SMTP Server</strong>, and <strong>Puerto</strong> are filled automatically (and can be customized anytime, including SSL Port <code>465</code>).</li>
-            <li>En el campo <strong>Contraseña de aplicación</strong>, introduzca la contraseña específica de la aplicación generada en la configuración de seguridad de su cuenta de correo electrónico (obligatoria para Gmail, Yahoo, AOL, Apple iCloud y Microsoft). <strong style="color: #d83b01;">Importante:</strong> ¡No utilice su contraseña habitual de inicio de sesión web! Los espacios se eliminan automáticamente y la contraseña se cifra con Windows DPAPI.</li>
-            <li>Opcionalmente, introduzca un <strong>Identificador de equipo</strong> (p. ej., <code>Lenovo</code>, <code>Dell</code> o <code>PC-1</code>) si ejecuta el software en varios ordenadores.</li>
-            <li>¡Haga clic en el botón azul <strong>"Correo de prueba"</strong>! Una vez que llegue el mensaje de prueba, haga clic en el botón verde <strong>"Guardar"</strong> (la configuración se almacena de forma segura en <code>config.file</code>).</li>
+            <li><strong>Right-click</strong> the <strong>Green Shield</strong> icon in your Windows System Tray and select <strong>"E-mail Alert Settings"</strong>.</li>
+            <li>Enter the <strong>Sender E-mail Address</strong> and the <strong>Recipient E-mail Address</strong>. The <strong>SMTP Username</strong>, <strong>SMTP Server</strong>, and <strong>Port</strong> are filled automatically (and can be customized anytime, including SSL Port <code>465</code>).</li>
+            <li>In the <strong>App Password</strong> field, enter the application-specific password generated in your email account's security settings (required by Gmail, Yahoo, AOL, Apple iCloud, and Microsoft). <strong style="color: #d83b01;">Important:</strong> Do not use your regular web login password! Spaces are removed automatically, and the password is encrypted with Windows DPAPI.</li>
+            <li>Optionally enter a <strong>Machine Identifier</strong> (e.g., <code>Lenovo</code>, <code>Dell</code>, or <code>PC-1</code>) if you run the software on multiple computers.</li>
+            <li>Click the blue <strong>"Test E-mail"</strong> button! Once the test message arrives, click the green <strong>"Save"</strong> button (settings are securely stored in <code>(config.file</code>).</li>
         </ol>
-        <em>Consejo: Ni la rotación VPN ni el icono de la bandeja del escritorio <strong>requieren esta configuración</strong>. Si la deja en blanco, el paquete de software seguirá funcionando en segundo plano con un 100 % de seguridad.</em>
+        <em>Tip: Neither VPN rotation nor the desktop tray icon <strong>requires this setting</strong>. If you leave it blank, the software suite will still operate in the background with 100% security!</em>
     </div>
 
-    <h2>1. Obtención de configuraciones de WireGuard (.conf)</h2>
-<p>El software funciona con archivos de configuración estándar <code>.conf</code> generados por cualquier proveedor VPN compatible con WireGuard (planes gratuitos o de pago/Pro) o por su propio servidor:</p>
+    <h2>1. Obtaining WireGuard Configurations (.conf)</h2>
+<p>The software works with standard <code>.conf</code> configuration files generated by any WireGuard-compatible VPN provider (free or paid/Pro tiers) or your own server:</p>
 <ul>
-    <li>Inicie sesión en el portal de cuentas de su proveedor VPN elegido (o en el panel de su propio servidor WireGuard).</li>
-    <li>Vaya a la sección de descarga de <strong>Configuración de WireGuard / Configuración manual</strong>.</li>
-    <li>Seleccione sus países y servidores preferidos y luego descargue los archivos <code>.conf</code> generados (se recomiendan al menos 10–15 perfiles de servidor diferentes para una rotación de IP diversa).</li>
-    <li>Copie los archivos <code>.conf</code> descargados directamente en la carpeta <code>C:\VPN</code>.</li>
+    <li>Log in to your chosen VPN provider's account portal (or your own WireGuard server dashboard).</li>
+    <li>Navigate to the <strong>WireGuard configuration / Manual setup</strong> download section.</li>
+    <li>Select your preferred countries and servers, then download the generated <code>.conf</code> files (at least 10–15 different server profiles are recommended for diverse IP rotation).</li>
+    <li>Copy the downloaded <code>.conf</code> files directly into the <code>C:\VPN</code> folder.</li>
 </ul>
     </div>
 
     <div class="check-leak">
-        <strong style="color: #0078d4;">VERIFIQUE SU SEGURIDAD – Prueba de IP y fugas:</strong><br>
-        Una vez que haya iniciado la rotación y activado la extensión WebRTC Control, visite los sitios web independientes de prueba que aparecen a continuación. Si ni su proveedor de Internet real ni su dirección IP real aparecen en los resultados, su protección está 100 % activa:
+        <strong style="color: #0078d4;">VERIFY YOUR SECURITY – IP &amp; Leak Test:</strong><br>
+        Once you have started rotation and enabled the WebRTC Control extension, visit the independent testing websites below. If neither your real ISP nor your real IP address appears anywhere in the results, your protection is 100% active:
         <ul>
-            <li><a href="https://ipleak.net" target="_blank">IPLeak.net – Comprobación completa de fugas de IP y WebRTC</a></li>
-            <li><a href="https://browserleaks.com" target="_blank">BrowserLeaks.com – Página dedicada de prueba de WebRTC</a></li>
+            <li><a href="https://ipleak.net" target="_blank">IPLeak.net – Full IP and WebRTC Leak Check</a></li>
+            <li><a href="https://browserleaks.com" target="_blank">BrowserLeaks.com – Dedicated WebRTC Test Page</a></li>
         </ul>
     </div>
 
     <!-- NEW BLOCK: LIVE TRAFFIC MONITOR & TRAFFIC LIMIT -->
     <div class="floating-box">
         <h3 style="color: #107c41; margin-top: 0; font-size: 16px; text-transform: uppercase;">
-            LÍMITE DE TRÁFICO Y MONITOR DE ANCHO DE BANDA EN VIVO (DESCARGAS SIN INTERRUPCIONES):
+            TRAFFIC LIMIT &amp; LIVE BANDWIDTH MONITOR (UNINTERRUPTED DOWNLOADS):
         </h3>
         <p style="margin-bottom: 14px; font-size: 13.5px;">
-            El motor mide continuamente el rendimiento de datos en vivo en el túnel WireGuard. Si el temporizador de rotación expira durante una descarga, subida o transmisión de alta tasa de bits activa, el cambio de servidor se <strong>pospone automáticamente</strong> hasta que el tráfico caiga por debajo del umbral configurado (manteniendo el estado de la bandeja en verde y conservando su IP de servidor activa):
+            The engine continuously measures live data throughput on the WireGuard tunnel. If the rotation timer expires during an active download, upload, or high-bitrate stream, server switching is <strong>automatically deferred</strong> until traffic drops below your configured threshold (while keeping the tray status green and preserving your active server IP):
         </p>
 
         <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 22px; align-items: center; margin-bottom: 10px; font-family: 'Segoe UI', sans-serif;">
 
             <!-- Pop-out live traffic submenu -->
             <div style="width: 230px; background: #202124; color: #e8eaed; border: 1px solid #3c4043; border-radius: 6px; padding: 6px 0; box-shadow: 0 4px 12px rgba(0,0,0,0.28); font-size: 12.5px;">
-                <div style="padding: 5px 12px; color: #6effa0; font-weight: bold;">📶 Tráfico en vivo: 1 420 KB/s</div>
-                <div style="padding: 4px 12px; color: #dcf5e8; font-weight: bold;">🛡️ Límite: 500 KB/s</div>
+                <div style="padding: 5px 12px; color: #6effa0; font-weight: bold;">📶 Live traffic: 1 420 KB/s</div>
+                <div style="padding: 4px 12px; color: #dcf5e8; font-weight: bold;">🛡️ Limit: 500 KB/s</div>
                 <div style="border-top: 1px solid #3c4043; margin: 5px 0;"></div>
-                <div style="padding: 5px 12px; font-weight: bold;">⚙️ Límite de tráfico...</div>
+                <div style="padding: 5px 12px; font-weight: bold;">⚙️ Traffic Limit...</div>
             </div>
 
             <!-- Traffic Limit floating window -->
             <div style="width: 390px; background: #202124; color: #fff; border: 2px solid #188741; border-radius: 6px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.28); font-size: 12.5px;">
                 <div style="background: #188741; padding: 7px 12px; font-weight: bold; display: flex; justify-content: space-between;">
-                    <span>Límite de tráfico</span><span style="background: #d71919; padding: 0 7px; border-radius: 2px;">X</span>
+                    <span>Traffic Limit</span><span style="background: #d71919; padding: 0 7px; border-radius: 2px;">X</span>
                 </div>
                 <div style="padding: 12px;">
-                    <div style="margin-bottom: 10px; font-weight: bold; color: #e8eaed;">☑️ No cambiar de servidor por encima de un tráfico de datos alto</div>
+                    <div style="margin-bottom: 10px; font-weight: bold; color: #e8eaed;">☑️ Do not switch server above high data traffic</div>
                     <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 12px;">
                         <div style="flex: 1; height: 6px; background: #3c4043; border-radius: 3px; position: relative;">
                             <div style="width: 22%; height: 100%; background: #2ecc71; border-radius: 3px;"></div>
@@ -375,15 +375,15 @@
                         <div style="background: #3c444c; padding: 6px; border-radius: 3px;">2.5 MB/s</div>
                     </div>
                     <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; text-align: center; font-weight: bold; margin-top: 10px;">
-                        <div style="background: #188741; padding: 6px; border-radius: 3px;">Guardar</div>
-                        <div style="background: #4b555f; padding: 6px; border-radius: 3px;">Cerrar</div>
+                        <div style="background: #188741; padding: 6px; border-radius: 3px;">Save</div>
+                        <div style="background: #4b555f; padding: 6px; border-radius: 3px;">Close</div>
                     </div>
                 </div>
             </div>
 
         </div>
     </div>
-    <div class="floating-box"><h3 style="color:#107c41;margin-top:0;font-size:16px;text-transform:uppercase;">ENRUTAMIENTO AVANZADO, ESTADO DE SERVIDORES EN VIVO Y NOTIFICACIONES INTELIGENTES:</h3><p style="margin-bottom:12px;font-size:13.5px;"><strong>Compatibilidad universal con WireGuard (proveedores gratuitos y Pro):</strong> El motor funciona con <strong>cualquier archivo de configuración estándar de WireGuard (<code>.conf</code>)</strong>, ya sea de cualquier proveedor VPN gratuito o de pago compatible con WireGuard, o de su propio servidor VPS privado. Incluso puede combinar varios proveedores en <code>C:\VPN</code> para una rotación de IP multirred.</p><div style="display:flex;flex-wrap:wrap;justify-content:center;gap:18px;align-items:flex-start;margin:16px 0;font-family:'Segoe UI',sans-serif;"><div style="width:225px;background:#202124;color:#e8eaed;border:1px solid #3c4043;border-radius:6px;padding:6px 0;box-shadow:0 4px 12px rgba(0,0,0,0.28);font-size:12px;"><div style="padding:5px 12px;border-bottom:1px solid #3c4043;color:#9aa0a6;">Todos los países (Filtro DESACTIVADO)</div><div style="padding:5px 12px;background:#188741;color:#fff;font-weight:bold;display:flex;justify-content:space-between;"><span>🇳🇱 Países Bajos (NL)</span><span>✔</span></div><div style="padding:5px 12px;display:flex;justify-content:space-between;"><span>🇳🇴 Noruega (NO)</span><span>✔</span></div><div style="padding:5px 12px;"><span>🇨🇭 Suiza (CH)</span></div><div style="padding:5px 12px;"><span>🇺🇸 Estados Unidos (US)</span> <a style="text-decoration:none;padding:6px 12px;border-radius:6px;font-weight:bold;font-size:13px;background:#f1f5f9;color:#1e293b;" href="readmeTR.html">🇹🇷 Türkçe</a> <a style="text-decoration:none;padding:6px 12px;border-radius:6px;font-weight:bold;font-size:13px;background:#f1f5f9;color:#1e293b;" href="readmePT.html">🇵🇹 Português</a> <a style="text-decoration:none;padding:6px 12px;border-radius:6px;font-weight:bold;font-size:13px;background:#f1f5f9;color:#1e293b;" href="readmeCS.html">🇨🇿 Čeština</a></div></div><div style="width:225px;background:#202124;color:#e8eaed;border:1px solid #3c4043;border-radius:6px;padding:6px 0;box-shadow:0 4px 12px rgba(0,0,0,0.28);font-size:12px;"><div style="padding:5px 12px;display:flex;justify-content:space-between;align-items:center;"><span>🇳🇱 HollandFREE88 ✔</span><span style="color:#2ecc71;font-size:14px;">●</span></div><div style="padding:5px 12px;display:flex;justify-content:space-between;align-items:center;"><span>🇳🇴 wg-NO-FREE-4</span><span style="color:#2ecc71;font-size:14px;">●</span></div><div style="padding:5px 12px;display:flex;justify-content:space-between;align-items:center;"><span>🇺🇸 wg-US-FREE-27</span><span style="color:#f1c40f;font-size:14px;">●</span></div><div style="padding:5px 12px;display:flex;justify-content:space-between;align-items:center;"><span>🇯🇵 wg-JP-FREE-28</span><span style="color:#e74c3c;font-size:14px;">●</span> <a style="text-decoration:none;padding:6px 12px;border-radius:6px;font-weight:bold;font-size:13px;background:#f1f5f9;color:#1e293b;" href="readmeTR.html">🇹🇷 Türkçe</a> <a style="text-decoration:none;padding:6px 12px;border-radius:6px;font-weight:bold;font-size:13px;background:#f1f5f9;color:#1e293b;" href="readmePT.html">🇵🇹 Português</a> <a style="text-decoration:none;padding:6px 12px;border-radius:6px;font-weight:bold;font-size:13px;background:#f1f5f9;color:#1e293b;" href="readmeCS.html">🇨🇿 Čeština</a></div></div><div style="width:190px;background:#202124;color:#e8eaed;border:1px solid #3c4043;border-radius:6px;padding:10px;box-shadow:0 4px 12px rgba(0,0,0,0.28);font-size:12px;text-align:center;"><div style="font-weight:bold;margin-bottom:8px;color:#fff;">Configuración de alertas por correo</div><div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:6px;font-weight:bold;"><div style="background:#188741;padding:6px;border-radius:4px;color:#fff;">✔ SÍ</div><div style="background:#c50f1f;padding:6px;border-radius:4px;color:#fff;">NO <a style="text-decoration:none;padding:6px 12px;border-radius:6px;font-weight:bold;font-size:13px;background:#f1f5f9;color:#1e293b;" href="readmeTR.html">🇹🇷 Türkçe</a> <a style="text-decoration:none;padding:6px 12px;border-radius:6px;font-weight:bold;font-size:13px;background:#f1f5f9;color:#1e293b;" href="readmePT.html">🇵🇹 Português</a> <a style="text-decoration:none;padding:6px 12px;border-radius:6px;font-weight:bold;font-size:13px;background:#f1f5f9;color:#1e293b;" href="readmeCS.html">🇨🇿 Čeština</a></div></div><div style="background:#3c4043;padding:6px;border-radius:4px;font-weight:bold;">⚙ SMTP... <a style="text-decoration:none;padding:6px 12px;border-radius:6px;font-weight:bold;font-size:13px;background:#f1f5f9;color:#1e293b;" href="readmeTR.html">🇹🇷 Türkçe</a> <a style="text-decoration:none;padding:6px 12px;border-radius:6px;font-weight:bold;font-size:13px;background:#f1f5f9;color:#1e293b;" href="readmePT.html">🇵🇹 Português</a> <a style="text-decoration:none;padding:6px 12px;border-radius:6px;font-weight:bold;font-size:13px;background:#f1f5f9;color:#1e293b;" href="readmeCS.html">🇨🇿 Čeština</a></div></div></div><ul style="margin:0;padding-left:20px;font-size:13.5px;"><li><strong>Países favoritos Filter:</strong> Select one or more preferred countries (e.g., <code>NL, NO</code>) so automatic rotation only picks servers from your chosen locations. Select <em>"Todos los países (Filtro DESACTIVADO)"</em> anytime to restore full global rotation.</li><li><strong>Indicadores de estado de servidores en vivo:</strong> In the <em>"Seleccionar servidor específico"</em> submenu, each server displays a live status indicator on the right: <strong style="color:#107c41;">Green</strong> (fast &amp; online), <strong style="color:#b78103;">Yellow</strong> (online with higher latency, e.g., overseas), or <strong style="color:#c50f1f;">Red</strong> (overloaded or unreachable).</li><li><strong>Conmutación rápida de alertas por correo (SÍ / NO):</strong> Temporarily disable email notifications with one click when working from home. If left <strong>NO</strong>, email alerts stay disabled even after a Windows restart until you switch them back <strong>ON</strong>.</li></ul></div>
+    <div class="floating-box"><h3 style="color:#107c41;margin-top:0;font-size:16px;text-transform:uppercase;">ENRUTAMIENTO AVANZADO, ESTADO DE SERVIDORES EN VIVO Y NOTIFICACIONES INTELIGENTES:</h3><p style="margin-bottom:12px;font-size:13.5px;"><strong>Compatibilidad Universal con WireGuard (Proveedores Gratuitos y Pro):</strong> El motor funciona con <strong>cualquier archivo de configuración estándar de WireGuard (<code>.conf</code>)</strong>, ya sea de un proveedor VPN gratuito o de pago compatible con WireGuard, o de su propio servidor VPS privado. Incluso puede combinar varios proveedores en <code>C:\VPN</code> para una rotación de IP multired.</p><div style="display:flex;flex-wrap:wrap;justify-content:center;gap:18px;align-items:flex-start;margin:16px 0;font-family:'Segoe UI',sans-serif;"><div style="width:225px;background:#202124;color:#e8eaed;border:1px solid #3c4043;border-radius:6px;padding:6px 0;box-shadow:0 4px 12px rgba(0,0,0,0.28);font-size:12px;"><div style="padding:5px 12px;border-bottom:1px solid #3c4043;color:#9aa0a6;">Todos los países (Filtro NO)</div><div style="padding:5px 12px;background:#188741;color:#fff;font-weight:bold;display:flex;justify-content:space-between;"><span>🇳🇱 Países Bajos (NL)</span><span>✔</span></div><div style="padding:5px 12px;display:flex;justify-content:space-between;"><span>🇳🇴 Noruega (NO)</span><span>✔</span></div><div style="padding:5px 12px;"><span>🇨🇭 Suiza (CH)</span></div><div style="padding:5px 12px;"><span>🇺🇸 Estados Unidos (US)</span></div></div><div style="width:225px;background:#202124;color:#e8eaed;border:1px solid #3c4043;border-radius:6px;padding:6px 0;box-shadow:0 4px 12px rgba(0,0,0,0.28);font-size:12px;"><div style="padding:5px 12px;display:flex;justify-content:space-between;align-items:center;"><span>🇳🇱 HollandFREE88 ✔</span><span style="color:#2ecc71;font-size:14px;">●</span></div><div style="padding:5px 12px;display:flex;justify-content:space-between;align-items:center;"><span>🇳🇴 wg-NO-FREE-4</span><span style="color:#2ecc71;font-size:14px;">●</span></div><div style="padding:5px 12px;display:flex;justify-content:space-between;align-items:center;"><span>🇺🇸 wg-US-FREE-27</span><span style="color:#f1c40f;font-size:14px;">●</span></div><div style="padding:5px 12px;display:flex;justify-content:space-between;align-items:center;"><span>🇯🇵 wg-JP-FREE-28</span><span style="color:#e74c3c;font-size:14px;">●</span></div></div><div style="width:190px;background:#202124;color:#e8eaed;border:1px solid #3c4043;border-radius:6px;padding:10px;box-shadow:0 4px 12px rgba(0,0,0,0.28);font-size:12px;text-align:center;"><div style="font-weight:bold;margin-bottom:8px;color:#fff;">Ajustes de alerta por correo</div><div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:6px;font-weight:bold;"><div style="background:#188741;padding:6px;border-radius:4px;color:#fff;">✔ SÍ</div><div style="background:#c50f1f;padding:6px;border-radius:4px;color:#fff;">NO</div></div><div style="background:#3c4043;padding:6px;border-radius:4px;font-weight:bold;">⚙ SMTP...</div></div></div><ul style="margin:0;padding-left:20px;font-size:13.5px;"><li><strong>Filtro de Países Favoritos:</strong> Seleccione uno o más países preferidos (p. ej., <code>NL, NO</code>) para que la rotación automática solo elija servidores de sus ubicaciones elegidas. Seleccione <em>"Todos los países (Filtro NO)"</em> en cualquier momento para restaurar la rotación global completa.</li><li><strong>Puntos de Estado de Servidores en Vivo:</strong> En el submenú <em>"Seleccionar servidor específico"</em>, cada servidor muestra un indicador de estado en vivo a la derecha: <strong style="color:#107c41;">Verde</strong> (rápido y en línea), <strong style="color:#b78103;">Amarillo</strong> (en línea con mayor latencia, p. ej., ultramar) o <strong style="color:#c50f1f;">Rojo</strong> (sobrecargado o inaccesible).</li><li><strong>Interruptor Rápido de Alertas por Correo (SÍ / NO):</strong> Desactive temporalmente las notificaciones por correo con un clic cuando trabaje desde casa. Si se deja en <strong>NO</strong>, las alertas permanecerán desactivadas incluso después de reiniciar Windows hasta que vuelva a activarlas (<strong>SÍ</strong>).</li></ul></div>
     <div style="max-width: 960px; margin: 28px auto 32px auto; padding: 20px 24px; background: #f4faf6; border: 2px solid #188741; border-radius: 8px; box-shadow: 0 3px 10px rgba(0,0,0,0.06); font-family: 'Segoe UI', Tahoma, sans-serif; color: #1b2e24;">
         <h3 style="margin: 0 0 10px 0; color: #125c32; font-size: 17px; display: flex; align-items: center; gap: 8px;">
             <span>⚖️</span> <span>Componentes gratuitos de terceros y propiedad intelectual</span>
