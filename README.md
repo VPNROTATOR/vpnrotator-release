@@ -63,8 +63,16 @@ Older or traditional email providers also work directly with your regular email 
 ---
 ### 📖 Documentation & User Guides
 
-* **English User Guide & Setup Instructions:** [Read the Complete English Manual](https://vpnrotator.github.io/vpnrotator-release/readmeEN-US.html)
-* **Magyar használati útmutató:** [Teljes magyar nyelvű leírás megnyitása](https://vpnrotator.github.io/vpnrotator-release/readmeHU.html)
+Read the complete setup instructions and user manual in your preferred language:
+
+- 🇬🇧 **English:** [Read the Complete English Manual](readmeEN-US.html)
+- 🇭🇺 **Magyar:** [Teljes magyar nyelvű leírás megnyitása](readmeHU.html)
+- 🇩🇪 **Deutsch:** [Vollständiges deutsches Benutzerhandbuch öffnen](readmeDE.html)
+- 🇪🇸 **Español:** [Abrir la guía completa del usuario en español](readmeES.html)
+- 🇷🇺 **Русский:** [Открыть полное руководство пользователя на русском языке](readmeRU.html)
+- 🇹🇷 **Türkçe:** [Tam Türkçe kullanım kılavuzunu aç](readmeTR.html)
+- 🇵🇹 **Português:** [Abrir o manual completo do usuário em português](readmePT.html)
+- 🇨🇿 **Čeština:** [Otevřít kompletní uživatelskou příručku v češtině](readmeCS.html)
 
 
 ## Key Features
