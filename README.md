@@ -63,8 +63,8 @@ Older or traditional email providers also work directly with your regular email 
 ---
 ### 📖 Documentation & User Guides
 
-* **English User Guide & Setup Instructions:** [Read the Complete English Manual](https://github.com/VPNROTATOR/vpnrotator-release/blob/main/readmeEN-US.html)
-* **Magyar használati útmutató:** [Teljes magyar nyelvű leírás megnyitása](https://...)
+* **English User Guide & Setup Instructions:** [Read the Complete English Manual](https://vpnrotator.github.io/vpnrotator-release/readmeEN-US.html)
+* **Magyar használati útmutató:** [Teljes magyar nyelvű leírás megnyitása](https://vpnrotator.github.io/vpnrotator-release/readmeHU.html)
 
 
 ## Key Features
