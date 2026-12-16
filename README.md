@@ -61,18 +61,7 @@ Older or traditional email providers also work directly with your regular email 
 🛡️ **[Read Official Softpedia Review (4.5/5 ⭐)](https://www.softpedia.com/get/Internet/Secure-Browsing-VPN/Bassiana-VPN-Rotator.shtml)**
 
 ---
-### 📖 Documentation & User Guides
 
-Read the complete setup instructions and user manual in your preferred language:
-
-* **English User Guide & Setup Instructions:** [Read the Complete English Manual](https://vpnrotator.github.io/vpnrotator-release/readmeEN-US.html)
-* **Magyar használati útmutató:** [Teljes magyar nyelvű leírás megnyitása](https://vpnrotator.github.io/vpnrotator-release/readmeHU.html)
-- 🇩🇪 **Deutsch:** [Vollständiges deutsches Benutzerhandbuch öffnen](readmeDE.html)
-- 🇪🇸 **Español:** [Abrir la guía completa del usuario en español](readmeES.html)
-- 🇷🇺 **Русский:** [Открыть полное руководство пользователя на русском языке](readmeRU.html)
-- 🇹🇷 **Türkçe:** [Tam Türkçe kullanım kılavuzunu aç](readmeTR.html)
-- 🇵🇹 **Português:** [Abrir o manual completo do usuário em português](readmePT.html)
-- 🇨🇿 **Čeština:** [Otevřít kompletní uživatelskou příručku v češtině](readmeCS.html)
 
 
 ## Key Features
