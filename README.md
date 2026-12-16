@@ -61,6 +61,12 @@ Older or traditional email providers also work directly with your regular email 
 🛡️ **[Read Official Softpedia Review (4.5/5 ⭐)](https://www.softpedia.com/get/Internet/Secure-Browsing-VPN/Bassiana-VPN-Rotator.shtml)**
 
 ---
+### 📖 Documentation & User Guides
+
+* **English User Guide & Setup Instructions:** Read the complete English manual on the official documentation page (`readmeEN-US.html`).
+* **Magyar használati útmutató:** Olvasd el a teljes magyar nyelvű leírást a hivatalos dokumentációs oldalon (`readmeHU.html`).
+
+
 ## Key Features
 
 * **Universal WireGuard Compatibility:** Works with standard `.conf` files from **any VPN provider** (Free tiers, Pro subscriptions, or custom VPS servers).
