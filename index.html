@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -10,10 +10,11 @@
     body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 840px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #222; }
     h1 { font-size: 2.2em; margin-bottom: 10px; }
     .subtitle { font-size: 1.15em; color: #555; margin-bottom: 25px; }
-    .buttons { display: flex; gap: 12px; flex-wrap: wrap; margin: 25px 0; }
-    .btn { padding: 12px 20px; border-radius: 6px; text-decoration: none; font-weight: bold; color: #fff; background: #2ea44f; }
-    .btn-secondary { background: #0969da; }
-    .btn-lang { background: #57606a; }
+    .buttons { display: flex; gap: 10px; flex-wrap: wrap; margin: 20px 0; }
+    .btn { padding: 12px 20px; border-radius: 6px; text-decoration: none; font-weight: bold; color: #fff; background: #2ea44f; display: inline-block; }
+    .lang-grid { display: flex; gap: 8px; flex-wrap: wrap; margin: 16px 0 25px 0; }
+    .btn-lang { padding: 8px 13px; border-radius: 6px; text-decoration: none; font-weight: bold; font-size: 0.92em; color: #fff; background: #0969da; }
+    .btn-lang:hover { background: #0550ae; }
     .box { background: #f6f8fa; border: 1px solid #d0d7de; border-radius: 8px; padding: 20px; margin-top: 25px; }
     pre { background: #161b22; color: #c9d1d9; padding: 15px; border-radius: 6px; overflow-x: auto; font-size: 0.9em; }
   </style>
@@ -25,8 +26,19 @@
 
   <div class="buttons">
     <a href="https://github.com/VPNROTATOR/vpnrotator-release/" class="btn">Download Latest Release (v38.5)</a>
-    <a href="readmeEN-US.html" class="btn btn-secondary">User Guide (English)</a>
-    <a href="readmeHU.html" class="btn btn-lang">Használati útmutató (Magyar)</a>
+  </div>
+
+  <div><strong>User Guide &amp; Documentation (9 Languages):</strong></div>
+  <div class="lang-grid">
+    <a href="readmeEN-US.html" class="btn-lang">🇬🇧 English</a>
+    <a href="readmeHU.html" class="btn-lang">🇭🇺 Magyar</a>
+    <a href="readmeDE.html" class="btn-lang">🇩🇪 Deutsch</a>
+    <a href="readmeES.html" class="btn-lang">🇪🇸 Español</a>
+    <a href="readmePT.html" class="btn-lang">🇵🇹 Português</a>
+    <a href="readmeTR.html" class="btn-lang">🇹🇷 Türkçe</a>
+    <a href="readmeRU.html" class="btn-lang">🇷🇺 Русский</a>
+    <a href="readmePL.html" class="btn-lang">🇵🇱 Polski</a>
+    <a href="readmeCS.html" class="btn-lang">🇨🇿 Čeština</a>
   </div>
 
   <div class="box">
