@@ -1,0 +1,400 @@
+﻿<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>BASSIANA-VPN-ROTATOR - Důležité informace a uživatelská příručka</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; max-width: 840px; margin: 30px auto; padding: 20px; background-color: #faf9f8; }
+        h1 { color: #0078d4; border-bottom: 2px solid #0078d4; padding-bottom: 10px; margin-bottom: 20px; }
+        h2 { color: #2b579a; margin-top: 25px; }
+        .hero-banner { background: linear-gradient(110deg, #07120c 0%, #0d261a 55%, #16593b 100%); border-radius: 8px; padding: 28px 30px; margin-bottom: 24px; color: #ffffff; display: flex; align-items: center; gap: 28px; box-shadow: 0 4px 14px rgba(0,0,0,0.18); border: 1px solid #1e6b47; overflow: hidden; }
+        .hero-logo { flex-shrink: 0; width: 110px; height: 110px; border-radius: 50%; background: radial-gradient(circle, #388e3c 0%, #1b5e20 100%); border: 4px solid #c5a832; display: flex; align-items: center; justify-content: center; font-size: 54px; font-weight: bold; font-family: Georgia, serif; color: #d4b942; box-shadow: 0 0 0 8px rgba(197, 168, 50, 0.12), 0 0 0 18px rgba(46, 204, 113, 0.08); }
+        .hero-content h1 { border: none; padding: 0; margin: 0 0 2px 0; color: #ffffff; font-size: 1.75em; letter-spacing: 1px; }
+        .hero-subtitle { color: #d4b942; font-size: 1.15em; font-weight: bold; letter-spacing: 1.5px; margin-bottom: 6px; }
+        .hero-tagline { color: #2ecc71; font-size: 0.8em; font-weight: bold; letter-spacing: 1.2px; margin-bottom: 14px; }
+        .hero-badges { display: flex; flex-wrap: wrap; gap: 10px; }
+        .hero-badge { border: 1px solid #c5a832; background: rgba(197, 168, 50, 0.12); color: #f1e08a; padding: 5px 12px; font-size: 0.75em; font-weight: bold; letter-spacing: 0.8px; border-radius: 3px; }
+        .hero-badge.teal { border-color: #2ecc71; background: rgba(46, 204, 113, 0.14); color: #7bed9f; }
+        .engine-box { background-color: #eef7f4; border-left: 5px solid #107c41; padding: 15px; margin: 20px 0; border-radius: 4px; }
+        .badge-dev { display: inline-block; background-color: #fff3cd; color: #b75c00; border: 1px solid #f5b041; font-weight: bold; font-size: 0.78em; padding: 1px 7px; border-radius: 4px; margin-left: 5px; text-transform: uppercase; vertical-align: middle; }
+        .alert { background-color: #fde7e9; border-left: 5px solid #d83b01; padding: 15px; margin: 20px 0; border-radius: 4px; }
+        .tray-box { background-color: #e3f2fd; border-left: 5px solid #0288d1; padding: 15px; margin: 20px 0; border-radius: 4px; }
+        .floating-box { background-color: #eef7f4; border-left: 5px solid #107c41; padding: 15px; margin: 20px 0; border-radius: 4px; }
+        .warning-webrtc { background-color: #fff8e1; border-left: 5px solid #ffb300; padding: 15px; margin: 20px 0; border-radius: 4px; }
+        .email-config { background-color: #f3effa; border-left: 5px solid #7a24db; padding: 15px; margin: 20px 0; border-radius: 4px; }
+        .check-leak { background-color: #f3f2f1; border-left: 5px solid #0078d4; padding: 15px; margin: 20px 0; border-radius: 4px; }
+        .card { background-color: #fff; padding: 20px; border-radius: 6px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); border: 1px solid #edebe9; }
+        ol, ul { padding-left: 20px; }
+        li { margin-bottom: 8px; }
+        code { background-color: #f3f2f1; padding: 2px 6px; border-radius: 4px; font-family: Consolas, monospace; font-size: 0.9em; }
+        a { color: #005a9e; font-weight: bold; text-decoration: none; }
+        a:hover { text-decoration: underline; color: #0078d4; }
+    </style>
+</head>
+<body><div style="display:flex;justify-content:space-between;align-items:center;background:#fff;padding:10px 12px;border-radius:10px;border:1px solid #cbd5e1;margin-bottom:18px;box-shadow:0 2px 8px rgba(0,0,0,.06);"><div style="display:flex;gap:5px;flex-wrap:nowrap;width:100%;justify-content:space-between;"><a style="text-decoration:none;padding:5px 8px;border-radius:6px;font-weight:bold;font-size:12px;white-space:nowrap;background:#f1f5f9;color:#1e293b;" href="readmeHU.html">🇭🇺 Magyar</a><a style="text-decoration:none;padding:5px 8px;border-radius:6px;font-weight:bold;font-size:12px;white-space:nowrap;background:#f1f5f9;color:#1e293b;" href="readmeEN-US.html">🇬🇧 English</a><a style="text-decoration:none;padding:5px 8px;border-radius:6px;font-weight:bold;font-size:12px;white-space:nowrap;background:#f1f5f9;color:#1e293b;" href="readmeES.html">🇪🇸 Español</a><a style="text-decoration:none;padding:5px 8px;border-radius:6px;font-weight:bold;font-size:12px;white-space:nowrap;background:#f1f5f9;color:#1e293b;" href="readmePT.html">🇵🇹 Português</a><a style="text-decoration:none;padding:5px 8px;border-radius:6px;font-weight:bold;font-size:12px;white-space:nowrap;background:#f1f5f9;color:#1e293b;" href="readmeTR.html">🇹🇷 Türkçe</a><a style="text-decoration:none;padding:5px 8px;border-radius:6px;font-weight:bold;font-size:12px;white-space:nowrap;background:#f1f5f9;color:#1e293b;" href="readmeRU.html">🇷🇺 Русский</a><a style="text-decoration:none;padding:5px 8px;border-radius:6px;font-weight:bold;font-size:12px;white-space:nowrap;background:#f1f5f9;color:#1e293b;" href="readmeDE.html">🇩🇪 Deutsch</a><a style="text-decoration:none;padding:5px 8px;border-radius:6px;font-weight:bold;font-size:12px;white-space:nowrap;background:#f1f5f9;color:#1e293b;" href="readmePL.html">🇵🇱 Polski</a><a style="text-decoration:none;padding:5px 8px;border-radius:6px;font-weight:bold;font-size:12px;white-space:nowrap;background:#16593b;color:#fff;" href="readmeCS.html">🇨🇿 Čeština</a></div></div>
+
+    <!-- TOP BASSIANA BANNER -->
+    <div class="hero-banner">
+        <div class="hero-logo">B</div>
+        <div class="hero-content">
+            <h1>BASSIANA-VPN-ROTATOR</h1>
+            <div class="hero-subtitle">SYSTEM</div>
+            <div class="hero-tagline">AUTOMATIZOVANÉ TUNELY WIREGUARD A WARP &bull; NULOVÁ ZÁTĚŽ &bull; SYSTÉMOVÁ LIŠTA</div>
+            <div class="hero-badges">
+                <span class="hero-badge">AUTO ROTACE IP</span>
+                <span class="hero-badge">BANKOVNÍ REŽIM</span>
+                <span class="hero-badge teal">PŘEPNUTÍ NA WARP</span>
+            </div>
+        </div>
+    </div>
+
+    <h1>Děkujeme, že jste si vybrali systém Bassiana-VPN-Rotator!</h1>
+    <p>Po instalaci je software k dispozici jako <strong>10denní plnohodnotná zkušební verze</strong>, po jejímž uplynutí lze aktivovat neomezený provoz pomocí platného sériového klíče.</p>
+
+    <!-- WHAT IS THIS PROGRAM? (TRAY ENGINE) -->
+    <div class="engine-box">
+        <strong style="color: #107c41; text-transform: uppercase;">CO JE TENTO PROGRAM? – LEHKÝ ENGINE PRO SYSTÉMOVOU LIŠTU WINDOWS:</strong><br>
+        <strong>Bassiana-VPN-Rotator</strong> je úsporný <strong>engine v oznamovací oblasti Windows (System Tray)</strong> běžící na pozadí, který automatizuje šifrované tunely WireGuard a Cloudflare WARP bez těžkopádných oken zatěžujících paměť (<em>Zero Bloat</em>):
+        <ul style="margin-top: 8px; margin-bottom: 0;">
+            <li><strong>Automatická rotace IP:</strong> Automaticky střídá servery a vaši externí IP adresu ve zvoleném intervalu (1–1440 minut).</li>
+            <li><strong>Bankovní režim (Pozastavit rotaci):</strong> Pozastavte přepínání serverů jedním kliknutím (na 15, 30, 60 minut nebo 2 hodiny), zatímco vaše aktivní ochrana VPN zůstává nepřerušená.</li>
+            <li><strong>Okamžité přepnutí na WARP:</strong> Kdykoli ručně přepněte na pevný tunel Cloudflare WARP jediným kliknutím.</li>
+            <li><strong>Moderní rozhraní a 15 jazyků:</strong> Vestavěný <strong>Tmavý režim (Dark Mode)</strong> a 15 volitelných jazyků rozhraní.</li>
+            <li><strong>Inteligentní správa čekání (Cooldown):</strong> Pokud je server dočasně nedostupný, engine automaticky přesune jeho konfigurační soubor (<code>.conf</code>) do složky <code>C:\VPN\Cooldown</code> a obnoví jej do rotace po <strong>12 hodinách</strong> (nebo <strong>okamžitě</strong>, pokud nezůstanou žádné aktivní servery).</li>
+        </ul>
+    </div>
+    
+    <div class="alert">
+        <strong style="color: #d83b01;">DŮLEŽITÉ UPOZORNĚNÍ (Platnost síťových konfigurací):</strong> 
+        Samotný software VPN Rotator <u>nikdy nevyprší</u> a lze jej používat neomezeně dlouho! Vzhledem k bezpečnostním zásadám poskytovatelů sítě však stažené a vygenerované konfigurační soubory VPN (<code>.conf</code>) zůstávají platné maximálně 12–15 měsíců. Po 1 roce software nepřestane fungovat – pro nepřetržitý provoz stačí konfigurační soubory znovu stáhnout nebo vygenerovat. Instalační balíček obsahuje po 1 připraveném ukázkovém souboru. Pro skutečnou, rozmanitou rotaci IP se doporučuje umístit do složky <code>C:\VPN</code> alespoň <strong>15 souborů WireGuard</strong> a <strong>2 soubory WARP</strong>! Soubor musíte pojmenovat WARP1, jinak se nepřipojí!
+    </div>
+    <div class="tray-box">
+        <h3 style="color: #005a9e; margin-top: 0; font-size: 16px; text-transform: uppercase;">
+            FUNKCE IKONY V OZNAMOVACÍ OBLASTI A INDIKÁTORY STAVU:
+        </h3>
+        <p style="margin-bottom: 14px; line-height: 1.5;">
+            Po instalaci a spuštění se ikona programu zobrazí v oznamovací oblasti Windows vedle hodin (pokud je skrytá, kliknutím na malou šipku nahoru zobrazíte skryté ikony). Barva a tvar ikony okamžitě ukazují váš aktuální stav ochrany:
+        </p>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: stretch; margin-bottom: 16px;">
+            <div style="flex: 1; min-width: 190px; background: #fff; border: 1px solid #cce3de; border-radius: 6px; padding: 10px;">
+                <div style="background: #107c41; color: #fff; padding: 7px; border-radius: 4px; text-align: center; font-size: 13px; margin-bottom: 6px;">
+                    <strong>CHRÁNĚNO (WireGuard - Auto)</strong><br><span style="font-size: 11px;">IP: 45.82.64.228 (NL) <span style="display:inline-block;width:7px;height:7px;background:#7dff9b;border:1px solid #fff;border-radius:50%;vertical-align:middle;"></span><br><span style="font-size:12px;opacity:0.95;">Další změna: 06:26 min</span></span>
+                </div>
+                <div style="font-size: 12.5px;">🟢 <strong>Zelený štít se značkou zaškrtnutí:</strong> Automatická rotace WireGuard je aktivní; vaše připojení je chráněno.</div>
+            </div>
+            <div style="flex: 1; min-width: 190px; background: #fff; border: 1px solid #cce3de; border-radius: 6px; padding: 10px;">
+                <div style="background: #107c41; color: #fff; padding: 7px; border-radius: 4px; text-align: center; font-size: 13px; margin-bottom: 6px;">
+                    <strong>CHRÁNĚNO (WARP - Ručně)</strong><br><span style="font-size: 11px;">IP: 104.xxx.xxx.103 (US)</span>
+                </div>
+                <div style="font-size: 12.5px;">🔄 <strong>Modro-oranžový štít:</strong> Přepnuto do ručního režimu pevného tunelu Cloudflare WARP.</div>
+            </div>
+            <div style="flex: 1; min-width: 190px; background: #fff; border: 1px solid #f1c0c0; border-radius: 6px; padding: 10px;">
+                <div style="background: #c50f1f; color: #fff; padding: 7px; border-radius: 4px; text-align: center; font-size: 13px; margin-bottom: 6px;">
+                    <strong>ROTACE VPN ZASTAVENA</strong><br><span style="font-size: 11px;">Skutečná IP: 88.xxx.xxx.x (CZ)</span>
+                </div>
+                <div style="font-size: 12.5px;">🔴 <strong>Červená ikona:</strong> Varování! Rotace se zastavila; vaše skutečná IP adresa je odhalena.</div>
+            </div>
+        </div>
+        <ul style="margin: 0 0 18px 0; padding-left: 20px; line-height: 1.5; font-size: 13.5px;">
+            <li style="margin-bottom: 6px;"><strong>Kontrola stavu (Najetí myší):</strong> Najetím kurzoru na ikonu v oznamovací oblasti se zobrazí barevný popisek s aktivním režimem, aktuální IP adresou, kódem země a <strong>časem zbývajícím do další rotace</strong>. <strong>Kliknutím na popisek se IP adresa okamžitě zkopíruje do schránky</strong>.</li>
+            <li><strong>Rychlá nabídka (Pravé tlačítko myši na ikoně v liště):</strong> Všechny ovládací funkce jsou okamžitě dostupné z kontextové nabídky:
+                <ul style="margin-top: 6px; line-height: 1.6;">
+                    <li><strong>Pozastavit rotaci (Zachovat IP):</strong> Okamžitě pozastaví automatické přepínání, aby zůstala zachována vaše aktuální IP adresa.</li>
+                    <li><strong>Další server WireGuard nyní:</strong> Přeskočí časovač a okamžitě se připojí k novému náhodnému serveru WireGuard.</li>
+                    <li><strong>Vybrat konkrétní server (Ruční výběr):</strong> Otevře podnabídku s vlajkami obsahující seznam všech dostupných serverových profilů <code>.conf</code> ve složce <code>C:\VPN</code> (např. Nizozemsko, Polsko, Norsko, Rumunsko, Švýcarsko, USA, Japonsko), což vám umožní připojit se k preferované zemi jedním kliknutím.</li>
+                    <li><strong>Pozastavit rotaci (Bankovní režim)...:</strong> Otevře vyskakovací okno pro nastavení časované pauzy (<strong>15 min, 30 min, 60 min nebo 2 hodiny</strong>) automatického přepínání serverů při zachování nepřerušeného aktivního připojení VPN. Ideální pro internetové bankovnictví, nákupy nebo videohovory (lze kdykoli zrušit pomocí <em>„Pokračovat nyní“</em>).</li>
+                    <li><strong>Přepnout na WARP (WireGuard VYP) / Zpět na WireGuard:</strong> Přepíná jedním kliknutím mezi pevným tunelem Cloudflare WARP a automatickou rotací WireGuard.</li>
+                    <li><strong>Výjimky VPN (Webové stránky)...</strong> <span class="badge-dev">🚧 Ve vývoji</span>: V budoucí aktualizaci vám tato funkce umožní určit webové stránky, které budou obcházet VPN (Split Tunneling). <em>(Tato položka nabídky je v současné době v aktivním vývoji.)</em></li>
+                    <li><strong>Otevřít soubor protokolu – LOG:</strong> Otevře podrobný protokol aktivit pro kontrolu událostí připojení a rotací.</li>
+                    <li><strong>Otevřít složku konfigurace (C:\VPN):</strong> Přímo otevře adresář programu, kam můžete vložit nové serverové soubory <code>.conf</code>.</li>
+                    <li><strong>Nastavení e-mailových upozornění:</strong> Otevře grafické okno pro konfiguraci okamžitých e-mailových oznámení (Gmail, Yahoo, Outlook, AOL, iCloud, Comcast nebo vlastní SMTP) při neočekávaném vypnutí nebo výpadku serveru.</li>
+                    <li><strong>Nastavit interval rotace...:</strong> Umožňuje nastavit vlastní interval přepínání serverů v rozmezí <strong>1 až 1440 minut</strong> (24 hodin).</li>
+                    <li><strong>Test úniku IP a WebRTC:</strong> Otevře v prohlížeči nezávislou webovou stránku pro testování úniků, abyste mohli okamžitě ověřit svou ochranu.</li>
+                    <li><strong>Otevřít nápovědu a příručku / O programu a registrace:</strong> Otevře tuto dokumentaci a také okno stavu 10denní zkušební verze a aktivace sériového klíče.</li>
+                    <li><strong>Spouštět se systémem Windows a Tmavý režim:</strong> Zapíná nebo vypíná automatické spouštění se systémem Windows a moderní tmavý motiv (Dark Mode).</li>
+                    <li><strong>Jazyk (Language):</strong> Okamžitě a bez restartování přepíná mezi <strong>15 podporovanými jazyky</strong> (Magyar, English, Deutsch, Español, Русский, Français, Italiano, Polski, Română, Português, Türkçe, Čeština, Slovenčina, Hrvatski, Srpski).</li>
+                </ul>
+            </li>
+            <li><strong>Automatická samoopravná ochrana (Watchdog):</strong> Služba sledování na pozadí kontroluje engine VPN každou minutu. V případě neočekávané systémové chyby, výpadku sítě nebo pádu <strong>automaticky restartuje ochranu během několika sekund bez zásahu uživatele</strong>. Při ručním zastavení (<em>VPN - Stop All</em>) nebo přepnutí do režimu WARP se sledování pozastaví, aby se rotace nikdy nechtěně nerestartovala. Kromě toho lze sledování prostřednictvím nabídky v liště <strong>Ochrana Watchdog</strong> kdykoli zapnout nebo vypnout (<strong>ZAP / VYP</strong>) a volitelně chránit vlastním heslem pomocí tlačítka <strong>🔑 Heslo</strong>. <strong>Když je Ochrana Watchdog zapnuta s nastaveným heslem, zástupce na ploše <em>VPN - Stop All</em> rovněž vyžaduje zadání hesla, což brání neoprávněným uživatelům zastavit VPN nebo rotaci z nabídky v liště či ikony na ploše bez znalosti hesla.</strong><br><strong>Poznámka:</strong> Ponechání pole nového hesla prázdného a kliknutí na <strong>OK</strong> odstraní ochranu heslem, což umožní vypnout sledování Watchdog bez hesla. Pokud jsou uložená data hesla externě upravena nebo smazána, systém z bezpečnostních důvodů zablokuje deaktivaci a lze ji obnovit pouze zadáním původního hesla nastaveného vlastníkem.</li>
+        </ul>
+        <!-- COMPLETE DARK MODE MENU SYSTEM -->
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-end; gap: 14px; margin-top: 16px; font-family: 'Segoe UI', sans-serif; font-size: 12px;">
+            
+            <div style="width: 265px; background: #202124; color: #e8eaed; border: 1px solid #3c4043; border-radius: 6px; padding: 0 0 6px 0; box-shadow: 0 4px 12px rgba(0,0,0,0.35); overflow: hidden;">
+                <div style="background: #146c38; color: #ffd166; font-weight: bold; text-align: center; padding: 6px 10px; letter-spacing: 0.5px; font-size: 11.5px;">BASSIANA VPN ROTATOR</div>
+                <div style="padding: 5px 12px; font-weight: bold;">Pozastavit rotaci - Zachovat aktuální IP</div>
+                <div style="padding: 4px 12px;">Další server WireGuard nyní</div>
+                <div style="padding: 5px 12px; background: #1e466e; color: #fff; font-weight: bold; display: flex; justify-content: space-between;"><span>Vybrat konkrétní server</span><span>▸</span></div>
+                <div style="padding: 5px 12px; display: flex; justify-content: space-between;"><span>Oblíbené země (CH, NL, NO, PL)</span><span>▸</span></div>
+                <div style="padding: 5px 12px; font-weight: bold; display: flex; justify-content: space-between; align-items: center;"><span>Pozastavit rotaci - Bankovnictví</span><span style="background: #188741; color: #fff; border-radius: 50%; width: 18px; height: 18px; display: inline-flex; align-items: center; justify-content: center; font-size: 10px;">🛡</span></div>
+                <div style="padding: 6px 12px; background: linear-gradient(115deg, #104e8b 0%, #104e8b 54%, #e6edf3 54.4%, #e6edf3 55%, #d96b00 55.4%, #d96b00 100%); color: #fff; font-weight: bold; display: flex; justify-content: space-between; align-items: center;"><span>Přepnout na WARP - WireGuard VYP</span><span style="background: #f6821f; border: 1px solid #fff; border-radius: 50%; width: 16px; height: 16px; display: inline-flex; align-items: center; justify-content: center; font-size: 10px;">⚡</span></div>
+                <div style="border-top: 1px solid #3c4043; margin: 4px 0;"></div>
+                <div style="padding: 4px 12px;">Otevřít soubor protokolu - LOG</div>
+                <div style="padding: 5px 12px; background: #1e466e; color: #fff; font-weight: bold;">Otevřít složku konfigurace C:\VPN</div>
+                <div style="padding: 4px 12px; display: flex; justify-content: space-between;"><span>E-mailová upozornění</span><span>▸</span></div>
+                <div style="padding: 5px 12px; background: #1e466e; color: #fff; font-weight: bold; display: flex; justify-content: space-between;"><span>Ochrana Watchdog</span><span>▸</span></div>
+                <div style="padding: 4px 12px;">Nastavit interval rotace...</div>
+                <div style="padding: 5px 12px; background: #1e466e; color: #fff; font-weight: bold; display: flex; justify-content: space-between;"><span>Limit přenesených dat</span><span>▸</span></div>
+                <div style="padding: 4px 12px;">Test úniku IP a WebRTC</div>
+                <div style="padding: 4px 12px;">Otevřít nápovědu a příručku</div>
+                <div style="padding: 5px 12px; background: #1e466e; color: #fff; font-weight: bold;">O programu a registrace</div>
+                <div style="border-top: 1px solid #3c4043; margin: 4px 0;"></div>
+                <div style="padding: 4px 12px;">[✓] Tmavý režim</div>
+                <div style="padding: 5px 12px; background: #c50f1f; color: #fff; font-weight: bold; display: flex; justify-content: space-between; align-items: center;"><span>Jazyk (Language)</span><span>🇭🇺 🇬🇧 🇩🇪 ▸</span></div>
+                <div style="padding: 6px 12px; background: #188741; color: #fff; font-weight: bold; margin-top: 2px;">Ukončit</div>
+            </div>
+
+            <div style="width: 155px; background: #202124; color: #e8eaed; border: 1px solid #3c4043; border-radius: 6px; padding: 6px 0; box-shadow: 0 4px 12px rgba(0,0,0,0.3); font-size: 11.5px;">
+                <div style="padding: 3px 10px;">🇭🇺 Magyar</div>
+                <div style="padding: 3px 10px;">🇬🇧 English</div>
+                <div style="padding: 3px 10px;">🇩🇪 Deutsch</div>
+                <div style="padding: 3px 10px;">🇪🇸 Español</div>
+                <div style="padding: 3px 10px;">🇷🇺 Русский</div>
+                <div style="padding: 3px 10px;">🇫🇷 Français</div>
+                <div style="padding: 3px 10px;">🇮🇹 Italiano</div>
+                <div style="padding: 3px 10px;">🇵🇱 Polski</div>
+                <div style="padding: 3px 10px;">🇷🇴 Română</div>
+                <div style="padding: 3px 10px;">🇵🇹 Português</div>
+                <div style="padding: 3px 10px;">🇹🇷 Türkçe</div>
+                <div style="padding: 3px 10px; background: #2b593f; font-weight: bold;">🇨🇿 Čeština ✓</div>
+                <div style="padding: 3px 10px;">🇸🇰 Slovenčina</div>
+                <div style="padding: 3px 10px;">🇭🇷 Hrvatski</div>
+                <div style="padding: 3px 10px;">🇷🇸 Srpski</div>
+            </div>
+
+            <div style="width: 150px; background: #202124; color: #e8eaed; border: 1px solid #3c4043; border-radius: 6px; padding: 6px 0; box-shadow: 0 4px 12px rgba(0,0,0,0.3); font-size: 11.5px;">
+                <div style="padding: 3px 10px;">🇳🇱 HollandFREE1</div>
+                <div style="padding: 3px 10px;">🇳🇱 HollandFREE12</div>
+                <div style="padding: 3px 10px;">🇳🇱 HollandFREE50</div>
+                <div style="padding: 3px 10px;">🇵🇱 LengyelFREE1</div>
+                <div style="padding: 3px 10px;">🇳🇴 NorvegFREE2</div>
+                <div style="padding: 3px 10px;">🇷🇴 RomanFREE5</div>
+                <div style="padding: 3px 10px; background: #2b593f; font-weight: bold;">🇨🇭 SvajcFREE9 ✓</div>
+                <div style="padding: 3px 10px;">🇨🇦 wg-CA-FREE-30</div>
+                <div style="padding: 3px 10px;">🇯🇵 wg-JP-FREE-28</div>
+                <div style="padding: 3px 10px;">🇺🇸 wg-US-FREE-27</div>
+            </div>
+        </div>
+    </div>
+    <!-- SEPARATE BLOCK: FLOATING CONTROL WINDOWS (BANKING & INTERVAL) -->
+    <div class="floating-box">
+        <h3 style="color: #107c41; margin-top: 0; font-size: 16px; text-transform: uppercase;">
+            PLOVOUCÍ OVLÁDACÍ OKNA (BANKOVNÍ REŽIM A INTERVAL ROTACE):
+        </h3>
+        <p style="margin-bottom: 14px; font-size: 13.5px;">
+            Pomocí vyskakovacích oken rychlého nastavení dostupných z nabídky v oznamovací oblasti můžete spravovat pozastavení rotace a frekvenci přepínání bez nutnosti upravovat konfigurační soubory:
+        </p>
+
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 22px; align-items: center; margin-bottom: 14px; font-family: 'Segoe UI', sans-serif;">
+            
+            <!-- Banking Floating Window -->
+            <div style="width: 330px; background: #202124; color: #fff; border: 1px solid #3c4043; border-radius: 6px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.25); font-size: 12.5px;">
+                <div style="background: #107c41; padding: 7px 12px; font-weight: bold; display: flex; justify-content: space-between;">
+                    <span>Pozastavit rotaci (Bankovní režim)</span><span style="background: #c50f1f; padding: 0 6px; border-radius: 2px;">X</span>
+                </div>
+                <div style="padding: 12px;">
+                    <div style="margin-bottom: 10px; font-weight: bold; font-size: 12px;">Vyberte, na jak dlouho má program pozastavit přepínání serverů (Vaše aktuální připojení VPN zůstává aktivní):</div>
+                    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; text-align: center; font-weight: bold;">
+                        <div style="background: #107c41; border: 1px solid #2ecc71; padding: 6px; border-radius: 3px;">15 min</div>
+                        <div style="background: #107c41; border: 1px solid #2ecc71; padding: 6px; border-radius: 3px;">30 min</div>
+                        <div style="background: #107c41; border: 1px solid #2ecc71; padding: 6px; border-radius: 3px;">60 min</div>
+                    </div>
+                    <div style="display: grid; grid-template-columns: 1fr 2fr; gap: 6px; text-align: center; font-weight: bold; margin-top: 6px;">
+                        <div style="background: #107c41; border: 1px solid #2ecc71; padding: 6px; border-radius: 3px;">2 hodiny</div>
+                        <div style="background: #c26d00; border: 1px solid #f39c12; padding: 6px; border-radius: 3px; color: #111;">Pokračovat nyní</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Rotation Interval Floating Window -->
+            <div style="width: 265px; background: #202124; color: #fff; border: 1px solid #3c4043; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.25); font-size: 12.5px;">
+                <div style="background: #f3f2f1; color: #111; padding: 6px 12px; font-weight: bold; display: flex; justify-content: space-between;">
+                    <span>Interval rotace (minuty)</span><span>✕</span>
+                </div>
+                <div style="padding: 14px;">
+                    <div style="margin-bottom: 8px; font-size: 12px;">Interval přepínání serverů (1 - 1440 min):</div>
+                    <div style="display: flex; gap: 8px;">
+                        <div style="background: #111; border: 1px solid #555; padding: 4px 10px; width: 70px;">120</div>
+                        <div style="background: #2d2d2d; border: 1px solid #555; padding: 4px 16px; font-weight: bold; text-align: center; flex: 1;">Uložit</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <ul style="margin: 0; padding-left: 20px; font-size: 13.5px;">
+            <li><strong>Pozastavit rotaci (Bankovní režim):</strong> Kliknutím na libovolné zelené tlačítko spustíte okamžitou časovanou pauzu (vaše aktuální IP adresa zůstane zachována), nebo kliknutím na oranžové tlačítko <em>„Pokračovat nyní“</em> kdykoli obnovíte automatickou rotaci.</li>
+            <li><strong>Interval rotace (minuty):</strong> Zadejte v minutách, jak často má software přepínat servery (např. <code>120</code> = každé 2 hodiny), a poté klikněte na <strong>Uložit</strong>.</li>
+        </ul>
+    </div>
+    <div class="warning-webrtc">
+        <strong style="color: #b78103;">DODATEČNÉ POVINNÉ NASTAVENÍ ZABEZPEČENÍ – Ochrana proti úniku WebRTC:</strong><br>
+        I když rotace VPN běží na pozadí, moderní webové prohlížeče používají vestavěnou technologii (WebRTC), která může na pozadí <strong>odhalit vaši skutečnou, původní IP adresu</strong> webovým stránkám shromažďujícím data (např. YouTube a dalším platformám pro sdílení videí)!
+        <br><br>
+        Pro úplnou anonymitu a zabránění profilování prohlížeče se <strong>důrazně doporučuje</strong> nainstalovat do prohlížeče bezplatné rozšíření <strong>WebRTC Control</strong>, které tuto bezpečnostní mezeru uzavře jediným kliknutím:
+        <ul>
+            <li><a href="https://google.com" target="_blank">Stáhnout rozšíření pro Google Chrome / Edge / Opera / Brave</a></li>
+            <li><a href="https://mozilla.org" target="_blank">Stáhnout rozšíření pro Mozilla Firefox</a></li>
+        </ul>
+        <em>Po instalaci se ujistěte, že ikona rozšíření zmodrá/je aktivní, aby byly úniky WebRTC zcela zablokovány!</em>
+    </div>
+
+    <div class="email-config">
+        <strong style="color: #7a24db; font-size: 15px;">SYSTÉMOVÁ OZNÁMENÍ PRO – E-mailová upozornění pro více poskytovatelů (Volitelné):</strong><br>
+        Software obsahuje vestavěný automatizovaný e-mailový modul SMTP. Získejte okamžitá upozornění, kdykoli dojde k vypnutí počítače, odpojení serveru VPN nebo restartování počítače po neočekávaném výpadku napájení.
+        <br><br>
+        <strong>Podporovaní hlavní poskytovatelé (Automatická detekce SMTP a portu):</strong>
+        <table style="width: 100%; border-collapse: collapse; margin: 10px 0 14px 0; font-size: 13px; background: #ffffff; border: 1px solid #d2c2eb;">
+            <thead>
+                <tr style="background: #16593b; color: #ffffff; text-align: left;">
+                    <th style="padding: 7px 10px;">Poskytovatel</th>
+                    <th style="padding: 7px 10px;">Podporované domény</th>
+                    <th style="padding: 7px 10px;">Automatický hostitel SMTP</th>
+                    <th style="padding: 7px 10px;">Port</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr style="border-bottom: 1px solid #eee;"><td style="padding: 6px 10px;"><strong>Google</strong></td><td style="padding: 6px 10px;">@gmail.com, @googlemail.com</td><td style="padding: 6px 10px;"><code>smtp.gmail.com</code></td><td style="padding: 6px 10px;">587</td></tr>
+                <tr style="border-bottom: 1px solid #eee; background: #f9fbfa;"><td style="padding: 6px 10px;"><strong>Microsoft</strong></td><td style="padding: 6px 10px;">@outlook.com, @hotmail.com, @live.com, @msn.com</td><td style="padding: 6px 10px;"><code>smtp-mail.outlook.com</code></td><td style="padding: 6px 10px;">587</td></tr>
+                <tr style="border-bottom: 1px solid #eee;"><td style="padding: 6px 10px;"><strong>Yahoo</strong></td><td style="padding: 6px 10px;">@yahoo.com, @ymail.com, @rocketmail.com, @yahoo.*</td><td style="padding: 6px 10px;"><code>smtp.mail.yahoo.com</code></td><td style="padding: 6px 10px;">587</td></tr>
+                <tr style="border-bottom: 1px solid #eee; background: #f9fbfa;"><td style="padding: 6px 10px;"><strong>AOL</strong></td><td style="padding: 6px 10px;">@aol.com</td><td style="padding: 6px 10px;"><code>smtp.aol.com</code></td><td style="padding: 6px 10px;">587</td></tr>
+                <tr style="border-bottom: 1px solid #eee;"><td style="padding: 6px 10px;"><strong>Apple</strong></td><td style="padding: 6px 10px;">@icloud.com, @me.com, @mac.com</td><td style="padding: 6px 10px;"><code>smtp.mail.me.com</code></td><td style="padding: 6px 10px;">587</td></tr>
+                <tr style="border-bottom: 1px solid #eee; background: #f9fbfa;"><td style="padding: 6px 10px;"><strong>Comcast</strong></td><td style="padding: 6px 10px;">@comcast.net</td><td style="padding: 6px 10px;"><code>smtp.comcast.net</code></td><td style="padding: 6px 10px;">587</td></tr>
+                <tr><td style="padding: 6px 10px;"><strong>Vlastní SMTP</strong></td><td style="padding: 6px 10px;">Jakákoli firemní nebo soukromá doména</td><td style="padding: 6px 10px;"><code>smtp.vasedomena.cz</code> (Upravitelné)</td><td style="padding: 6px 10px;">587 / 465</td></tr>
+            </tbody>
+        </table>
+        <strong>Nastavení krok za krokem (není nutná ruční úprava souborů):</strong>
+        <ol style="margin-top: 8px; margin-bottom: 12px;">
+            <li><strong>Klikněte pravým tlačítkem myši</strong> na ikonu <strong>Zeleného štítu</strong> v oznamovací oblasti Windows a vyberte <strong>„Nastavení e-mailových upozornění“</strong>.</li>
+            <li>Zadejte <strong>E-mailovou adresu odesílatele</strong> a <strong>E-mailovou adresu příjemce</strong>. Pole <strong>Uživatelské jméno SMTP</strong>, <strong>Server SMTP</strong> a <strong>Port</strong> se vyplní automaticky (a lze je kdykoli upravit, včetně SSL portu <code>465</code>).</li>
+            <li>Do pole <strong>Heslo aplikace (App Password)</strong> zadejte heslo specifické pro aplikaci vygenerované v nastavení zabezpečení vašeho e-mailového účtu (vyžadováno pro Gmail, Yahoo, AOL, Apple iCloud a Microsoft). <strong style="color: #d83b01;">Důležité:</strong> Nepoužívejte své běžné heslo pro přihlášení přes web! Mezery jsou automaticky odstraněny a heslo je zašifrováno pomocí Windows DPAPI.</li>
+            <li>Volitelně zadejte <strong>Identifikátor počítače</strong> (např. <code>Lenovo</code>, <code>Dell</code> nebo <code>PC-1</code>), pokud software používáte na více počítačích.</li>
+            <li>Klikněte na modré tlačítko <strong>„Testovací e-mail“</strong>! Jakmile testovací zpráva dorazí, klikněte na zelené tlačítko <strong>„Uložit“</strong> (nastavení se bezpečně uloží do souboru <code>config.file</code>).</li>
+        </ol>
+        <em>Tip: Ani rotace VPN, ani ikona v oznamovací oblasti <strong>toto nastavení nevyžadují</strong>. Pokud jej ponecháte prázdné, softwarová sada bude nadále pracovat na pozadí se 100% zabezpečením!</em>
+    </div>
+    <h2>1. Získání konfigurací WireGuard (.conf)</h2>
+    <p>Software pracuje se standardními konfiguračními soubory <code>.conf</code> vygenerovanými libovolným poskytovatelem VPN s podporou WireGuard (bezplatné i placené/Pro tarify) nebo vaším vlastním serverem:</p>
+    <ul>
+        <li>Přihlaste se do zákaznického portálu zvoleného poskytovatele VPN (nebo do ovládacího panelu vlastního serveru WireGuard).</li>
+        <li>Přejděte do sekce stahování <strong>Konfigurace WireGuard / Ruční nastavení</strong>.</li>
+        <li>Vyberte preferované země a servery a stáhněte vygenerované soubory <code>.conf</code> (pro pestrou rotaci IP se doporučuje alespoň 10–15 různých serverových profilů).</li>
+        <li>Zkopírujte stažené soubory <code>.conf</code> přímo do složky <code>C:\VPN</code>.</li>
+    </ul>
+
+    <div class="check-leak">
+        <strong style="color: #0078d4;">OVĚŘTE SVÉ ZABEZPEČENÍ – Test IP a úniků:</strong><br>
+        Jakmile spustíte rotaci a povolíte rozšíření WebRTC Control, navštivte níže uvedené nezávislé testovací webové stránky. Pokud se ve výsledcích neobjeví ani váš skutečný poskytovatel internetu (ISP), ani vaše skutečná IP adresa, vaše ochrana je 100% aktivní:
+        <ul>
+            <li><a href="https://ipleak.net" target="_blank">IPLeak.net – Úplná kontrola úniku IP a WebRTC</a></li>
+            <li><a href="https://browserleaks.com" target="_blank">BrowserLeaks.com – Speciální testovací stránka WebRTC</a></li>
+        </ul>
+    </div>
+
+    <!-- NEW BLOCK: LIVE TRAFFIC MONITOR & TRAFFIC LIMIT -->
+    <div class="floating-box">
+        <h3 style="color: #107c41; margin-top: 0; font-size: 16px; text-transform: uppercase;">
+            LIMIT PROVOZU A ŽIVÝ MONITOR ŠÍŘKY PÁSMA (NEPŘERUŠOVANÉ STAHOVÁNÍ):
+        </h3>
+        <p style="margin-bottom: 14px; font-size: 13.5px;">
+            Engine nepřetržitě měří aktuální datovou propustnost v tunelu WireGuard. Pokud časovač rotace vyprší během aktivního stahování, nahrávání nebo streamování s vysokým datovým tokem, přepnutí serveru se <strong>automaticky odloží</strong>, dokud provoz neklesne pod nastavenou prahovou hodnotu (stav v oznamovací oblasti zůstane zelený a vaše aktivní IP adresa serveru bude zachována):
+        </p>
+
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 22px; align-items: center; margin-bottom: 10px; font-family: 'Segoe UI', sans-serif;">
+            <div style="width: 230px; background: #202124; color: #e8eaed; border: 1px solid #3c4043; border-radius: 6px; padding: 6px 0; box-shadow: 0 4px 12px rgba(0,0,0,0.28); font-size: 12.5px;">
+                <div style="padding: 5px 12px; color: #6effa0; font-weight: bold;">📶 Živý provoz: 1 420 KB/s</div>
+                <div style="padding: 4px 12px; color: #dcf5e8; font-weight: bold;">🛡️ Limit: 500 KB/s</div>
+                <div style="border-top: 1px solid #3c4043; margin: 5px 0;"></div>
+                <div style="padding: 5px 12px; font-weight: bold;">⚙️ Limit provozu...</div>
+            </div>
+
+            <div style="width: 390px; background: #202124; color: #fff; border: 2px solid #188741; border-radius: 6px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.28); font-size: 12.5px;">
+                <div style="background: #188741; padding: 7px 12px; font-weight: bold; display: flex; justify-content: space-between;">
+                    <span>Limit provozu</span><span style="background: #d71919; padding: 0 7px; border-radius: 2px;">X</span>
+                </div>
+                <div style="padding: 12px;">
+                    <div style="margin-bottom: 10px; font-weight: bold; color: #e8eaed;">☑️ Nepřepínat server při vysokém datovém provozu</div>
+                    <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 12px;">
+                        <div style="flex: 1; height: 6px; background: #3c4043; border-radius: 3px; position: relative;">
+                            <div style="width: 22%; height: 100%; background: #2ecc71; border-radius: 3px;"></div>
+                        </div>
+                        <div style="background: #111; border: 1px solid #555; padding: 3px 10px; border-radius: 3px; font-weight: bold;">500</div>
+                        <span style="font-weight: bold;">KB/s</span>
+                    </div>
+                    <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; text-align: center; font-weight: bold; font-size: 11.5px;">
+                        <div style="background: #3c444c; padding: 6px; border-radius: 3px;">250 KB/s</div>
+                        <div style="background: #3c444c; padding: 6px; border-radius: 3px;">500 KB/s</div>
+                        <div style="background: #3c444c; padding: 6px; border-radius: 3px;">1 MB/s</div>
+                        <div style="background: #3c444c; padding: 6px; border-radius: 3px;">2.5 MB/s</div>
+                    </div>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; text-align: center; font-weight: bold; margin-top: 10px;">
+                        <div style="background: #188741; padding: 6px; border-radius: 3px;">Uložit</div>
+                        <div style="background: #4b555f; padding: 6px; border-radius: 3px;">Zavřít</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="floating-box">
+        <h3 style="color:#107c41;margin-top:0;font-size:16px;text-transform:uppercase;">POKROČILÉ SMĚROVÁNÍ, ŽIVÝ STAV SERVERŮ A CHYTRÁ OZNÁMENÍ:</h3>
+        <p style="margin-bottom:12px;font-size:13.5px;"><strong>Univerzální kompatibilita s WireGuard (Bezplatní i Pro poskytovatelé):</strong> Engine funguje s <strong>jakýmkoli standardním konfiguračním souborem WireGuard (<code>.conf</code>)</strong> – ať už od libovolného bezplatného nebo placeného poskytovatele VPN podporujícího WireGuard, nebo z vašeho vlastního soukromého VPS serveru. Ve složce <code>C:\VPN</code> můžete dokonce kombinovat více poskytovatelů pro vícesíťovou rotaci IP.</p>
+        <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:18px;align-items:flex-start;margin:16px 0;font-family:'Segoe UI',sans-serif;">
+            <div style="width:225px;background:#202124;color:#e8eaed;border:1px solid #3c4043;border-radius:6px;padding:6px 0;box-shadow:0 4px 12px rgba(0,0,0,0.28);font-size:12px;">
+                <div style="padding:5px 12px;border-bottom:1px solid #3c4043;color:#9aa0a6;">Všechny země (Filtr VYP)</div>
+                <div style="padding:5px 12px;background:#188741;color:#fff;font-weight:bold;display:flex;justify-content:space-between;"><span>🇳🇱 Nizozemsko (NL)</span><span>✔</span></div>
+                <div style="padding:5px 12px;display:flex;justify-content:space-between;"><span>🇳🇴 Norsko (NO)</span><span>✔</span></div>
+                <div style="padding:5px 12px;"><span>🇨🇭 Švýcarsko (CH)</span></div>
+                <div style="padding:5px 12px;"><span>🇺🇸 Spojené státy (US)</span></div>
+            </div>
+            <div style="width:225px;background:#202124;color:#e8eaed;border:1px solid #3c4043;border-radius:6px;padding:6px 0;box-shadow:0 4px 12px rgba(0,0,0,0.28);font-size:12px;">
+                <div style="padding:5px 12px;display:flex;justify-content:space-between;align-items:center;"><span>🇳🇱 HollandFREE88 ✔</span><span style="color:#2ecc71;font-size:14px;">●</span></div>
+                <div style="padding:5px 12px;display:flex;justify-content:space-between;align-items:center;"><span>🇳🇴 wg-NO-FREE-4</span><span style="color:#2ecc71;font-size:14px;">●</span></div>
+                <div style="padding:5px 12px;display:flex;justify-content:space-between;align-items:center;"><span>🇺🇸 wg-US-FREE-27</span><span style="color:#f1c40f;font-size:14px;">●</span></div>
+                <div style="padding:5px 12px;display:flex;justify-content:space-between;align-items:center;"><span>🇯🇵 wg-JP-FREE-28</span><span style="color:#e74c3c;font-size:14px;">●</span></div>
+            </div>
+            <div style="width:190px;background:#202124;color:#e8eaed;border:1px solid #3c4043;border-radius:6px;padding:10px;box-shadow:0 4px 12px rgba(0,0,0,0.28);font-size:12px;text-align:center;">
+                <div style="font-weight:bold;margin-bottom:8px;color:#fff;">E-mailová upozornění</div>
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:6px;font-weight:bold;">
+                    <div style="background:#188741;padding:6px;border-radius:4px;color:#fff;">✔ ZAP</div>
+                    <div style="background:#c50f1f;padding:6px;border-radius:4px;color:#fff;">VYP</div>
+                </div>
+                <div style="background:#3c4043;padding:6px;border-radius:4px;font-weight:bold;">⚙ SMTP...</div>
+            </div>
+        </div>
+        <ul style="margin:0;padding-left:20px;font-size:13.5px;">
+            <li><strong>Filtr oblíbených zemí:</strong> Vyberte jednu nebo více preferovaných zemí (např. <code>NL, NO</code>), aby automatická rotace vybírala pouze servery ze zvolených lokalit. Kdykoli vyberte <em>„Všechny země (Filtr VYP)“</em> pro obnovení plné globální rotace.</li>
+            <li><strong>Živé indikátory stavu serverů:</strong> V podnabídce <em>„Vybrat konkrétní server“</em> zobrazuje každý server vpravo živý indikátor stavu: <strong style="color:#107c41;">Zelený</strong> (rychlý a online), <strong style="color:#b78103;">Žlutý</strong> (online s vyšší latencí, např. zámoří) nebo <strong style="color:#c50f1f;">Červený</strong> (přetížený nebo nedostupný).</li>
+            <li><strong>Rychlý přepínač e-mailových upozornění (ZAP / VYP):</strong> Dočasně zakažte e-mailová oznámení jedním kliknutím při práci z domova. Pokud zůstane v poloze <strong>VYP</strong>, zůstanou upozornění zakázána i po restartu Windows, dokud je znovu nepřepnete na <strong>ZAP</strong>.</li>
+        </ul>
+    </div>
+
+    <div style="max-width: 960px; margin: 28px auto 32px auto; padding: 20px 24px; background: #f4faf6; border: 2px solid #188741; border-radius: 8px; box-shadow: 0 3px 10px rgba(0,0,0,0.06); font-family: 'Segoe UI', Tahoma, sans-serif; color: #1b2e24;">
+        <h3 style="margin: 0 0 10px 0; color: #125c32; font-size: 17px; display: flex; align-items: center; gap: 8px;">
+            <span>⚖️</span> <span>Bezplatné komponenty třetích stran a duševní vlastnictví</span>
+        </h3>
+        <p style="margin: 0 0 10px 0; line-height: 1.6; font-size: 14px;">
+            Instalační balíček a základní provoz programu <strong>Bassiana VPN Rotator</strong> využívají následující oficiální, volně dostupné softwarové komponenty třetích stran:
+        </p>
+        <ul style="margin: 0 0 12px 20px; padding: 0; line-height: 1.7; font-size: 14px;">
+            <li><strong>Instalační systém Inno Setup:</strong> <a href="https://jrsoftware.org" target="_blank" rel="noopener noreferrer" style="color: #188741; font-weight: bold; text-decoration: underline;">https://jrsoftware.org</a></li>
+            <li><strong>Klient VPN a engine tunelu WireGuard 1.1.1:</strong> <a href="https://wireguard.com" target="_blank" rel="noopener noreferrer" style="color: #188741; font-weight: bold; text-decoration: underline;">https://wireguard.com</a></li>
+        </ul>
+        <div style="margin-top: 14px; padding: 14px 18px; background: linear-gradient(135deg, #132a1e 0%, #1b4332 100%); border-left: 5px solid #2ecc71; border-radius: 6px; color: #f1f8f4; font-size: 14.5px; line-height: 1.65; font-weight: 600; box-shadow: 0 3px 8px rgba(0,0,0,0.14);">🛡️ 
+            Všechny ostatní softwarové komponenty – včetně automatizovaného enginu rotace VPN, omezovače provozu zohledňujícího šířku pásma, ochrany Kill-Switch, rozhraní oznamovací oblasti Windows, služby oznámení při vypnutí a zabezpečení licencí – jsou výhradním duševním vlastnictvím vývojáře <span style="color: #ffd166 !important; font-weight: 800; letter-spacing: 0.4px;">Bassiana-VPN-Software</span>.
+        </div>
+    </div>
+
+    <div style="max-width:960px;margin:28px auto;padding:20px;background:linear-gradient(135deg, #0f2419 0%, #1b4332 100%);border:2px solid #2ecc71;color:#f1f8f4;border-radius:8px;">
+        <h3 style="margin:0 0 10px 0;color:#ffd166;">🔑 Licencování a doživotní aktivace</h3>
+        <p>Včetně 10denní bezplatné zkušební verze. Po skončení zkušební doby je vyžadován doživotní licenční klíč vázaný na HWID.</p>
+        <a href="https://kotya6.gumroad.com/l/dacvu" target="_blank" style="display:inline-block;padding:10px 20px;background:#ffd166;color:#0f2419;font-weight:800;text-decoration:none;border-radius:6px;border:1px solid #b8860b;">👉 Koupit doživotní licenci na Gumroad</a>
+    </div>
+    <hr>
+    <div style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px;padding:16px;font-size:13px;color:#334155;margin-top:20px;">
+        <p style="margin:0 0 8px 0;"><strong>Duševní vlastnictví a omezení odpovědnosti (EULA):</strong> Bassiana VPN Rotator je výhradním duševním vlastnictvím společnosti <strong>BASSIANA-SOFTWARE-SYSTEM</strong>. Všechna práva vyhrazena. Tento software je poskytován TAK, JAK JE, bez jakýchkoli záruk. Společnost <strong>BASSIANA-SOFTWARE-SYSTEM</strong> nenese odpovědnost za žádné přímé ani nepřímé škody, výpadky sítě, ztrátu dat ani jakékoli důsledky vyplývající z provozu nebo nesprávného či neoprávněného používání softwaru.</p>
+        <p style="margin:0;"><strong>Podpora a výměna HWID:</strong> Každá licence je vázána na hardwarové ID (HWID) jednoho počítače. Při přeinstalaci Windows nebo výměně hardwaru uveďte své původní ID objednávky a nové HWID pro vyžádání bezplatného náhradního klíče.</p>
+    </div>
+</body>
+</html>
+
+

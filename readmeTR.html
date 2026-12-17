@@ -1,0 +1,403 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>BASSIANA-VPN-ROTATOR - Önemli Bilgiler ve Kullanım Kılavuzu</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; max-width: 840px; margin: 30px auto; padding: 20px; background-color: #faf9f8; }
+        h1 { color: #0078d4; border-bottom: 2px solid #0078d4; padding-bottom: 10px; margin-bottom: 20px; }
+        h2 { color: #2b579a; margin-top: 25px; }
+        .hero-banner { background: linear-gradient(110deg, #07120c 0%, #0d261a 55%, #16593b 100%); border-radius: 8px; padding: 28px 30px; margin-bottom: 24px; color: #ffffff; display: flex; align-items: center; gap: 28px; box-shadow: 0 4px 14px rgba(0,0,0,0.18); border: 1px solid #1e6b47; overflow: hidden; }
+        .hero-logo { flex-shrink: 0; width: 110px; height: 110px; border-radius: 50%; background: radial-gradient(circle, #388e3c 0%, #1b5e20 100%); border: 4px solid #c5a832; display: flex; align-items: center; justify-content: center; font-size: 54px; font-weight: bold; font-family: Georgia, serif; color: #d4b942; box-shadow: 0 0 0 8px rgba(197, 168, 50, 0.12), 0 0 0 18px rgba(46, 204, 113, 0.08); }
+        .hero-content h1 { border: none; padding: 0; margin: 0 0 2px 0; color: #ffffff; font-size: 1.75em; letter-spacing: 1px; }
+        .hero-subtitle { color: #d4b942; font-size: 1.15em; font-weight: bold; letter-spacing: 1.5px; margin-bottom: 6px; }
+        .hero-tagline { color: #2ecc71; font-size: 0.8em; font-weight: bold; letter-spacing: 1.2px; margin-bottom: 14px; }
+        .hero-badges { display: flex; flex-wrap: wrap; gap: 10px; }
+        .hero-badge { border: 1px solid #c5a832; background: rgba(197, 168, 50, 0.12); color: #f1e08a; padding: 5px 12px; font-size: 0.75em; font-weight: bold; letter-spacing: 0.8px; border-radius: 3px; }
+        .hero-badge.teal { border-color: #2ecc71; background: rgba(46, 204, 113, 0.14); color: #7bed9f; }
+        .engine-box { background-color: #eef7f4; border-left: 5px solid #107c41; padding: 15px; margin: 20px 0; border-radius: 4px; }
+        .badge-dev { display: inline-block; background-color: #fff3cd; color: #b75c00; border: 1px solid #f5b041; font-weight: bold; font-size: 0.78em; padding: 1px 7px; border-radius: 4px; margin-left: 5px; text-transform: uppercase; vertical-align: middle; }
+        .alert { background-color: #fde7e9; border-left: 5px solid #d83b01; padding: 15px; margin: 20px 0; border-radius: 4px; }
+        .tray-box { background-color: #e3f2fd; border-left: 5px solid #0288d1; padding: 15px; margin: 20px 0; border-radius: 4px; }
+        .floating-box { background-color: #eef7f4; border-left: 5px solid #107c41; padding: 15px; margin: 20px 0; border-radius: 4px; }
+        .warning-webrtc { background-color: #fff8e1; border-left: 5px solid #ffb300; padding: 15px; margin: 20px 0; border-radius: 4px; }
+        .email-config { background-color: #f3effa; border-left: 5px solid #7a24db; padding: 15px; margin: 20px 0; border-radius: 4px; }
+        .check-leak { background-color: #f3f2f1; border-left: 5px solid #0078d4; padding: 15px; margin: 20px 0; border-radius: 4px; }
+        .card { background-color: #fff; padding: 20px; border-radius: 6px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); border: 1px solid #edebe9; }
+        ol, ul { padding-left: 20px; }
+        li { margin-bottom: 8px; }
+        code { background-color: #f3f2f1; padding: 2px 6px; border-radius: 4px; font-family: Consolas, monospace; font-size: 0.9em; }
+        a { color: #005a9e; font-weight: bold; text-decoration: none; }
+        a:hover { text-decoration: underline; color: #0078d4; }
+    </style>
+</head>
+<body><div style="display:flex;justify-content:space-between;align-items:center;background:#fff;padding:10px 12px;border-radius:10px;border:1px solid #cbd5e1;margin-bottom:18px;box-shadow:0 2px 8px rgba(0,0,0,.06);"><div style="display:flex;gap:5px;flex-wrap:nowrap;width:100%;justify-content:space-between;"><a style="text-decoration:none;padding:5px 8px;border-radius:6px;font-weight:bold;font-size:12px;white-space:nowrap;background:#f1f5f9;color:#1e293b;" href="readmeHU.html">🇭🇺 Magyar</a><a style="text-decoration:none;padding:5px 8px;border-radius:6px;font-weight:bold;font-size:12px;white-space:nowrap;background:#f1f5f9;color:#1e293b;" href="readmeEN-US.html">🇬🇧 English</a><a style="text-decoration:none;padding:5px 8px;border-radius:6px;font-weight:bold;font-size:12px;white-space:nowrap;background:#f1f5f9;color:#1e293b;" href="readmeES.html">🇪🇸 Español</a><a style="text-decoration:none;padding:5px 8px;border-radius:6px;font-weight:bold;font-size:12px;white-space:nowrap;background:#f1f5f9;color:#1e293b;" href="readmePT.html">🇵🇹 Português</a><a style="text-decoration:none;padding:5px 8px;border-radius:6px;font-weight:bold;font-size:12px;white-space:nowrap;background:#16593b;color:#fff;" href="readmeTR.html">🇹🇷 Türkçe</a><a style="text-decoration:none;padding:5px 8px;border-radius:6px;font-weight:bold;font-size:12px;white-space:nowrap;background:#f1f5f9;color:#1e293b;" href="readmeRU.html">🇷🇺 Русский</a><a style="text-decoration:none;padding:5px 8px;border-radius:6px;font-weight:bold;font-size:12px;white-space:nowrap;background:#f1f5f9;color:#1e293b;" href="readmeDE.html">🇩🇪 Deutsch</a><a style="text-decoration:none;padding:5px 8px;border-radius:6px;font-weight:bold;font-size:12px;white-space:nowrap;background:#f1f5f9;color:#1e293b;" href="readmePL.html">🇵🇱 Polski</a><a style="text-decoration:none;padding:5px 8px;border-radius:6px;font-weight:bold;font-size:12px;white-space:nowrap;background:#f1f5f9;color:#1e293b;" href="readmeCS.html">🇨🇿 Čeština</a></div></div>
+
+    <!-- TOP BASSIANA BANNER -->
+    <div class="hero-banner">
+        <div class="hero-logo">B</div>
+        <div class="hero-content">
+            <h1>BASSIANA-VPN-ROTATOR</h1>
+            <div class="hero-subtitle">SYSTEM</div>
+            <div class="hero-tagline">OTOMATİK WIREGUARD VE WARP TÜNELLERİ &bull; SIFIR YÜK &bull; SİSTEM TEPSİSİ MOTORU</div>
+            <div class="hero-badges">
+                <span class="hero-badge">OTO IP DEĞİŞİMİ</span>
+                <span class="hero-badge">BANKACILIK MODU</span>
+                <span class="hero-badge teal">WARP GEÇİŞİ</span>
+            </div>
+        </div>
+    </div>
+
+    <h1>Bassiana-VPN-Rotator Sistemini seçtiğiniz için teşekkür ederiz!</h1>
+    <p>Kurulumdan sonra yazılım <strong>10 günlük tam özellikli Deneme Sürümü</strong> ile kullanılabilir; bu sürenin ardından geçerli bir seri anahtarı ile sınırsız kullanım etkinleştirilebilir.</p>
+
+    <!-- WHAT IS THIS PROGRAM? (TRAY ENGINE) -->
+    <div class="engine-box">
+        <strong style="color: #107c41; text-transform: uppercase;">BU PROGRAM NEDİR? – HAFİF WINDOWS SİSTEM TEPSİSİ MOTORU:</strong><br>
+        <strong>Bassiana-VPN-Rotator</strong>, bellek tüketen ağır pencereler olmadan (<em>Zero Bloat</em>) WireGuard ve Cloudflare WARP şifreli tünellerini otomatikleştiren, düşük kaynak tüketimli bir arka plan Windows <strong>Sistem Tepsisi (System Tray) Motorudur</strong>:
+        <ul style="margin-top: 8px; margin-bottom: 0;">
+            <li><strong>Otomatik IP Değişimi:</strong> Belirlediğiniz özel aralıkta (1–1440 dakika) sunucuları ve harici IP adresinizi otomatik olarak değiştirir.</li>
+            <li><strong>Bankacılık Modu (Rotasyonu Duraklat):</strong> Aktif VPN korumanızı kesintiye uğratmadan sunucu değişimini tek tıkla (15, 30, 60 dakika veya 2 saatliğine) duraklatın.</li>
+            <li><strong>Anında WARP Geçişi:</strong> İstediğiniz zaman tek bir tıklamayla sabit bir Cloudflare WARP tüneline manuel olarak geçiş yapın.</li>
+            <li><strong>Modern Arayüz ve 15 Dil:</strong> Dahili <strong>Karanlık Mod (Dark Mode)</strong> ve seçilebilir 15 arayüz dili.</li>
+            <li><strong>Akıllı Bekleme (Cooldown) Yönetimi:</strong> Bir sunucuya geçici olarak erişilemiyorsa motor, yapılandırma (<code>.conf</code>) dosyasını otomatik olarak <code>C:\VPN\Cooldown</code> klasörüne taşır ve <strong>12 saat</strong> sonra (veya aktif sunucu kalmazsa <strong>hemen</strong>) rotasyona geri yükler.</li>
+        </ul>
+    </div>
+    
+    <div class="alert">
+        <strong style="color: #d83b01;">ÖNEMLİ DUYURU (Ağ Yapılandırması Geçerliliği):</strong> 
+        VPN Rotator yazılımının kendisi <u>asla sona ermez</u> ve süresiz olarak kullanılabilir! Ancak ağ sağlayıcılarının güvenlik politikaları nedeniyle indirilen ve oluşturulan VPN yapılandırma (<code>.conf</code>) dosyaları en fazla 12–15 ay geçerli kalır. 1 yıl sonra yazılım bozulmaz; kesintisiz çalışma için yapılandırma dosyalarınızı yeniden indirmeniz veya oluşturmanız yeterlidir. Kurulum paketi kullanıma hazır 1'er adet demo dosyası içerir. Gerçek ve çeşitli bir IP rotasyonu için <code>C:\VPN</code> klasörüne en az <strong>15 WireGuard</strong> ve <strong>2 WARP</strong> dosyası yerleştirmeniz önerilir! Dosyayı mutlaka WARP1 olarak adlandırmalısınız, aksi takdirde bağlanmayacaktır!
+    </div>
+    <div class="tray-box">
+        <h3 style="color: #005a9e; margin-top: 0; font-size: 16px; text-transform: uppercase;">
+            SİSTEM TEPSİSİ SİMGESİ İŞLEVLERİ VE DURUM GÖSTERGELERİ:
+        </h3>
+        <p style="margin-bottom: 14px; line-height: 1.5;">
+            Kurulum ve başlatmanın ardından program simgesi Windows Sistem Tepsisinde saatin yanında görünür (gizliyse gizli simgeleri görmek için küçük yukarı oka tıklayın). Simgenin rengi ve şekli mevcut koruma durumunuzu anında gösterir:
+        </p>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: stretch; margin-bottom: 16px;">
+            <div style="flex: 1; min-width: 190px; background: #fff; border: 1px solid #cce3de; border-radius: 6px; padding: 10px;">
+                <div style="background: #107c41; color: #fff; padding: 7px; border-radius: 4px; text-align: center; font-size: 13px; margin-bottom: 6px;">
+                    <strong>KORUMALI (WireGuard - Oto)</strong><br><span style="font-size: 11px;">IP: 45.82.64.228 (NL) <span style="display:inline-block;width:7px;height:7px;background:#7dff9b;border:1px solid #fff;border-radius:50%;vertical-align:middle;"></span><br><span style="font-size:12px;opacity:0.95;">Sonraki değişim: 06:26 dk</span></span>
+                </div>
+                <div style="font-size: 12.5px;">🟢 <strong>Onay işaretli yeşil kalkan:</strong> Otomatik WireGuard rotasyonu etkin; bağlantınız korunuyor.</div>
+            </div>
+            <div style="flex: 1; min-width: 190px; background: #fff; border: 1px solid #cce3de; border-radius: 6px; padding: 10px;">
+                <div style="background: #107c41; color: #fff; padding: 7px; border-radius: 4px; text-align: center; font-size: 13px; margin-bottom: 6px;">
+                    <strong>KORUMALI (WARP - Manuel)</strong><br><span style="font-size: 11px;">IP: 104.xxx.xxx.103 (US)</span>
+                </div>
+                <div style="font-size: 12.5px;">🔄 <strong>Mavi-turuncu kalkan:</strong> Manuel sabit Cloudflare WARP tüneli moduna geçildi.</div>
+            </div>
+            <div style="flex: 1; min-width: 190px; background: #fff; border: 1px solid #f1c0c0; border-radius: 6px; padding: 10px;">
+                <div style="background: #c50f1f; color: #fff; padding: 7px; border-radius: 4px; text-align: center; font-size: 13px; margin-bottom: 6px;">
+                    <strong>VPN ROTASYONU DURDURULDU</strong><br><span style="font-size: 11px;">Gerçek IP: 88.xxx.xxx.x (TR)</span>
+                </div>
+                <div style="font-size: 12.5px;">🔴 <strong>Kırmızı simge:</strong> Uyarı! Rotasyon durduruldu; gerçek IP adresiniz açıkta.</div>
+            </div>
+        </div>
+        <ul style="margin: 0 0 18px 0; padding-left: 20px; line-height: 1.5; font-size: 13.5px;">
+            <li style="margin-bottom: 6px;"><strong>Durum Kontrolü (Fareyle Üzerine Gelme):</strong> Tepsi simgesinin üzerine gelindiğinde etkin modu, mevcut IP adresini, ülke kodunu ve <strong>bir sonraki rotasyona kalan süreyi</strong> gösteren renkli bir ipucu penceresi açılır. <strong>İpucu penceresine tıklamak IP adresini anında panonuza kopyalar</strong>.</li>
+            <li><strong>Hızlı Menü (Tepsi Simgesine Sağ Tıklama):</strong> Tüm kontrol özelliklerine bağlam menüsünden anında erişilebilir:
+                <ul style="margin-top: 6px; line-height: 1.6;">
+                    <li><strong>Rotasyonu Duraklat (IP'yi Koru):</strong> Mevcut IP adresinizi korumak için otomatik değişimi anında duraklatır.</li>
+                    <li><strong>Şimdi Sonraki WireGuard Sunucusu:</strong> Zamanlayıcıyı atlar ve hemen rastgele yeni bir WireGuard sunucusuna bağlanır.</li>
+                    <li><strong>Belirli Bir Sunucu Seç (Manuel Seçim):</strong> <code>C:\VPN</code> içindeki tüm kullanılabilir <code>.conf</code> sunucu profillerini listeleyen bayrak kodlu bir alt menü açar (ör. Hollanda, Polonya, Norveç, Romanya, İsviçre, ABD, Japonya), böylece tek tıkla tercih ettiğiniz ülkeye bağlanabilirsiniz.</li>
+                    <li><strong>Rotasyonu Duraklat (Bankacılık)...:</strong> Aktif VPN bağlantınızı kesintisiz tutarken otomatik sunucu değişimine zamanlı bir duraklatma (<strong>15 dk, 30 dk, 60 dk veya 2 saat</strong>) ayarlamak için bir açılır pencere açar. Çevrimiçi bankacılık, alışveriş veya görüntülü aramalar için idealdir (<em>"Duraklatmayı Şimdi Sürdür"</em> ile istediğiniz zaman iptal edilebilir).</li>
+                    <li><strong>WARP'a Geç (WireGuard KAPALI) / WireGuard'a Dön:</strong> Sabit Cloudflare WARP tüneli ile otomatik WireGuard rotasyonu arasında tek tıkla geçiş yapar.</li>
+                    <li><strong>VPN İstisnaları (Web Siteleri)...</strong> <span class="badge-dev">🚧 Geliştirme Aşamasında</span>: Gelecekteki bir güncellemede bu özellik, VPN'i atlayacak web sitelerini belirlemenize olanak tanıyacaktır (Bölünmüş Tünelleme / Split Tunneling). <em>(Bu menü öğesi şu anda aktif geliştirme aşamasındadır.)</em></li>
+                    <li><strong>Günlük Dosyasını Aç – LOG:</strong> Bağlantı olaylarını ve rotasyonları incelemek için ayrıntılı etkinlik günlüğünü açar.</li>
+                    <li><strong>Yapılandırma Klasörünü Aç (C:\VPN):</strong> Yeni <code>.conf</code> sunucu dosyalarını bırakabileceğiniz program dizinini doğrudan açar.</li>
+                    <li><strong>E-posta Uyarı Ayarları:</strong> Beklenmeyen kapanmalar veya sunucu kesintileri için anında e-posta bildirimlerini (Gmail, Yahoo, Outlook, AOL, iCloud, Comcast veya özel SMTP) yapılandırmak üzere grafiksel bir pencere açar.</li>
+                    <li><strong>Rotasyon Aralığını Ayarla...:</strong> <strong>1 ile 1440 dakika</strong> (24 saat) arasında özel bir sunucu değiştirme aralığı belirlemenizi sağlar.</li>
+                    <li><strong>IP ve WebRTC Sızıntı Testi:</strong> Korumanızı anında doğrulamak için tarayıcınızda bağımsız bir sızıntı testi web sitesi açar.</li>
+                    <li><strong>Yardım ve Kılavuzu Aç / Hakkında ve Kayıt:</strong> Bu belgelerin yanı sıra 10 günlük deneme durumunu ve seri anahtarı etkinleştirme penceresini açar.</li>
+                    <li><strong>Windows ile Başlat ve Karanlık Mod:</strong> Otomatik Windows başlangıcını ve modern Karanlık Mod temasını açıp kapatır.</li>
+                    <li><strong>Dil (Language):</strong> Yeniden başlatmaya gerek kalmadan <strong>15 desteklenen dil</strong> arasında anında geçiş yapar (Magyar, English, Deutsch, Español, Русский, Français, Italiano, Polski, Română, Português, Türkçe, Čeština, Slovenčina, Hrvatski, Srpski).</li>
+                </ul>
+            </li>
+            <li><strong>Otomatik Kendi Kendini İyileştirme Koruması (Watchdog):</strong> Arka planda çalışan bir izleme hizmeti VPN motorunu her dakika kontrol eder. Beklenmeyen bir sistem hatası, ağ kesintisi veya çökme durumunda, <strong>kullanıcı müdahalesi olmadan birkaç saniye içinde korumayı otomatik olarak yeniden başlatır</strong>. Manuel olarak durdurulduğunda (<em>VPN - Stop All</em>) veya WARP moduna geçildiğinde, rotasyonun istenmeden yeniden başlatılmaması için izleme duraklatılır. Ayrıca <strong>Watchdog Koruması</strong> tepsi menüsü aracılığıyla izleme istendiği zaman <strong>AÇIK / KAPALI (ON / OFF)</strong> olarak değiştirilebilir ve isteğe bağlı olarak <strong>🔑 Parola</strong> düğmesiyle özel bir parolayla korunabilir. <strong>Watchdog Koruması yapılandırılmış bir parolayla etkinleştirildiğinde, masaüstündeki <em>VPN - Stop All</em> kısayolu da parola ister; böylece yetkisiz kullanıcıların parolayı bilmeden tepsi menüsünden veya masaüstü simgesinden VPN'i ya da rotasyonu durdurması engellenir.</strong><br><strong>Not:</strong> Yeni parola alanını boş bırakıp <strong>Tamam (OK)</strong> düğmesine tıklamak parola korumasını kaldırır ve Watchdog izlemesinin parola olmadan kapatılmasına izin verir. Kayıtlı parola verileri dışarıdan değiştirilir veya silinirse, sistem güvenlik nedeniyle devre dışı bırakmayı kilitler ve yalnızca sahibi tarafından belirlenen orijinal parola girilerek geri yüklenebilir.</li>
+        </ul>
+        <!-- COMPLETE DARK MODE MENU SYSTEM -->
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-end; gap: 14px; margin-top: 16px; font-family: 'Segoe UI', sans-serif; font-size: 12px;">
+            
+            <div style="width: 265px; background: #202124; color: #e8eaed; border: 1px solid #3c4043; border-radius: 6px; padding: 0 0 6px 0; box-shadow: 0 4px 12px rgba(0,0,0,0.35); overflow: hidden;">
+                <div style="background: #146c38; color: #ffd166; font-weight: bold; text-align: center; padding: 6px 10px; letter-spacing: 0.5px; font-size: 11.5px;">BASSIANA VPN ROTATOR</div>
+                <div style="padding: 5px 12px; font-weight: bold;">Rotasyonu Duraklat - Mevcut IP'yi Koru</div>
+                <div style="padding: 4px 12px;">Şimdi Sonraki WireGuard Sunucusu</div>
+                <div style="padding: 5px 12px; background: #1e466e; color: #fff; font-weight: bold; display: flex; justify-content: space-between;"><span>Belirli Bir Sunucu Seç</span><span>▸</span></div>
+                <div style="padding: 5px 12px; display: flex; justify-content: space-between;"><span>Favori Ülkeler (CH, NL, NO, PL)</span><span>▸</span></div>
+                <div style="padding: 5px 12px; font-weight: bold; display: flex; justify-content: space-between; align-items: center;"><span>Rotasyonu Duraklat - Bankacılık</span><span style="background: #188741; color: #fff; border-radius: 50%; width: 18px; height: 18px; display: inline-flex; align-items: center; justify-content: center; font-size: 10px;">🛡</span></div>
+                <div style="padding: 6px 12px; background: linear-gradient(115deg, #104e8b 0%, #104e8b 54%, #e6edf3 54.4%, #e6edf3 55%, #d96b00 55.4%, #d96b00 100%); color: #fff; font-weight: bold; display: flex; justify-content: space-between; align-items: center;"><span>WARP'a Geç - WireGuard KAPALI</span><span style="background: #f6821f; border: 1px solid #fff; border-radius: 50%; width: 16px; height: 16px; display: inline-flex; align-items: center; justify-content: center; font-size: 10px;">⚡</span></div>
+                <div style="border-top: 1px solid #3c4043; margin: 4px 0;"></div>
+                <div style="padding: 4px 12px;">Günlük Dosyasını Aç - LOG</div>
+                <div style="padding: 5px 12px; background: #1e466e; color: #fff; font-weight: bold;">Yapılandırma Klasörünü Aç C:\VPN</div>
+                <div style="padding: 4px 12px; display: flex; justify-content: space-between;"><span>E-posta Uyarı Ayarları</span><span>▸</span></div>
+                <div style="padding: 5px 12px; background: #1e466e; color: #fff; font-weight: bold; display: flex; justify-content: space-between;"><span>Watchdog Koruması</span><span>▸</span></div>
+                <div style="padding: 4px 12px;">Rotasyon Aralığını Ayarla...</div>
+                <div style="padding: 5px 12px; background: #1e466e; color: #fff; font-weight: bold; display: flex; justify-content: space-between;"><span>Veri Kullanım Sınırı</span><span>▸</span></div>
+                <div style="padding: 4px 12px;">IP ve WebRTC Sızıntı Testi</div>
+                <div style="padding: 4px 12px;">Yardım ve Kılavuzu Aç</div>
+                <div style="padding: 5px 12px; background: #1e466e; color: #fff; font-weight: bold;">Hakkında ve Kayıt</div>
+                <div style="border-top: 1px solid #3c4043; margin: 4px 0;"></div>
+                <div style="padding: 4px 12px;">[✓] Karanlık Mod</div>
+                <div style="padding: 5px 12px; background: #c50f1f; color: #fff; font-weight: bold; display: flex; justify-content: space-between; align-items: center;"><span>Dil (Language)</span><span>🇭🇺 🇬🇧 🇩🇪 ▸</span></div>
+                <div style="padding: 6px 12px; background: #188741; color: #fff; font-weight: bold; margin-top: 2px;">Çıkış</div>
+            </div>
+
+            <div style="width: 155px; background: #202124; color: #e8eaed; border: 1px solid #3c4043; border-radius: 6px; padding: 6px 0; box-shadow: 0 4px 12px rgba(0,0,0,0.3); font-size: 11.5px;">
+                <div style="padding: 3px 10px;">🇭🇺 Magyar</div>
+                <div style="padding: 3px 10px;">🇬🇧 English</div>
+                <div style="padding: 3px 10px;">🇩🇪 Deutsch</div>
+                <div style="padding: 3px 10px;">🇪🇸 Español</div>
+                <div style="padding: 3px 10px;">🇷🇺 Русский</div>
+                <div style="padding: 3px 10px;">🇫🇷 Français</div>
+                <div style="padding: 3px 10px;">🇮🇹 Italiano</div>
+                <div style="padding: 3px 10px;">🇵🇱 Polski</div>
+                <div style="padding: 3px 10px;">🇷🇴 Română</div>
+                <div style="padding: 3px 10px;">🇵🇹 Português</div>
+                <div style="padding: 3px 10px; background: #2b593f; font-weight: bold;">🇹🇷 Türkçe ✓</div>
+                <div style="padding: 3px 10px;">🇨🇿 Čeština</div>
+                <div style="padding: 3px 10px;">🇸🇰 Slovenčina</div>
+                <div style="padding: 3px 10px;">🇭🇷 Hrvatski</div>
+                <div style="padding: 3px 10px;">🇷🇸 Srpski</div>
+            </div>
+
+            <div style="width: 150px; background: #202124; color: #e8eaed; border: 1px solid #3c4043; border-radius: 6px; padding: 6px 0; box-shadow: 0 4px 12px rgba(0,0,0,0.3); font-size: 11.5px;">
+                <div style="padding: 3px 10px;">🇳🇱 HollandFREE1</div>
+                <div style="padding: 3px 10px;">🇳🇱 HollandFREE12</div>
+                <div style="padding: 3px 10px;">🇳🇱 HollandFREE50</div>
+                <div style="padding: 3px 10px;">🇵🇱 LengyelFREE1</div>
+                <div style="padding: 3px 10px;">🇳🇴 NorvegFREE2</div>
+                <div style="padding: 3px 10px;">🇷🇴 RomanFREE5</div>
+                <div style="padding: 3px 10px; background: #2b593f; font-weight: bold;">🇨🇭 SvajcFREE9 ✓</div>
+                <div style="padding: 3px 10px;">🇨🇦 wg-CA-FREE-30</div>
+                <div style="padding: 3px 10px;">🇯🇵 wg-JP-FREE-28</div>
+                <div style="padding: 3px 10px;">🇺🇸 wg-US-FREE-27</div>
+            </div>
+        </div>
+    </div>
+    <!-- SEPARATE BLOCK: FLOATING CONTROL WINDOWS (BANKING & INTERVAL) -->
+    <div class="floating-box">
+        <h3 style="color: #107c41; margin-top: 0; font-size: 16px; text-transform: uppercase;">
+            KAYAN KONTROL PENCERELERİ (BANKACILIK MODU VE ROTASYON ARALIĞI):
+        </h3>
+        <p style="margin-bottom: 14px; font-size: 13.5px;">
+            Tepsi menüsünden erişilebilen hızlı kurulum açılır pencerelerini kullanarak, yapılandırma dosyalarını hiç düzenlemeden rotasyon duraklatmalarını ve değişim sıklığını yönetebilirsiniz:
+        </p>
+
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 22px; align-items: center; margin-bottom: 14px; font-family: 'Segoe UI', sans-serif;">
+            
+            <!-- Banking Floating Window -->
+            <div style="width: 330px; background: #202124; color: #fff; border: 1px solid #3c4043; border-radius: 6px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.25); font-size: 12.5px;">
+                <div style="background: #107c41; padding: 7px 12px; font-weight: bold; display: flex; justify-content: space-between;">
+                    <span>Rotasyonu Duraklat (Bankacılık Modu)</span><span style="background: #c50f1f; padding: 0 6px; border-radius: 2px;">X</span>
+                </div>
+                <div style="padding: 12px;">
+                    <div style="margin-bottom: 10px; font-weight: bold; font-size: 12px;">Programın sunucu değişimini ne kadar süreyle duraklatacağını seçin (Mevcut VPN bağlantınız etkin kalır):</div>
+                    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; text-align: center; font-weight: bold;">
+                        <div style="background: #107c41; border: 1px solid #2ecc71; padding: 6px; border-radius: 3px;">15 dk</div>
+                        <div style="background: #107c41; border: 1px solid #2ecc71; padding: 6px; border-radius: 3px;">30 dk</div>
+                        <div style="background: #107c41; border: 1px solid #2ecc71; padding: 6px; border-radius: 3px;">60 dk</div>
+                    </div>
+                    <div style="display: grid; grid-template-columns: 1fr 2fr; gap: 6px; text-align: center; font-weight: bold; margin-top: 6px;">
+                        <div style="background: #107c41; border: 1px solid #2ecc71; padding: 6px; border-radius: 3px;">2 saat</div>
+                        <div style="background: #c26d00; border: 1px solid #f39c12; padding: 6px; border-radius: 3px; color: #111;">Duraklatmayı Şimdi Sürdür</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Rotation Interval Floating Window -->
+            <div style="width: 265px; background: #202124; color: #fff; border: 1px solid #3c4043; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.25); font-size: 12.5px;">
+                <div style="background: #f3f2f1; color: #111; padding: 6px 12px; font-weight: bold; display: flex; justify-content: space-between;">
+                    <span>Rotasyon Aralığı (dakika)</span><span>✕</span>
+                </div>
+                <div style="padding: 14px;">
+                    <div style="margin-bottom: 8px; font-size: 12px;">Sunucu değiştirme aralığı (1 - 1440 dk):</div>
+                    <div style="display: flex; gap: 8px;">
+                        <div style="background: #111; border: 1px solid #555; padding: 4px 10px; width: 70px;">120</div>
+                        <div style="background: #2d2d2d; border: 1px solid #555; padding: 4px 16px; font-weight: bold; text-align: center; flex: 1;">Kaydet</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <ul style="margin: 0; padding-left: 20px; font-size: 13.5px;">
+            <li><strong>Rotasyonu Duraklat (Bankacılık Modu):</strong> Anında zamanlı bir duraklatma başlatmak için herhangi bir yeşil düğmeye tıklayın (mevcut IP adresiniz korunur) veya otomatik rotasyonu geri yüklemek için istediğiniz zaman turuncu <em>"Duraklatmayı Şimdi Sürdür"</em> düğmesine tıklayın.</li>
+            <li><strong>Rotasyon Aralığı (dakika):</strong> Yazılımın ne sıklıkla sunucu değiştirmesi gerektiğini dakika cinsinden girin (ör. <code>120</code> = her 2 saatte bir) ve ardından <strong>Kaydet</strong> düğmesine tıklayın.</li>
+        </ul>
+    </div>
+    <div class="warning-webrtc">
+        <strong style="color: #b78103;">GEREKLİ EK GÜVENLİK AYARI – WebRTC Sızıntı Koruması:</strong><br>
+        Arka planda VPN rotasyonu çalışıyor olsa bile modern web tarayıcıları, veri toplayan web sitelerine (ör. YouTube ve diğer video paylaşım platformları) arka planda <strong>gerçek, orijinal IP adresinizi ifşa edebilen</strong> yerleşik bir teknoloji (WebRTC) kullanır!
+        <br><br>
+        Tam anonimlik ve tarayıcı profili oluşturulmasını önlemek için tarayıcınıza bu güvenlik açığını tek tıkla kapatan ücretsiz <strong>WebRTC Control</strong> uzantısını yüklemeniz <strong>şiddetle önerilir</strong>:
+        <ul>
+            <li><a href="https://google.com" target="_blank">Google Chrome / Edge / Opera / Brave için uzantıyı indir</a></li>
+            <li><a href="https://mozilla.org" target="_blank">Mozilla Firefox için uzantıyı indir</a></li>
+        </ul>
+        <em>Kurulumdan sonra WebRTC sızıntılarının tamamen engellendiğinden emin olmak için uzantı simgesinin mavi/etkin duruma geçtiğini kontrol edin!</em>
+    </div>
+
+    <div class="email-config">
+        <strong style="color: #7a24db; font-size: 15px;">PRO SİSTEM BİLDİRİMLERİ – Çoklu Sağlayıcı E-posta Uyarıları (İsteğe Bağlı):</strong><br>
+        Yazılım dahili bir otomatik SMTP e-posta modülü içerir. Bilgisayarınız kapatıldığında, bir VPN sunucusu bağlantısı kesildiğinde veya beklenmeyen bir elektrik kesintisinden sonra bilgisayar yeniden başladığında anında uyarı alın.
+        <br><br>
+        <strong>Desteklenen Başlıca Sağlayıcılar (Otomatik SMTP ve Bağlantı Noktası Algılama):</strong>
+        <table style="width: 100%; border-collapse: collapse; margin: 10px 0 14px 0; font-size: 13px; background: #ffffff; border: 1px solid #d2c2eb;">
+            <thead>
+                <tr style="background: #16593b; color: #ffffff; text-align: left;">
+                    <th style="padding: 7px 10px;">Sağlayıcı</th>
+                    <th style="padding: 7px 10px;">Desteklenen Alan Adları</th>
+                    <th style="padding: 7px 10px;">Otomatik SMTP Sunucusu</th>
+                    <th style="padding: 7px 10px;">Port</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr style="border-bottom: 1px solid #eee;"><td style="padding: 6px 10px;"><strong>Google</strong></td><td style="padding: 6px 10px;">@gmail.com, @googlemail.com</td><td style="padding: 6px 10px;"><code>smtp.gmail.com</code></td><td style="padding: 6px 10px;">587</td></tr>
+                <tr style="border-bottom: 1px solid #eee; background: #f9fbfa;"><td style="padding: 6px 10px;"><strong>Microsoft</strong></td><td style="padding: 6px 10px;">@outlook.com, @hotmail.com, @live.com, @msn.com</td><td style="padding: 6px 10px;"><code>smtp-mail.outlook.com</code></td><td style="padding: 6px 10px;">587</td></tr>
+                <tr style="border-bottom: 1px solid #eee;"><td style="padding: 6px 10px;"><strong>Yahoo</strong></td><td style="padding: 6px 10px;">@yahoo.com, @ymail.com, @rocketmail.com, @yahoo.*</td><td style="padding: 6px 10px;"><code>smtp.mail.yahoo.com</code></td><td style="padding: 6px 10px;">587</td></tr>
+                <tr style="border-bottom: 1px solid #eee; background: #f9fbfa;"><td style="padding: 6px 10px;"><strong>AOL</strong></td><td style="padding: 6px 10px;">@aol.com</td><td style="padding: 6px 10px;"><code>smtp.aol.com</code></td><td style="padding: 6px 10px;">587</td></tr>
+                <tr style="border-bottom: 1px solid #eee;"><td style="padding: 6px 10px;"><strong>Apple</strong></td><td style="padding: 6px 10px;">@icloud.com, @me.com, @mac.com</td><td style="padding: 6px 10px;"><code>smtp.mail.me.com</code></td><td style="padding: 6px 10px;">587</td></tr>
+                <tr style="border-bottom: 1px solid #eee; background: #f9fbfa;"><td style="padding: 6px 10px;"><strong>Comcast</strong></td><td style="padding: 6px 10px;">@comcast.net</td><td style="padding: 6px 10px;"><code>smtp.comcast.net</code></td><td style="padding: 6px 10px;">587</td></tr>
+                <tr><td style="padding: 6px 10px;"><strong>Özel SMTP</strong></td><td style="padding: 6px 10px;">Herhangi bir kurumsal veya özel alan adı</td><td style="padding: 6px 10px;"><code>https://alanadiniz.com</code> (Düzenlenebilir)</td><td style="padding: 6px 10px;">587 / 465</td></tr>
+            </tbody>
+        </table>
+        <strong>Adım adım kurulum (manuel dosya düzenlemesi gerekmez):</strong>
+        <ol style="margin-top: 8px; margin-bottom: 12px;">
+            <li>Windows Sistem Tepsisindeki <strong>Yeşil Kalkan</strong> simgesine <strong>sağ tıklayın</strong> ve <strong>"E-posta Uyarı Ayarları"</strong> öğesini seçin.</li>
+            <li><strong>Gönderen E-posta Adresi</strong> ve <strong>Alıcı E-posta Adresi</strong> alanlarını girin. <strong>SMTP Kullanıcı Adı</strong>, <strong>SMTP Sunucusu</strong> ve <strong>Bağlantı Noktası (Port)</strong> otomatik olarak doldurulur (SSL Port <code>465</code> dahil olmak üzere istediğiniz zaman özelleştirilebilir).</li>
+            <li><strong>Uygulama Parolası (App Password)</strong> alanına, e-posta hesabınızın güvenlik ayarlarında oluşturulan uygulamaya özel parolayı girin (Gmail, Yahoo, AOL, Apple iCloud ve Microsoft için gereklidir). <strong style="color: #d83b01;">Önemli:</strong> Normal web oturum açma parolanızı kullanmayın! Boşluklar otomatik olarak kaldırılır ve parola Windows DPAPI ile şifrelenir.</li>
+            <li>Yazılımı birden fazla bilgisayarda çalıştırıyorsanız isteğe bağlı olarak bir <strong>Makine Tanımlayıcısı</strong> (ör. <code>Lenovo</code>, <code>Dell</code> veya <code>PC-1</code>) girin.</li>
+            <li>Mavi <strong>"Test E-postası"</strong> düğmesine tıklayın! Test mesajı ulaştıktan sonra yeşil <strong>"Kaydet"</strong> düğmesine tıklayın (ayarlar güvenli bir şekilde <code>config.file</code> içinde saklanır).</li>
+        </ol>
+        <em>İpucu: Ne VPN rotasyonu ne de masaüstü tepsi simgesi <strong>bu ayarı gerektirir</strong>. Boş bırakırsanız yazılım paketi arka planda %100 güvenlikle çalışmaya devam edecektir!</em>
+    </div>
+    <h2>1. WireGuard Yapılandırmalarını (.conf) Edinme</h2>
+    <p>Yazılım, WireGuard uyumlu herhangi bir VPN sağlayıcısı (ücretsiz veya ücretli/Pro katmanlar) ya da kendi sunucunuz tarafından oluşturulan standart <code>.conf</code> yapılandırma dosyalarıyla çalışır:</p>
+    <ul>
+        <li>Seçtiğiniz VPN sağlayıcısının hesap portalına (veya kendi WireGuard sunucu kontrol panelinize) giriş yapın.</li>
+        <li><strong>WireGuard yapılandırması / Manuel kurulum</strong> indirme bölümüne gidin.</li>
+        <li>Tercih ettiğiniz ülkeleri ve sunucuları seçin, ardından oluşturulan <code>.conf</code> dosyalarını indirin (çeşitli bir IP rotasyonu için en az 10–15 farklı sunucu profili önerilir).</li>
+        <li>İndirilen <code>.conf</code> dosyalarını doğrudan <code>C:\VPN</code> klasörüne kopyalayın.</li>
+    </ul>
+
+    <div class="check-leak">
+        <strong style="color: #0078d4;">GÜVENLİĞİNİZİ DOĞRULAYIN – IP ve Sızıntı Testi:</strong><br>
+        Rotasyonu başlattıktan ve WebRTC Control uzantısını etkinleştirdikten sonra aşağıdaki bağımsız test web sitelerini ziyaret edin. Sonuçlarda ne gerçek internet servis sağlayıcınız (ISS) ne de gerçek IP adresiniz görünmüyorsa korumanız %100 etkindir:
+        <ul>
+            <li><a href="https://ipleak.net" target="_blank">IPLeak.net – Tam IP ve WebRTC Sızıntı Kontrolü</a></li>
+            <li><a href="https://browserleaks.com" target="_blank">BrowserLeaks.com – Özel WebRTC Test Sayfası</a></li>
+        </ul>
+    </div>
+
+    <!-- NEW BLOCK: LIVE TRAFFIC MONITOR & TRAFFIC LIMIT -->
+    <div class="floating-box">
+        <h3 style="color: #107c41; margin-top: 0; font-size: 16px; text-transform: uppercase;">
+            TRAFİK SINIRI VE CANLI BANT GENİŞLİĞİ İZLEYİCİ (KESİNTİSİZ İNDİRMELER):
+        </h3>
+        <p style="margin-bottom: 14px; font-size: 13.5px;">
+            Motor, WireGuard tünelindeki canlı veri aktarım hızını sürekli olarak ölçer. Aktif bir indirme, yükleme veya yüksek bit hızlı yayın sırasında rotasyon zamanlayıcısı dolarsa, trafik yapılandırdığınız eşiğin altına düşene kadar sunucu değişimi <strong>otomatik olarak ertelenir</strong> (tepsi durumu yeşil kalır ve aktif sunucu IP'niz korunur):
+        </p>
+
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 22px; align-items: center; margin-bottom: 10px; font-family: 'Segoe UI', sans-serif;">
+            <div style="width: 230px; background: #202124; color: #e8eaed; border: 1px solid #3c4043; border-radius: 6px; padding: 6px 0; box-shadow: 0 4px 12px rgba(0,0,0,0.28); font-size: 12.5px;">
+                <div style="padding: 5px 12px; color: #6effa0; font-weight: bold;">📶 Canlı trafik: 1 420 KB/s</div>
+                <div style="padding: 4px 12px; color: #dcf5e8; font-weight: bold;">🛡️ Sınır: 500 KB/s</div>
+                <div style="border-top: 1px solid #3c4043; margin: 5px 0;"></div>
+                <div style="padding: 5px 12px; font-weight: bold;">⚙️ Trafik Sınırı...</div>
+            </div>
+
+            <div style="width: 390px; background: #202124; color: #fff; border: 2px solid #188741; border-radius: 6px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.28); font-size: 12.5px;">
+                <div style="background: #188741; padding: 7px 12px; font-weight: bold; display: flex; justify-content: space-between;">
+                    <span>Trafik Sınırı</span><span style="background: #d71919; padding: 0 7px; border-radius: 2px;">X</span>
+                </div>
+                <div style="padding: 12px;">
+                    <div style="margin-bottom: 10px; font-weight: bold; color: #e8eaed;">☑️ Yüksek veri trafiğinin üzerinde sunucu değiştirme</div>
+                    <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 12px;">
+                        <div style="flex: 1; height: 6px; background: #3c4043; border-radius: 3px; position: relative;">
+                            <div style="width: 22%; height: 100%; background: #2ecc71; border-radius: 3px;"></div>
+                        </div>
+                        <div style="background: #111; border: 1px solid #555; padding: 3px 10px; border-radius: 3px; font-weight: bold;">500</div>
+                        <span style="font-weight: bold;">KB/s</span>
+                    </div>
+                    <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; text-align: center; font-weight: bold; font-size: 11.5px;">
+                        <div style="background: #3c444c; padding: 6px; border-radius: 3px;">250 KB/s</div>
+                        <div style="background: #3c444c; padding: 6px; border-radius: 3px;">500 KB/s</div>
+                        <div style="background: #3c444c; padding: 6px; border-radius: 3px;">1 MB/s</div>
+                        <div style="background: #3c444c; padding: 6px; border-radius: 3px;">2.5 MB/s</div>
+                    </div>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; text-align: center; font-weight: bold; margin-top: 10px;">
+                        <div style="background: #188741; padding: 6px; border-radius: 3px;">Kaydet</div>
+                        <div style="background: #4b555f; padding: 6px; border-radius: 3px;">Kapat</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="floating-box">
+        <h3 style="color:#107c41;margin-top:0;font-size:16px;text-transform:uppercase;">GELİŞMİŞ YÖNLENDİRME, CANLI SUNUCU DURUMU VE AKILLI BİLDİRİMLER:</h3>
+        <p style="margin-bottom:12px;font-size:13.5px;"><strong>Evrensel WireGuard Uyumluluğu (Ücretsiz ve Pro Sağlayıcılar):</strong> Motor, ister ücretsiz veya ücretli WireGuard uyumlu bir VPN sağlayıcısından, ister kendi özel VPS sunucunuzdan olsun, <strong>herhangi bir standart WireGuard (<code>.conf</code>) yapılandırma dosyasıyla</strong> çalışır. Çok ağlı IP rotasyonu için birden fazla sağlayıcıyı <code>C:\VPN</code> klasöründe bir arada bile kullanabilirsiniz.</p>
+        <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:18px;align-items:flex-start;margin:16px 0;font-family:'Segoe UI',sans-serif;">
+            <div style="width:225px;background:#202124;color:#e8eaed;border:1px solid #3c4043;border-radius:6px;padding:6px 0;box-shadow:0 4px 12px rgba(0,0,0,0.28);font-size:12px;">
+                <div style="padding:5px 12px;border-bottom:1px solid #3c4043;color:#9aa0a6;">Tüm Ülkeler (Filtre KAPALI)</div>
+                <div style="padding:5px 12px;background:#188741;color:#fff;font-weight:bold;display:flex;justify-content:space-between;"><span>🇳🇱 Hollanda (NL)</span><span>✔</span></div>
+                <div style="padding:5px 12px;display:flex;justify-content:space-between;"><span>🇳🇴 Norveç (NO)</span><span>✔</span></div>
+                <div style="padding:5px 12px;"><span>🇨🇭 İsviçre (CH)</span></div>
+                <div style="padding:5px 12px;"><span>🇺🇸 Amerika Birleşik Devletleri (US)</span></div>
+            </div>
+            <div style="width:225px;background:#202124;color:#e8eaed;border:1px solid #3c4043;border-radius:6px;padding:6px 0;box-shadow:0 4px 12px rgba(0,0,0,0.28);font-size:12px;">
+                <div style="padding:5px 12px;display:flex;justify-content:space-between;align-items:center;"><span>🇳🇱 HollandFREE88 ✔</span><span style="color:#2ecc71;font-size:14px;">●</span></div>
+                <div style="padding:5px 12px;display:flex;justify-content:space-between;align-items:center;"><span>🇳🇴 wg-NO-FREE-4</span><span style="color:#2ecc71;font-size:14px;">●</span></div>
+                <div style="padding:5px 12px;display:flex;justify-content:space-between;align-items:center;"><span>🇺🇸 wg-US-FREE-27</span><span style="color:#f1c40f;font-size:14px;">●</span></div>
+                <div style="padding:5px 12px;display:flex;justify-content:space-between;align-items:center;"><span>🇯🇵 wg-JP-FREE-28</span><span style="color:#e74c3c;font-size:14px;">●</span></div>
+            </div>
+            <div style="width:190px;background:#202124;color:#e8eaed;border:1px solid #3c4043;border-radius:6px;padding:10px;box-shadow:0 4px 12px rgba(0,0,0,0.28);font-size:12px;text-align:center;">
+                <div style="font-weight:bold;margin-bottom:8px;color:#fff;">E-posta Uyarı Ayarları</div>
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:6px;font-weight:bold;">
+                    <div style="background:#188741;padding:6px;border-radius:4px;color:#fff;">✔ AÇIK</div>
+                    <div style="background:#c50f1f;padding:6px;border-radius:4px;color:#fff;">KAPALI</div>
+                </div>
+                <div style="background:#3c4043;padding:6px;border-radius:4px;font-weight:bold;">⚙ SMTP...</div>
+            </div>
+        </div>
+        <ul style="margin:0;padding-left:20px;font-size:13.5px;">
+            <li><strong>Favori Ülkeler Filtresi:</strong> Otomatik rotasyonun yalnızca seçtiğiniz konumlardaki sunucuları seçmesi için bir veya daha fazla tercih edilen ülke (ör. <code>NL, NO</code>) belirleyin. Tam küresel rotasyonu geri yüklemek için istediğiniz zaman <em>"Tüm Ülkeler (Filtre KAPALI)"</em> öğesini seçin.</li>
+            <li><strong>Canlı Sunucu Durum Noktaları:</strong> <em>"Belirli Bir Sunucu Seç"</em> alt menüsünde her sunucunun sağında canlı bir durum göstergesi bulunur: <strong style="color:#107c41;">Yeşil</strong> (hızlı ve çevrimiçi), <strong style="color:#b78103;">Sarı</strong> (daha yüksek gecikmeli çevrimiçi, ör. denizaşırı) veya <strong style="color:#c50f1f;">Kırmızı</strong> (aşırı yüklü veya erişilemiyor).</li>
+            <li><strong>Hızlı E-posta Uyarısı Anahtarı (AÇIK / KAPALI):</strong> Evden çalışırken tek tıkla e-posta bildirimlerini geçici olarak devre dışı bırakın. <strong>KAPALI</strong> bırakılırsa, siz tekrar <strong>AÇIK</strong> konuma getirene kadar Windows yeniden başlatıldıktan sonra bile e-posta uyarıları devre dışı kalır.</li>
+        </ul>
+    </div>
+
+    <div style="max-width: 960px; margin: 28px auto 32px auto; padding: 20px 24px; background: #f4faf6; border: 2px solid #188741; border-radius: 8px; box-shadow: 0 3px 10px rgba(0,0,0,0.06); font-family: 'Segoe UI', Tahoma, sans-serif; color: #1b2e24;">
+        <h3 style="margin: 0 0 10px 0; color: #125c32; font-size: 17px; display: flex; align-items: center; gap: 8px;">
+            <span>⚖️</span> <span>Üçüncü Taraf Ücretsiz Bileşenler ve Fikri Mülkiyet</span>
+        </h3>
+        <p style="margin: 0 0 10px 0; line-height: 1.6; font-size: 14px;">
+            <strong>Bassiana VPN Rotator</strong> kurulum paketi ve temel çalışması aşağıdaki resmi, ücretsiz üçüncü taraf yazılım bileşenlerini kullanır:
+        </p>
+        <ul style="margin: 0 0 12px 20px; padding: 0; line-height: 1.7; font-size: 14px;">
+            <li><strong>Inno Setup Kurulum Sistemi:</strong> <a href="https://jrsoftware.org" target="_blank" rel="noopener noreferrer" style="color: #188741; font-weight: bold; text-decoration: underline;">https://jrsoftware.org</a></li>
+            <li><strong>WireGuard 1.1.1 VPN İstemcisi ve Tünel Motoru:</strong> <a href="https://wireguard.com" target="_blank" rel="noopener noreferrer" style="color: #188741; font-weight: bold; text-decoration: underline;">https://wireguard.com</a></li>
+        </ul>
+        <div style="margin-top: 14px; padding: 14px 18px; background: linear-gradient(135deg, #132a1e 0%, #1b4332 100%); border-left: 5px solid #2ecc71; border-radius: 6px; color: #f1f8f4; font-size: 14.5px; line-height: 1.65; font-weight: 600; box-shadow: 0 3px 8px rgba(0,0,0,0.14);">🛡️ 
+            Otomatik VPN rotasyon motoru, bant genişliği duyarlı trafik sınırlayıcı, Kill-Switch koruması, Windows sistem tepsisi arayüzü, kapanma bildirim hizmeti ve lisanslama güvenliği dahil olmak üzere diğer tüm yazılım bileşenleri geliştirici <span style="color: #ffd166 !important; font-weight: 800; letter-spacing: 0.4px;">Bassiana-VPN-Software</span>'in münhasır fikri mülkiyetidir.
+        </div>
+    </div>
+
+    <div style="max-width:960px;margin:28px auto;padding:20px;background:linear-gradient(135deg, #0f2419 0%, #1b4332 100%);border:2px solid #2ecc71;color:#f1f8f4;border-radius:8px;">
+        <h3 style="margin:0 0 10px 0;color:#ffd166;">🔑 Lisanslama ve Ömür Boyu Etkinleştirme</h3>
+        <p>10 Günlük Ücretsiz Deneme dahildir. Deneme süresinden sonra HWID'ye bağlı Ömür Boyu Lisans Anahtarı gereklidir.</p>
+        <a href="https://kotya6.gumroad.com/l/dacvu" target="_blank" style="display:inline-block;padding:10px 20px;background:#ffd166;color:#0f2419;font-weight:800;text-decoration:none;border-radius:6px;border:1px solid #b8860b;">👉 Gumroad'dan Ömür Boyu Lisans Satın Al</a>
+    </div>
+    <hr>
+    <div style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px;padding:16px;font-size:13px;color:#334155;margin-top:20px;">
+        <p style="margin:0 0 8px 0;"><strong>Fikri Mülkiyet ve Sorumluluk Sınırlaması (EULA):</strong> Bassiana VPN Rotator, <strong>BASSIANA-SOFTWARE-SYSTEM</strong>'in münhasır fikri mülkiyetidir. Tüm hakları saklıdır. Bu yazılım hiçbir garanti olmaksızın OLDUĞU GİBİ sağlanmaktadır. <strong>BASSIANA-SOFTWARE-SYSTEM</strong>; yazılımın çalışmasından veya hatalı/kötüye kullanımından kaynaklanan doğrudan veya dolaylı zararlardan, ağ kesintilerinden, veri kaybından veya herhangi bir sonuçtan sorumlu tutulamaz.</p>
+        <p style="margin:0;"><strong>Destek ve HWID Değişimi:</strong> Her lisans tek bir bilgisayarın Donanım Kimliğine (HWID) bağlıdır. Windows yeniden kurulumu veya donanım değişikliği durumunda, ücretsiz yedek anahtar talep etmek için orijinal sipariş numaranızı ve yeni HWID bilginizi iletin.</p>
+    </div>
+</body>
+</html>
+
+
+
+
+

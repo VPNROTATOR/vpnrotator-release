@@ -1,0 +1,404 @@
+﻿<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>BASSIANA-VPN-ROTATOR - Informações Importantes e Guia do Utilizador</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; max-width: 840px; margin: 30px auto; padding: 20px; background-color: #faf9f8; }
+        h1 { color: #0078d4; border-bottom: 2px solid #0078d4; padding-bottom: 10px; margin-bottom: 20px; }
+        h2 { color: #2b579a; margin-top: 25px; }
+        .hero-banner { background: linear-gradient(110deg, #07120c 0%, #0d261a 55%, #16593b 100%); border-radius: 8px; padding: 28px 30px; margin-bottom: 24px; color: #ffffff; display: flex; align-items: center; gap: 28px; box-shadow: 0 4px 14px rgba(0,0,0,0.18); border: 1px solid #1e6b47; overflow: hidden; }
+        .hero-logo { flex-shrink: 0; width: 110px; height: 110px; border-radius: 50%; background: radial-gradient(circle, #388e3c 0%, #1b5e20 100%); border: 4px solid #c5a832; display: flex; align-items: center; justify-content: center; font-size: 54px; font-weight: bold; font-family: Georgia, serif; color: #d4b942; box-shadow: 0 0 0 8px rgba(197, 168, 50, 0.12), 0 0 0 18px rgba(46, 204, 113, 0.08); }
+        .hero-content h1 { border: none; padding: 0; margin: 0 0 2px 0; color: #ffffff; font-size: 1.75em; letter-spacing: 1px; }
+        .hero-subtitle { color: #d4b942; font-size: 1.15em; font-weight: bold; letter-spacing: 1.5px; margin-bottom: 6px; }
+        .hero-tagline { color: #2ecc71; font-size: 0.8em; font-weight: bold; letter-spacing: 1.2px; margin-bottom: 14px; }
+        .hero-badges { display: flex; flex-wrap: wrap; gap: 10px; }
+        .hero-badge { border: 1px solid #c5a832; background: rgba(197, 168, 50, 0.12); color: #f1e08a; padding: 5px 12px; font-size: 0.75em; font-weight: bold; letter-spacing: 0.8px; border-radius: 3px; }
+        .hero-badge.teal { border-color: #2ecc71; background: rgba(46, 204, 113, 0.14); color: #7bed9f; }
+        .engine-box { background-color: #eef7f4; border-left: 5px solid #107c41; padding: 15px; margin: 20px 0; border-radius: 4px; }
+        .badge-dev { display: inline-block; background-color: #fff3cd; color: #b75c00; border: 1px solid #f5b041; font-weight: bold; font-size: 0.78em; padding: 1px 7px; border-radius: 4px; margin-left: 5px; text-transform: uppercase; vertical-align: middle; }
+        .alert { background-color: #fde7e9; border-left: 5px solid #d83b01; padding: 15px; margin: 20px 0; border-radius: 4px; }
+        .tray-box { background-color: #e3f2fd; border-left: 5px solid #0288d1; padding: 15px; margin: 20px 0; border-radius: 4px; }
+        .floating-box { background-color: #eef7f4; border-left: 5px solid #107c41; padding: 15px; margin: 20px 0; border-radius: 4px; }
+        .warning-webrtc { background-color: #fff8e1; border-left: 5px solid #ffb300; padding: 15px; margin: 20px 0; border-radius: 4px; }
+        .email-config { background-color: #f3effa; border-left: 5px solid #7a24db; padding: 15px; margin: 20px 0; border-radius: 4px; }
+        .check-leak { background-color: #f3f2f1; border-left: 5px solid #0078d4; padding: 15px; margin: 20px 0; border-radius: 4px; }
+        .card { background-color: #fff; padding: 20px; border-radius: 6px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); border: 1px solid #edebe9; }
+        ol, ul { padding-left: 20px; }
+        li { margin-bottom: 8px; }
+        code { background-color: #f3f2f1; padding: 2px 6px; border-radius: 4px; font-family: Consolas, monospace; font-size: 0.9em; }
+        a { color: #005a9e; font-weight: bold; text-decoration: none; }
+        a:hover { text-decoration: underline; color: #0078d4; }
+    </style>
+</head>
+<body><div style="display:flex;justify-content:space-between;align-items:center;background:#fff;padding:10px 12px;border-radius:10px;border:1px solid #cbd5e1;margin-bottom:18px;box-shadow:0 2px 8px rgba(0,0,0,.06);"><div style="display:flex;gap:5px;flex-wrap:nowrap;width:100%;justify-content:space-between;"><a style="text-decoration:none;padding:5px 8px;border-radius:6px;font-weight:bold;font-size:12px;white-space:nowrap;background:#f1f5f9;color:#1e293b;" href="readmeHU.html">🇭🇺 Magyar</a><a style="text-decoration:none;padding:5px 8px;border-radius:6px;font-weight:bold;font-size:12px;white-space:nowrap;background:#f1f5f9;color:#1e293b;" href="readmeEN-US.html">🇬🇧 English</a><a style="text-decoration:none;padding:5px 8px;border-radius:6px;font-weight:bold;font-size:12px;white-space:nowrap;background:#f1f5f9;color:#1e293b;" href="readmeES.html">🇪🇸 Español</a><a style="text-decoration:none;padding:5px 8px;border-radius:6px;font-weight:bold;font-size:12px;white-space:nowrap;background:#16593b;color:#fff;" href="readmePT.html">🇵🇹 Português</a><a style="text-decoration:none;padding:5px 8px;border-radius:6px;font-weight:bold;font-size:12px;white-space:nowrap;background:#f1f5f9;color:#1e293b;" href="readmeTR.html">🇹🇷 Türkçe</a><a style="text-decoration:none;padding:5px 8px;border-radius:6px;font-weight:bold;font-size:12px;white-space:nowrap;background:#f1f5f9;color:#1e293b;" href="readmeRU.html">🇷🇺 Русский</a><a style="text-decoration:none;padding:5px 8px;border-radius:6px;font-weight:bold;font-size:12px;white-space:nowrap;background:#f1f5f9;color:#1e293b;" href="readmeDE.html">🇩🇪 Deutsch</a><a style="text-decoration:none;padding:5px 8px;border-radius:6px;font-weight:bold;font-size:12px;white-space:nowrap;background:#f1f5f9;color:#1e293b;" href="readmePL.html">🇵🇱 Polski</a><a style="text-decoration:none;padding:5px 8px;border-radius:6px;font-weight:bold;font-size:12px;white-space:nowrap;background:#f1f5f9;color:#1e293b;" href="readmeCS.html">🇨🇿 Čeština</a></div></div>
+
+    <!-- TOP BASSIANA BANNER -->
+    <div class="hero-banner">
+        <div class="hero-logo">B</div>
+        <div class="hero-content">
+            <h1>BASSIANA-VPN-ROTATOR</h1>
+            <div class="hero-subtitle">SYSTEM</div>
+            <div class="hero-tagline">TÚNEIS AUTOMATIZADOS WIREGUARD E WARP &bull; SEM SOBRECARGA &bull; MOTOR DE BANDEJA</div>
+            <div class="hero-badges">
+                <span class="hero-badge">ROTAÇÃO AUTO DE IP</span>
+                <span class="hero-badge">MODO BANCÁRIO</span>
+                <span class="hero-badge teal">COMUTAÇÃO WARP</span>
+            </div>
+        </div>
+    </div>
+
+    <h1>Obrigado por escolher o sistema Bassiana-VPN-Rotator!</h1>
+    <p>Após a instalação, o software fica disponível com uma <strong>avaliação gratuita de 10 dias com todas as funcionalidades</strong>, após a qual o funcionamento ilimitado pode ser ativado com uma chave de série válida.</p>
+
+    <!-- WHAT IS THIS PROGRAM? (TRAY ENGINE) -->
+    <div class="engine-box">
+        <strong style="color: #107c41; text-transform: uppercase;">O QUE É ESTE PROGRAMA? – MOTOR LEVE NA BANDEJA DO WINDOWS:</strong><br>
+        O <strong>Bassiana-VPN-Rotator</strong> é um <strong>motor da bandeja do sistema (System Tray)</strong> do Windows em segundo plano e de baixo consumo de recursos que automatiza túneis encriptados WireGuard e Cloudflare WARP sem janelas pesadas que consomem memória (<em>Zero Bloat</em>):
+        <ul style="margin-top: 8px; margin-bottom: 0;">
+            <li><strong>Rotação Automática de IP:</strong> Alterna automaticamente os servidores e o seu endereço IP externo no intervalo personalizado (1–1440 minutos).</li>
+            <li><strong>Modo Bancário (Pausar Rotação):</strong> Pause a troca de servidor com um clique (durante 15, 30, 60 minutos ou 2 horas) mantendo a sua proteção VPN ativa ininterruptamente.</li>
+            <li><strong>Comutação Instantânea para WARP:</strong> Mude manualmente para um túnel fixo Cloudflare WARP a qualquer momento com um único clique.</li>
+            <li><strong>Interface Moderna e 15 Idiomas:</strong> <strong>Modo Escuro (Dark Mode)</strong> integrado e 15 idiomas de interface selecionáveis.</li>
+            <li><strong>Gestão Inteligente de Espera (Cooldown):</strong> Se um servidor estiver temporariamente inacessível, o motor move automaticamente o seu ficheiro de configuração (<code>.conf</code>) para <code>C:\VPN\Cooldown</code> e restaura-o na rotação após <strong>12 horas</strong> (ou <strong>imediatamente</strong> se não restarem servidores ativos).</li>
+        </ul>
+    </div>
+    
+    <div class="alert">
+        <strong style="color: #d83b01;">AVISO IMPORTANTE (Validade da Configuração de Rede):</strong> 
+        O software VPN Rotator em si <u>nunca expira</u> e pode ser utilizado indefinidamente! No entanto, devido às políticas de segurança dos fornecedores de rede, os ficheiros de configuração VPN (<code>.conf</code>) transferidos e gerados permanecem válidos por um período máximo de 12 a 15 meses. Após 1 ano, o software não deixa de funcionar — basta transferir ou gerar novamente os seus ficheiros de configuração para um funcionamento contínuo. O pacote de instalação inclui 1 ficheiro de demonstração de cada tipo pronto a usar. Para uma rotação de IP verdadeiramente diversificada, recomenda-se colocar pelo menos <strong>15 ficheiros WireGuard</strong> e <strong>2 ficheiros WARP</strong> na pasta <code>C:\VPN</code>. Deve dar o nome WARP1 ao ficheiro, caso contrário não se irá ligar!
+    </div>
+    <div class="tray-box">
+        <h3 style="color: #005a9e; margin-top: 0; font-size: 16px; text-transform: uppercase;">
+            FUNÇÕES DO ÍCONE DA BANDEJA DO SISTEMA E INDICADORES DE ESTADO:
+        </h3>
+        <p style="margin-bottom: 14px; line-height: 1.5;">
+            Após a instalação e o início, o ícone do programa aparece na bandeja do sistema do Windows junto ao relógio (se estiver oculto, clique na pequena seta para cima para ver os ícones ocultos). A cor e a forma do ícone apresentam instantaneamente o seu estado atual de proteção:
+        </p>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: stretch; margin-bottom: 16px;">
+            <div style="flex: 1; min-width: 190px; background: #fff; border: 1px solid #cce3de; border-radius: 6px; padding: 10px;">
+                <div style="background: #107c41; color: #fff; padding: 7px; border-radius: 4px; text-align: center; font-size: 13px; margin-bottom: 6px;">
+                    <strong>PROTEGIDO (WireGuard - Auto)</strong><br><span style="font-size: 11px;">IP: 45.82.64.228 (NL) <span style="display:inline-block;width:7px;height:7px;background:#7dff9b;border:1px solid #fff;border-radius:50%;vertical-align:middle;"></span><br><span style="font-size:12px;opacity:0.95;">Próxima troca: 06:26 min</span></span>
+                </div>
+                <div style="font-size: 12.5px;">🟢 <strong>Escudo verde com visto:</strong> A rotação automática do WireGuard está ativa; a sua ligação está protegida.</div>
+            </div>
+            <div style="flex: 1; min-width: 190px; background: #fff; border: 1px solid #cce3de; border-radius: 6px; padding: 10px;">
+                <div style="background: #107c41; color: #fff; padding: 7px; border-radius: 4px; text-align: center; font-size: 13px; margin-bottom: 6px;">
+                    <strong>PROTEGIDO (WARP - Manual)</strong><br><span style="font-size: 11px;">IP: 104.xxx.xxx.103 (US)</span>
+                </div>
+                <div style="font-size: 12.5px;">🔄 <strong>Escudo azul e laranja:</strong> Mudou para o modo manual de túnel fixo Cloudflare WARP.</div>
+            </div>
+            <div style="flex: 1; min-width: 190px; background: #fff; border: 1px solid #f1c0c0; border-radius: 6px; padding: 10px;">
+                <div style="background: #c50f1f; color: #fff; padding: 7px; border-radius: 4px; text-align: center; font-size: 13px; margin-bottom: 6px;">
+                    <strong>ROTAÇÃO VPN PARADA</strong><br><span style="font-size: 11px;">IP Real: 88.xxx.xxx.x (PT)</span>
+                </div>
+                <div style="font-size: 12.5px;">🔴 <strong>Ícone vermelho:</strong> Aviso! A rotação parou; o seu endereço IP real está exposto.</div>
+            </div>
+        </div>
+        <ul style="margin: 0 0 18px 0; padding-left: 20px; line-height: 1.5; font-size: 13.5px;">
+            <li style="margin-bottom: 6px;"><strong>Verificação de Estado (Passar o rato):</strong> Ao passar o cursor sobre o ícone da bandeja, é apresentada uma dica colorida com o modo ativo, o endereço IP atual, o código do país e o <strong>tempo restante até à próxima rotação</strong>. <strong>Ao clicar na dica, o endereço IP é copiado imediatamente para a área de transferência</strong>.</li>
+            <li><strong>Menu Rápido (Clique com o botão direito no ícone da bandeja):</strong> Todas as funcionalidades de controlo estão imediatamente acessíveis a partir do menu de contexto:
+                <ul style="margin-top: 6px; line-height: 1.6;">
+                    <li><strong>Pausar Rotação (Manter IP):</strong> Pausa instantaneamente a troca automática para manter o seu endereço IP atual.</li>
+                    <li><strong>Próximo Servidor WireGuard Agora:</strong> Ignora o temporizador e liga-se imediatamente a um novo servidor WireGuard aleatório.</li>
+                    <li><strong>Selecionar Servidor Específico (Seleção Manual):</strong> Abre um submenu com bandeiras que lista todos os perfis de servidor <code>.conf</code> disponíveis em <code>C:\VPN</code> (por exemplo, Países Baixos, Polónia, Noruega, Roménia, Suíça, EUA, Japão), permitindo-lhe ligar-se ao seu país preferido com um clique.</li>
+                    <li><strong>Pausar Rotação (Modo Bancário)...:</strong> Abre uma janela pop-up para definir uma pausa temporizada (<strong>15 min, 30 min, 60 min ou 2 horas</strong>) na troca automática de servidores, mantendo a sua ligação VPN ativa sem interrupções. Ideal para banca online, compras ou videochamadas (pode ser cancelada a qualquer momento através de <em>"Retomar Pausa Agora"</em>).</li>
+                    <li><strong>Mudar para WARP (WireGuard OFF) / Voltar ao WireGuard:</strong> Alterna com um clique entre o túnel fixo Cloudflare WARP e a rotação automática do WireGuard.</li>
+                    <li><strong>Exceções VPN (Websites)...</strong> <span class="badge-dev">🚧 Em Desenvolvimento</span>: Numa atualização futura, esta funcionalidade permitirá especificar websites que ignoram a VPN (Split Tunneling). <em>(Este item de menu está atualmente em desenvolvimento ativo.)</em></li>
+                    <li><strong>Abrir Ficheiro de Registo – LOG:</strong> Abre o registo detalhado de atividade para inspecionar eventos de ligação e rotações.</li>
+                    <li><strong>Abrir Pasta de Configuração (C:\VPN):</strong> Abre diretamente o diretório do programa onde pode colocar novos ficheiros de servidor <code>.conf</code>.</li>
+                    <li><strong>Definições de Alertas por E-mail:</strong> Abre uma janela gráfica para configurar notificações instantâneas por e-mail (Gmail, Yahoo, Outlook, AOL, iCloud, Comcast ou SMTP personalizado) para encerramentos inesperados ou falhas de servidor.</li>
+                    <li><strong>Definir Intervalo de Rotação...:</strong> Permite definir um intervalo personalizado de troca de servidor entre <strong>1 e 1440 minutos</strong> (24 horas).</li>
+                    <li><strong>Teste de Fugas de IP e WebRTC:</strong> Abre um website independente de teste de fugas no seu navegador para verificar imediatamente a sua proteção.</li>
+                    <li><strong>Abrir Ajuda e Guia / Acerca e Registo:</strong> Abre esta documentação, bem como o estado da avaliação de 10 dias e a janela de ativação da chave de série.</li>
+                    <li><strong>Iniciar com o Windows e Modo Escuro:</strong> Alterna o arranque automático com o Windows e o tema moderno Modo Escuro.</li>
+                    <li><strong>Idioma (Language):</strong> Muda instantaneamente sem reiniciar entre <strong>15 idiomas suportados</strong> (Magyar, English, Deutsch, Español, Русский, Français, Italiano, Polski, Română, Português, Türkçe, Čeština, Slovenčina, Hrvatski, Srpski).</li>
+                </ul>
+            </li>
+            <li><strong>Proteção Automática de Autorrecuperação (Watchdog):</strong> Um serviço de monitorização em segundo plano verifica o motor VPN a cada minuto. Em caso de erro inesperado do sistema, falha de rede ou bloqueio, <strong>reinicia automaticamente a proteção em poucos segundos sem intervenção do utilizador</strong>. Quando parado manualmente (<em>VPN - Stop All</em>) ou alterado para o modo WARP, a monitorização é pausada para que a rotação nunca seja reiniciada involuntariamente. Além disso, através do menu da bandeja <strong>Proteção Watchdog</strong>, a monitorização pode ser ativada ou desativada (<strong>ON / OFF</strong>) a qualquer momento e opcionalmente protegida com uma palavra-passe personalizada usando o botão <strong>🔑 Palavra-passe</strong>. <strong>Quando a Proteção Watchdog está ativada com uma palavra-passe configurada, o atalho do ambiente de trabalho <em>VPN - Stop All</em> também solicita a palavra-passe, impedindo que utilizadores não autorizados parem a VPN ou a rotação através do menu da bandeja ou do ícone do ambiente de trabalho sem saberem a palavra-passe.</strong><br><strong>Nota:</strong> Deixar o campo da nova palavra-passe vazio e clicar em <strong>OK</strong> remove a proteção por palavra-passe, permitindo desativar a monitorização Watchdog sem palavra-passe. Se os dados da palavra-passe armazenada forem modificados ou eliminados externamente, o sistema bloqueia a desativação por motivos de segurança e só pode ser restaurado introduzindo a palavra-passe original definida pelo proprietário.</li>
+        </ul>
+        <!-- COMPLETE DARK MODE MENU SYSTEM -->
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-end; gap: 14px; margin-top: 16px; font-family: 'Segoe UI', sans-serif; font-size: 12px;">
+            
+            <div style="width: 265px; background: #202124; color: #e8eaed; border: 1px solid #3c4043; border-radius: 6px; padding: 0 0 6px 0; box-shadow: 0 4px 12px rgba(0,0,0,0.35); overflow: hidden;">
+                <div style="background: #146c38; color: #ffd166; font-weight: bold; text-align: center; padding: 6px 10px; letter-spacing: 0.5px; font-size: 11.5px;">BASSIANA VPN ROTATOR</div>
+                <div style="padding: 5px 12px; font-weight: bold;">Pausar Rotação - Manter IP Atual</div>
+                <div style="padding: 4px 12px;">Próximo Servidor WireGuard Agora</div>
+                <div style="padding: 5px 12px; background: #1e466e; color: #fff; font-weight: bold; display: flex; justify-content: space-between;"><span>Selecionar Servidor Específico</span><span>▸</span></div>
+                <div style="padding: 5px 12px; display: flex; justify-content: space-between;"><span>Países Favoritos (CH, NL, NO, PL)</span><span>▸</span></div>
+                <div style="padding: 5px 12px; font-weight: bold; display: flex; justify-content: space-between; align-items: center;"><span>Pausar Rotação - Bancário</span><span style="background: #188741; color: #fff; border-radius: 50%; width: 18px; height: 18px; display: inline-flex; align-items: center; justify-content: center; font-size: 10px;">🛡</span></div>
+                <div style="padding: 6px 12px; background: linear-gradient(115deg, #104e8b 0%, #104e8b 54%, #e6edf3 54.4%, #e6edf3 55%, #d96b00 55.4%, #d96b00 100%); color: #fff; font-weight: bold; display: flex; justify-content: space-between; align-items: center;"><span>Mudar para WARP - WireGuard OFF</span><span style="background: #f6821f; border: 1px solid #fff; border-radius: 50%; width: 16px; height: 16px; display: inline-flex; align-items: center; justify-content: center; font-size: 10px;">⚡</span></div>
+                <div style="border-top: 1px solid #3c4043; margin: 4px 0;"></div>
+                <div style="padding: 4px 12px;">Abrir Ficheiro de Registo - LOG</div>
+                <div style="padding: 5px 12px; background: #1e466e; color: #fff; font-weight: bold;">Abrir Pasta Config C:\VPN</div>
+                <div style="padding: 4px 12px; display: flex; justify-content: space-between;"><span>Alertas por E-mail</span><span>▸</span></div>
+                <div style="padding: 5px 12px; background: #1e466e; color: #fff; font-weight: bold; display: flex; justify-content: space-between;"><span>Proteção Watchdog</span><span>▸</span></div>
+                <div style="padding: 4px 12px;">Intervalo de Rotação...</div>
+                <div style="padding: 5px 12px; background: #1e466e; color: #fff; font-weight: bold; display: flex; justify-content: space-between;"><span>Limite de Uso de Dados</span><span>▸</span></div>
+                <div style="padding: 4px 12px;">Teste de Fugas IP e WebRTC</div>
+                <div style="padding: 4px 12px;">Abrir Ajuda e Guia</div>
+                <div style="padding: 5px 12px; background: #1e466e; color: #fff; font-weight: bold;">Acerca e Registo</div>
+                <div style="border-top: 1px solid #3c4043; margin: 4px 0;"></div>
+                <div style="padding: 4px 12px;">[✓] Modo Escuro</div>
+                <div style="padding: 5px 12px; background: #c50f1f; color: #fff; font-weight: bold; display: flex; justify-content: space-between; align-items: center;"><span>Idioma (Language)</span><span>🇭🇺 🇬🇧 🇩🇪 ▸</span></div>
+                <div style="padding: 6px 12px; background: #188741; color: #fff; font-weight: bold; margin-top: 2px;">Sair</div>
+            </div>
+
+            <div style="width: 155px; background: #202124; color: #e8eaed; border: 1px solid #3c4043; border-radius: 6px; padding: 6px 0; box-shadow: 0 4px 12px rgba(0,0,0,0.3); font-size: 11.5px;">
+                <div style="padding: 3px 10px;">🇭🇺 Magyar</div>
+                <div style="padding: 3px 10px;">🇬🇧 English</div>
+                <div style="padding: 3px 10px;">🇩🇪 Deutsch</div>
+                <div style="padding: 3px 10px;">🇪🇸 Español</div>
+                <div style="padding: 3px 10px;">🇷🇺 Русский</div>
+                <div style="padding: 3px 10px;">🇫🇷 Français</div>
+                <div style="padding: 3px 10px;">🇮🇹 Italiano</div>
+                <div style="padding: 3px 10px;">🇵🇱 Polski</div>
+                <div style="padding: 3px 10px;">🇷🇴 Română</div>
+                <div style="padding: 3px 10px; background: #2b593f; font-weight: bold;">🇵🇹 Português ✓</div>
+                <div style="padding: 3px 10px;">🇹🇷 Türkçe</div>
+                <div style="padding: 3px 10px;">🇨🇿 Čeština</div>
+                <div style="padding: 3px 10px;">🇸🇰 Slovenčina</div>
+                <div style="padding: 3px 10px;">🇭🇷 Hrvatski</div>
+                <div style="padding: 3px 10px;">🇷🇸 Srpski</div>
+            </div>
+
+            <div style="width: 150px; background: #202124; color: #e8eaed; border: 1px solid #3c4043; border-radius: 6px; padding: 6px 0; box-shadow: 0 4px 12px rgba(0,0,0,0.3); font-size: 11.5px;">
+                <div style="padding: 3px 10px;">🇳🇱 HollandFREE1</div>
+                <div style="padding: 3px 10px;">🇳🇱 HollandFREE12</div>
+                <div style="padding: 3px 10px;">🇳🇱 HollandFREE50</div>
+                <div style="padding: 3px 10px;">🇵🇱 LengyelFREE1</div>
+                <div style="padding: 3px 10px;">🇳🇴 NorvegFREE2</div>
+                <div style="padding: 3px 10px;">🇷🇴 RomanFREE5</div>
+                <div style="padding: 3px 10px; background: #2b593f; font-weight: bold;">🇨🇭 SvajcFREE9 ✓</div>
+                <div style="padding: 3px 10px;">🇨🇦 wg-CA-FREE-30</div>
+                <div style="padding: 3px 10px;">🇯🇵 wg-JP-FREE-28</div>
+                <div style="padding: 3px 10px;">🇺🇸 wg-US-FREE-27</div>
+            </div>
+        </div>
+    </div>
+    <!-- SEPARATE BLOCK: FLOATING CONTROL WINDOWS (BANKING & INTERVAL) -->
+    <div class="floating-box">
+        <h3 style="color: #107c41; margin-top: 0; font-size: 16px; text-transform: uppercase;">
+            JANELAS DE CONTROLO FLUTUANTES (MODO BANCÁRIO E INTERVALO DE ROTAÇÃO):
+        </h3>
+        <p style="margin-bottom: 14px; font-size: 13.5px;">
+            Através das janelas pop-up de configuração rápida acessíveis a partir do menu da bandeja, pode gerir as pausas de rotação e a frequência de troca sem nunca editar ficheiros de configuração:
+        </p>
+
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 22px; align-items: center; margin-bottom: 14px; font-family: 'Segoe UI', sans-serif;">
+            
+            <!-- Banking Floating Window -->
+            <div style="width: 330px; background: #202124; color: #fff; border: 1px solid #3c4043; border-radius: 6px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.25); font-size: 12.5px;">
+                <div style="background: #107c41; padding: 7px 12px; font-weight: bold; display: flex; justify-content: space-between;">
+                    <span>Pausar Rotação (Modo Bancário)</span><span style="background: #c50f1f; padding: 0 6px; border-radius: 2px;">X</span>
+                </div>
+                <div style="padding: 12px;">
+                    <div style="margin-bottom: 10px; font-weight: bold; font-size: 12px;">Selecione durante quanto tempo o programa deve pausar a troca de servidor (A sua ligação VPN atual permanece ativa):</div>
+                    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; text-align: center; font-weight: bold;">
+                        <div style="background: #107c41; border: 1px solid #2ecc71; padding: 6px; border-radius: 3px;">15 min</div>
+                        <div style="background: #107c41; border: 1px solid #2ecc71; padding: 6px; border-radius: 3px;">30 min</div>
+                        <div style="background: #107c41; border: 1px solid #2ecc71; padding: 6px; border-radius: 3px;">60 min</div>
+                    </div>
+                    <div style="display: grid; grid-template-columns: 1fr 2fr; gap: 6px; text-align: center; font-weight: bold; margin-top: 6px;">
+                        <div style="background: #107c41; border: 1px solid #2ecc71; padding: 6px; border-radius: 3px;">2 horas</div>
+                        <div style="background: #c26d00; border: 1px solid #f39c12; padding: 6px; border-radius: 3px; color: #111;">Retomar Pausa Agora</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Rotation Interval Floating Window -->
+            <div style="width: 265px; background: #202124; color: #fff; border: 1px solid #3c4043; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.25); font-size: 12.5px;">
+                <div style="background: #f3f2f1; color: #111; padding: 6px 12px; font-weight: bold; display: flex; justify-content: space-between;">
+                    <span>Intervalo de Rotação (minutos)</span><span>✕</span>
+                </div>
+                <div style="padding: 14px;">
+                    <div style="margin-bottom: 8px; font-size: 12px;">Intervalo de troca de servidor (1 - 1440 min):</div>
+                    <div style="display: flex; gap: 8px;">
+                        <div style="background: #111; border: 1px solid #555; padding: 4px 10px; width: 70px;">120</div>
+                        <div style="background: #2d2d2d; border: 1px solid #555; padding: 4px 16px; font-weight: bold; text-align: center; flex: 1;">Guardar</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <ul style="margin: 0; padding-left: 20px; font-size: 13.5px;">
+            <li><strong>Pausar Rotação (Modo Bancário):</strong> Clique em qualquer botão verde para iniciar uma pausa temporizada instantânea (o seu endereço IP atual é preservado) ou clique no botão laranja <em>"Retomar Pausa Agora"</em> a qualquer momento para restaurar a rotação automática.</li>
+            <li><strong>Intervalo de Rotação (minutos):</strong> Introduza em minutos a frequência com que o software deve trocar de servidor (por exemplo, <code>120</code> = a cada 2 horas) e clique em <strong>Guardar</strong>.</li>
+        </ul>
+    </div>
+    <div class="warning-webrtc">
+        <strong style="color: #b78103;">CONFIGURAÇÃO DE SEGURANÇA ADICIONAL OBRIGATÓRIA – Proteção contra Fugas WebRTC:</strong><br>
+        Mesmo com a rotação VPN a decorrer em segundo plano, os navegadores web modernos utilizam uma tecnologia integrada (WebRTC) que pode <strong>expor o seu endereço IP real e original</strong> em segundo plano a websites de recolha de dados (por exemplo, YouTube e outras plataformas de partilha de vídeos).
+        <br><br>
+        Para total anonimato e para evitar a criação de perfis do navegador, é <strong>fortemente recomendado</strong> instalar a extensão gratuita <strong>WebRTC Control</strong> no seu navegador, que fecha esta falha de segurança com um único clique:
+        <ul>
+            <li><a href="https://google.com" target="_blank">Transferir extensão para Google Chrome / Edge / Opera / Brave</a></li>
+            <li><a href="https://mozilla.org" target="_blank">Transferir extensão para Mozilla Firefox</a></li>
+        </ul>
+        <em>Após a instalação, certifique-se de que o ícone da extensão fica azul/ativo para que as fugas WebRTC sejam totalmente bloqueadas.</em>
+    </div>
+
+    <div class="email-config">
+        <strong style="color: #7a24db; font-size: 15px;">NOTIFICAÇÕES DE SISTEMA PRO – Alertas por E-mail Multi-Fornecedor (Opcional):</strong><br>
+        O software inclui um módulo de e-mail SMTP automatizado integrado. Receba alertas instantâneos sempre que o seu PC for encerrado, um servidor VPN se desligar ou o computador reiniciar após uma falha de energia inesperada.
+        <br><br>
+        <strong>Principais Fornecedores Suportados (Deteção Automática de SMTP e Porta):</strong>
+        <table style="width: 100%; border-collapse: collapse; margin: 10px 0 14px 0; font-size: 13px; background: #ffffff; border: 1px solid #d2c2eb;">
+            <thead>
+                <tr style="background: #16593b; color: #ffffff; text-align: left;">
+                    <th style="padding: 7px 10px;">Fornecedor</th>
+                    <th style="padding: 7px 10px;">Domínios Suportados</th>
+                    <th style="padding: 7px 10px;">Host SMTP Automático</th>
+                    <th style="padding: 7px 10px;">Porta</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr style="border-bottom: 1px solid #eee;"><td style="padding: 6px 10px;"><strong>Google</strong></td><td style="padding: 6px 10px;">@gmail.com, @googlemail.com</td><td style="padding: 6px 10px;"><code>smtp.gmail.com</code></td><td style="padding: 6px 10px;">587</td></tr>
+                <tr style="border-bottom: 1px solid #eee; background: #f9fbfa;"><td style="padding: 6px 10px;"><strong>Microsoft</strong></td><td style="padding: 6px 10px;">@outlook.com, @hotmail.com, @live.com, @msn.com</td><td style="padding: 6px 10px;"><code>smtp-mail.outlook.com</code></td><td style="padding: 6px 10px;">587</td></tr>
+                <tr style="border-bottom: 1px solid #eee;"><td style="padding: 6px 10px;"><strong>Yahoo</strong></td><td style="padding: 6px 10px;">@yahoo.com, @ymail.com, @rocketmail.com, @yahoo.*</td><td style="padding: 6px 10px;"><code>smtp.mail.yahoo.com</code></td><td style="padding: 6px 10px;">587</td></tr>
+                <tr style="border-bottom: 1px solid #eee; background: #f9fbfa;"><td style="padding: 6px 10px;"><strong>AOL</strong></td><td style="padding: 6px 10px;">@aol.com</td><td style="padding: 6px 10px;"><code>smtp.aol.com</code></td><td style="padding: 6px 10px;">587</td></tr>
+                <tr style="border-bottom: 1px solid #eee;"><td style="padding: 6px 10px;"><strong>Apple</strong></td><td style="padding: 6px 10px;">@icloud.com, @me.com, @mac.com</td><td style="padding: 6px 10px;"><code>smtp.mail.me.com</code></td><td style="padding: 6px 10px;">587</td></tr>
+                <tr style="border-bottom: 1px solid #eee; background: #f9fbfa;"><td style="padding: 6px 10px;"><strong>Comcast</strong></td><td style="padding: 6px 10px;">@comcast.net</td><td style="padding: 6px 10px;"><code>smtp.comcast.net</code></td><td style="padding: 6px 10px;">587</td></tr>
+                <tr><td style="padding: 6px 10px;"><strong>SMTP Personalizado</strong></td><td style="padding: 6px 10px;">Qualquer domínio empresarial ou privado</td><td style="padding: 6px 10px;"><code>https://oseudominio.com</code> (Editável)</td><td style="padding: 6px 10px;">587 / 465</td></tr>
+            </tbody>
+        </table>
+        <strong>Configuração passo a passo (não requer edição manual de ficheiros):</strong>
+        <ol style="margin-top: 8px; margin-bottom: 12px;">
+            <li>Clique com o <strong>botão direito</strong> no ícone do <strong>Escudo Verde</strong> na bandeja do sistema do Windows e selecione <strong>"Definições de Alertas por E-mail"</strong>.</li>
+            <li>Introduza o <strong>Endereço de E-mail do Remetente</strong> e o <strong>Endereço de E-mail do Destinatário</strong>. O <strong>Nome de Utilizador SMTP</strong>, o <strong>Servidor SMTP</strong> e a <strong>Porta</strong> são preenchidos automaticamente (e podem ser personalizados a qualquer momento, incluindo a porta SSL <code>465</code>).</li>
+            <li>No campo <strong>Palavra-passe de Aplicação (App Password)</strong>, introduza a palavra-passe específica da aplicação gerada nas definições de segurança da sua conta de e-mail (obrigatória para Gmail, Yahoo, AOL, Apple iCloud e Microsoft). <strong style="color: #d83b01;">Importante:</strong> Não utilize a sua palavra-passe habitual de início de sessão web! Os espaços são removidos automaticamente e a palavra-passe é encriptada com Windows DPAPI.</li>
+            <li>Opcionalmente, introduza um <strong>Identificador de Máquina</strong> (por exemplo, <code>Lenovo</code>, <code>Dell</code> ou <code>PC-1</code>) se executar o software em vários computadores.</li>
+            <li>Clique no botão azul <strong>"E-mail de Teste"</strong>. Assim que a mensagem de teste chegar, clique no botão verde <strong>"Guardar"</strong> (as definições são guardadas de forma segura em <code>config.file</code>).</li>
+        </ol>
+        <em>Dica: Nem a rotação VPN nem o ícone da bandeja do ambiente de trabalho <strong>requerem esta configuração</strong>. Se a deixar em branco, o pacote de software continuará a funcionar em segundo plano com 100% de segurança.</em>
+    </div>
+    <h2>1. Obtenção de Configurações do WireGuard (.conf)</h2>
+    <p>O software funciona com ficheiros de configuração padrão <code>.conf</code> gerados por qualquer fornecedor VPN compatível com WireGuard (planos gratuitos ou pagos/Pro) ou pelo seu próprio servidor:</p>
+    <ul>
+        <li>Inicie sessão no portal da sua conta do fornecedor VPN escolhido (ou no painel de controlo do seu próprio servidor WireGuard).</li>
+        <li>Navegue até à secção de transferência de <strong>Configuração WireGuard / Configuração manual</strong>.</li>
+        <li>Selecione os seus países e servidores preferidos e transfira os ficheiros <code>.conf</code> gerados (recomendam-se pelo menos 10 a 15 perfis de servidor diferentes para uma rotação de IP diversificada).</li>
+        <li>Copie os ficheiros <code>.conf</code> transferidos diretamente para a pasta <code>C:\VPN</code>.</li>
+    </ul>
+
+    <div class="check-leak">
+        <strong style="color: #0078d4;">VERIFIQUE A SUA SEGURANÇA – Teste de IP e Fugas:</strong><br>
+        Assim que iniciar a rotação e ativar a extensão WebRTC Control, visite os websites independentes de teste abaixo. Se nem o seu fornecedor de Internet real (ISP) nem o seu endereço IP real aparecerem nos resultados, a sua proteção está 100% ativa:
+        <ul>
+            <li><a href="https://ipleak.net" target="_blank">IPLeak.net – Verificação Completa de Fugas de IP e WebRTC</a></li>
+            <li><a href="https://browserleaks.com" target="_blank">BrowserLeaks.com – Página Dedicada a Testes WebRTC</a></li>
+        </ul>
+    </div>
+
+    <!-- NEW BLOCK: LIVE TRAFFIC MONITOR & TRAFFIC LIMIT -->
+    <div class="floating-box">
+        <h3 style="color: #107c41; margin-top: 0; font-size: 16px; text-transform: uppercase;">
+            LIMITE DE TRÁFEGO E MONITOR DE LARGURA DE BANDA EM TEMPO REAL (TRANSFERÊNCIAS ININTERRUPTAS):
+        </h3>
+        <p style="margin-bottom: 14px; font-size: 13.5px;">
+            O motor mede continuamente o débito de dados em tempo real no túnel WireGuard. Se o temporizador de rotação expirar durante uma transferência ativa, envio ou transmissão de alta taxa de bits, a troca de servidor é <strong>automaticamente adiada</strong> até que o tráfego desça abaixo do limite configurado (mantendo o estado da bandeja a verde e preservando o IP ativo do servidor):
+        </p>
+
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 22px; align-items: center; margin-bottom: 10px; font-family: 'Segoe UI', sans-serif;">
+            <div style="width: 230px; background: #202124; color: #e8eaed; border: 1px solid #3c4043; border-radius: 6px; padding: 6px 0; box-shadow: 0 4px 12px rgba(0,0,0,0.28); font-size: 12.5px;">
+                <div style="padding: 5px 12px; color: #6effa0; font-weight: bold;">📶 Tráfego em tempo real: 1 420 KB/s</div>
+                <div style="padding: 4px 12px; color: #dcf5e8; font-weight: bold;">🛡️ Limite: 500 KB/s</div>
+                <div style="border-top: 1px solid #3c4043; margin: 5px 0;"></div>
+                <div style="padding: 5px 12px; font-weight: bold;">⚙️ Limite de Tráfego...</div>
+            </div>
+
+            <div style="width: 390px; background: #202124; color: #fff; border: 2px solid #188741; border-radius: 6px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.28); font-size: 12.5px;">
+                <div style="background: #188741; padding: 7px 12px; font-weight: bold; display: flex; justify-content: space-between;">
+                    <span>Limite de Tráfego</span><span style="background: #d71919; padding: 0 7px; border-radius: 2px;">X</span>
+                </div>
+                <div style="padding: 12px;">
+                    <div style="margin-bottom: 10px; font-weight: bold; color: #e8eaed;">☑️ Não mudar de servidor acima de tráfego elevado de dados</div>
+                    <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 12px;">
+                        <div style="flex: 1; height: 6px; background: #3c4043; border-radius: 3px; position: relative;">
+                            <div style="width: 22%; height: 100%; background: #2ecc71; border-radius: 3px;"></div>
+                        </div>
+                        <div style="background: #111; border: 1px solid #555; padding: 3px 10px; border-radius: 3px; font-weight: bold;">500</div>
+                        <span style="font-weight: bold;">KB/s</span>
+                    </div>
+                    <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; text-align: center; font-weight: bold; font-size: 11.5px;">
+                        <div style="background: #3c444c; padding: 6px; border-radius: 3px;">250 KB/s</div>
+                        <div style="background: #3c444c; padding: 6px; border-radius: 3px;">500 KB/s</div>
+                        <div style="background: #3c444c; padding: 6px; border-radius: 3px;">1 MB/s</div>
+                        <div style="background: #3c444c; padding: 6px; border-radius: 3px;">2.5 MB/s</div>
+                    </div>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; text-align: center; font-weight: bold; margin-top: 10px;">
+                        <div style="background: #188741; padding: 6px; border-radius: 3px;">Guardar</div>
+                        <div style="background: #4b555f; padding: 6px; border-radius: 3px;">Fechar</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="floating-box">
+        <h3 style="color:#107c41;margin-top:0;font-size:16px;text-transform:uppercase;">ENCAMINHAMENTO AVANÇADO, ESTADO DOS SERVIDORES EM TEMPO REAL E NOTIFICAÇÕES INTELIGENTES:</h3>
+        <p style="margin-bottom:12px;font-size:13.5px;"><strong>Compatibilidade Universal com WireGuard (Fornecedores Gratuitos e Pro):</strong> O motor funciona com <strong>qualquer ficheiro de configuração padrão do WireGuard (<code>.conf</code>)</strong>, seja de qualquer fornecedor VPN gratuito ou pago compatível com WireGuard, ou do seu próprio servidor VPS privado. Pode até combinar vários fornecedores em <code>C:\VPN</code> para uma rotação de IP multirrede.</p>
+        <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:18px;align-items:flex-start;margin:16px 0;font-family:'Segoe UI',sans-serif;">
+            <div style="width:225px;background:#202124;color:#e8eaed;border:1px solid #3c4043;border-radius:6px;padding:6px 0;box-shadow:0 4px 12px rgba(0,0,0,0.28);font-size:12px;">
+                <div style="padding:5px 12px;border-bottom:1px solid #3c4043;color:#9aa0a6;">Todos os Países (Filtro OFF)</div>
+                <div style="padding:5px 12px;background:#188741;color:#fff;font-weight:bold;display:flex;justify-content:space-between;"><span>🇳🇱 Países Baixos (NL)</span><span>✔</span></div>
+                <div style="padding:5px 12px;display:flex;justify-content:space-between;"><span>🇳🇴 Noruega (NO)</span><span>✔</span></div>
+                <div style="padding:5px 12px;"><span>🇨🇭 Suíça (CH)</span></div>
+                <div style="padding:5px 12px;"><span>🇺🇸 Estados Unidos (US)</span></div>
+            </div>
+            <div style="width:225px;background:#202124;color:#e8eaed;border:1px solid #3c4043;border-radius:6px;padding:6px 0;box-shadow:0 4px 12px rgba(0,0,0,0.28);font-size:12px;">
+                <div style="padding:5px 12px;display:flex;justify-content:space-between;align-items:center;"><span>🇳🇱 HollandFREE88 ✔</span><span style="color:#2ecc71;font-size:14px;">●</span></div>
+                <div style="padding:5px 12px;display:flex;justify-content:space-between;align-items:center;"><span>🇳🇴 wg-NO-FREE-4</span><span style="color:#2ecc71;font-size:14px;">●</span></div>
+                <div style="padding:5px 12px;display:flex;justify-content:space-between;align-items:center;"><span>🇺🇸 wg-US-FREE-27</span><span style="color:#f1c40f;font-size:14px;">●</span></div>
+                <div style="padding:5px 12px;display:flex;justify-content:space-between;align-items:center;"><span>🇯🇵 wg-JP-FREE-28</span><span style="color:#e74c3c;font-size:14px;">●</span></div>
+            </div>
+            <div style="width:190px;background:#202124;color:#e8eaed;border:1px solid #3c4043;border-radius:6px;padding:10px;box-shadow:0 4px 12px rgba(0,0,0,0.28);font-size:12px;text-align:center;">
+                <div style="font-weight:bold;margin-bottom:8px;color:#fff;">Alertas por E-mail</div>
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:6px;font-weight:bold;">
+                    <div style="background:#188741;padding:6px;border-radius:4px;color:#fff;">✔ ON</div>
+                    <div style="background:#c50f1f;padding:6px;border-radius:4px;color:#fff;">OFF</div>
+                </div>
+                <div style="background:#3c4043;padding:6px;border-radius:4px;font-weight:bold;">⚙ SMTP...</div>
+            </div>
+        </div>
+        <ul style="margin:0;padding-left:20px;font-size:13.5px;">
+            <li><strong>Filtro de Países Favoritos:</strong> Selecione um ou mais países preferidos (por exemplo, <code>NL, NO</code>) para que a rotação automática escolha apenas servidores das suas localizações escolhidas. Selecione <em>"Todos os Países (Filtro OFF)"</em> a qualquer momento para restaurar a rotação global completa.</li>
+            <li><strong>Indicadores de Estado dos Servidores em Tempo Real:</strong> No submenu <em>"Selecionar Servidor Específico"</em>, cada servidor apresenta um indicador de estado em tempo real à direita: <strong style="color:#107c41;">Verde</strong> (rápido e online), <strong style="color:#b78103;">Amarelo</strong> (online com maior latência, por exemplo, no estrangeiro) ou <strong style="color:#c50f1f;">Vermelho</strong> (sobrecarregado ou inacessível).</li>
+            <li><strong>Interruptor Rápido de Alertas por E-mail (ON / OFF):</strong> Desative temporariamente as notificações por e-mail com um clique quando trabalhar a partir de casa. Se ficar em <strong>OFF</strong>, os alertas permanecem desativados mesmo após reiniciar o Windows até que os volte a ativar em <strong>ON</strong>.</li>
+        </ul>
+    </div>
+
+    <div style="max-width: 960px; margin: 28px auto 32px auto; padding: 20px 24px; background: #f4faf6; border: 2px solid #188741; border-radius: 8px; box-shadow: 0 3px 10px rgba(0,0,0,0.06); font-family: 'Segoe UI', Tahoma, sans-serif; color: #1b2e24;">
+        <h3 style="margin: 0 0 10px 0; color: #125c32; font-size: 17px; display: flex; align-items: center; gap: 8px;">
+            <span>⚖️</span> <span>Componentes Gratuitos de Terceiros e Propriedade Intelectual</span>
+        </h3>
+        <p style="margin: 0 0 10px 0; line-height: 1.6; font-size: 14px;">
+            O pacote de instalação e o funcionamento principal do <strong>Bassiana VPN Rotator</strong> utilizam os seguintes componentes de software oficiais e gratuitos de terceiros:
+        </p>
+        <ul style="margin: 0 0 12px 20px; padding: 0; line-height: 1.7; font-size: 14px;">
+            <li><strong>Sistema Instalador Inno Setup:</strong> <a href="https://jrsoftware.org" target="_blank" rel="noopener noreferrer" style="color: #188741; font-weight: bold; text-decoration: underline;">https://jrsoftware.org</a></li>
+            <li><strong>Cliente VPN e Motor de Túnel WireGuard 1.1.1:</strong> <a href="https://wireguard.com" target="_blank" rel="noopener noreferrer" style="color: #188741; font-weight: bold; text-decoration: underline;">https://wireguard.com</a></li>
+        </ul>
+        <div style="margin-top: 14px; padding: 14px 18px; background: linear-gradient(135deg, #132a1e 0%, #1b4332 100%); border-left: 5px solid #2ecc71; border-radius: 6px; color: #f1f8f4; font-size: 14.5px; line-height: 1.65; font-weight: 600; box-shadow: 0 3px 8px rgba(0,0,0,0.14);">🛡️ 
+            Todos os outros componentes de software — incluindo o motor de rotação VPN automatizado, o limitador de tráfego com reconhecimento de largura de banda, a proteção Kill-Switch, a interface da bandeja do sistema do Windows, o serviço de notificação de encerramento e a segurança de licenciamento — são propriedade intelectual exclusiva do programador <span style="color: #ffd166 !important; font-weight: 800; letter-spacing: 0.4px;">Bassiana-VPN-Software</span>.
+        </div>
+    </div>
+
+    <div style="max-width:960px;margin:28px auto;padding:20px;background:linear-gradient(135deg, #0f2419 0%, #1b4332 100%);border:2px solid #2ecc71;color:#f1f8f4;border-radius:8px;">
+        <h3 style="margin:0 0 10px 0;color:#ffd166;">🔑 Licenciamento e Ativação Vitalícia</h3>
+        <p>Avaliação gratuita de 10 dias incluída. Após a avaliação, é necessária uma chave de licença vitalícia vinculada ao HWID.</p>
+        <a href="https://kotya6.gumroad.com/l/dacvu" target="_blank" style="display:inline-block;padding:10px 20px;background:#ffd166;color:#0f2419;font-weight:800;text-decoration:none;border-radius:6px;border:1px solid #b8860b;">👉 Comprar Licença Vitalícia no Gumroad</a>
+    </div>
+    <hr>
+    <div style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px;padding:16px;font-size:13px;color:#334155;margin-top:20px;">
+        <p style="margin:0 0 8px 0;"><strong>Propriedade Intelectual e Limitação de Responsabilidade (EULA):</strong> O Bassiana VPN Rotator é propriedade intelectual exclusiva de <strong>BASSIANA-SOFTWARE-SYSTEM</strong>. Todos os direitos reservados. Este software é fornecido TAL COMO ESTÁ, sem garantias de qualquer tipo. A <strong>BASSIANA-SOFTWARE-SYSTEM</strong> não será responsável por quaisquer danos diretos ou indiretos, interrupções de rede, perda de dados ou quaisquer consequências resultantes do funcionamento ou da utilização indevida do software.</p>
+        <p style="margin:0;"><strong>Suporte e Substituição de HWID:</strong> Cada licença está vinculada ao ID de hardware (HWID) de um único computador. Em caso de reinstalação do Windows ou substituição de hardware, forneça o seu ID de encomenda original e o novo HWID para solicitar uma chave de substituição gratuita.</p>
+    </div>
+</body>
+</html>
+
+
+
+
+
+
