@@ -14,7 +14,7 @@
 * **Self-Healing Process Watchdog:** If the main rotation executable is terminated (via Task Manager or due to a system error), the Watchdog automatically restarts it within **5 seconds**. Stopping the Watchdog manually is protected and requires **Administrator privileges**.
 * **Connection & Tunnel Health Monitoring:** The Watchdog continuously monitors server connectivity. If a connection drops, the WireGuard tunnel freezes, or internet access is lost, it detects the issue within **1 minute**, automatically flushes/cleans the stuck tunnel, and switches to the next available server.
 
-> [!NOTE]
+> [!NOTE]  17.12.2026
 > ### 📖 Multilingual HTML Help & User Guide (9 Languages)
 > The installer now includes the complete offline HTML documentation. You can switch between all 9 languages directly from the header menu inside the help file:
 > 
