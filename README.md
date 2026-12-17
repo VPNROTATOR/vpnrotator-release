@@ -18,15 +18,15 @@
 > ### 📖 Multilingual HTML Help & User Guide (9 Languages)
 > The installer now includes the complete offline HTML documentation. You can switch between all 9 languages directly from the header menu inside the help file:
 > 
-> * 🇭🇺 **Hungarian** (`readmeHU.html`)
-> * 🇺🇸 **English** (`readmeEN-US.html`)
-> * 🇪🇸 **Spanish** (`readmeES.html`)
-> * 🇵🇹 **Portuguese** (`readmePT.html`)
-> * 🇹🇷 **Turkish** (`readmeTR.html`)
-> * 🇷🇺 **Russian** (`readmeRU.html`)
-> * 🇩🇪 **German** (`readmeDE.html`)
-> * 🇵🇱 **Polish** (`readmePL.html`)
-> * 🇨🇿 **Czech** (`readmeCS.html`)
+> * 🇭🇺 **Hungarian** 
+> * 🇺🇸 **English** 
+> * 🇪🇸 **Spanish** 
+> * 🇵🇹 **Portuguese** 
+> * 🇹🇷 **Turkish** 
+> * 🇷🇺 **Russian** 
+> * 🇩🇪 **German** 
+> * 🇵🇱 **Polish** 
+> * 🇨🇿 **Czech**
 
 ### Live Log Example: Smart Traffic Guard & Self-Healing Watchdog in Action
 
