@@ -1,14 +1,26 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bassiana VPN Rotator – Automated WireGuard & Cloudflare WARP IP Manager</title>
-  <meta name="description" content="Automated Windows system tray utility for WireGuard VPN tunnel rotation, real-time watchdog failover, and Cloudflare WARP fallback.">
-  <link rel="canonical" href="https://vpnrotator.github.io/vpnrotator-release/">
+  <title>Automated WireGuard VPN Rotator &amp; Auto-Switcher for Windows (Cloudflare WARP Fallback) – Bassiana</title>
+  <meta name="description" content="Automatically rotate WireGuard VPN servers on Windows with Watchdog dead-tunnel failover, Cloudflare WARP fallback, Banking Mode IP lock, and traffic-aware switching.">
+  <link rel="canonical" href="https://github.io">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Bassiana VPN Rotator",
+    "operatingSystem": "Windows 10, Windows 11",
+    "applicationCategory": "SecurityApplication",
+    "description": "Windows system tray tool for automated WireGuard server rotation, dead-tunnel Watchdog failover, Banking Mode IP lock, and Cloudflare WARP backup.",
+    "url": "https://github.io",
+    "downloadUrl": "https://github.com"
+  }
+  </script>
   <style>
     body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 840px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #222; }
-    h1 { font-size: 2.2em; margin-bottom: 10px; }
+    h1 { font-size: 2.0em; margin-bottom: 10px; line-height: 1.25; }
     .subtitle { font-size: 1.15em; color: #555; margin-bottom: 25px; }
     .buttons { display: flex; gap: 10px; flex-wrap: wrap; margin: 20px 0; }
     .btn { padding: 12px 20px; border-radius: 6px; text-decoration: none; font-weight: bold; color: #fff; background: #2ea44f; display: inline-block; }
@@ -17,15 +29,16 @@
     .btn-lang:hover { background: #0550ae; }
     .box { background: #f6f8fa; border: 1px solid #d0d7de; border-radius: 8px; padding: 20px; margin-top: 25px; }
     pre { background: #161b22; color: #c9d1d9; padding: 15px; border-radius: 6px; overflow-x: auto; font-size: 0.9em; }
+    h3 { margin-bottom: 6px; }
   </style>
 </head>
 <body>
 
-  <h1>Bassiana VPN Rotator</h1>
-  <p class="subtitle">Automated, lightweight Windows system tray utility for continuous privacy and dynamic IP management over WireGuard tunnels — complete with instant Watchdog failover and Cloudflare WARP fallback.</p>
+  <h1>Automated WireGuard VPN Rotator &amp; Auto-Switcher for Windows</h1>
+  <p class="subtitle"><strong>Bassiana VPN Rotator</strong> is a Windows system tray utility for continuous privacy and dynamic IP rotation across WireGuard servers — featuring automatic Watchdog failover, Banking Mode IP lock, and Cloudflare WARP fallback.</p>
 
   <div class="buttons">
-    <a href="https://github.com/VPNROTATOR/vpnrotator-release/" class="btn">Download Latest Release (v38.5)</a>
+    <a href="https://github.com" class="btn">Download Latest Release for Windows</a>
   </div>
 
   <div><strong>User Guide &amp; Documentation (9 Languages):</strong></div>
@@ -43,7 +56,7 @@
 
   <div class="box">
     <h2>Live Watchdog Failover in Action</h2>
-    <p>Unlike basic VPN clients that leave your connection dead when a free WireGuard node drops, Bassiana VPN Rotator continuously monitors outbound tunnel connectivity and switches servers within seconds:</p>
+    <p>When a free or custom WireGuard peer stops passing traffic, standard clients leave your connection stalled. Bassiana VPN Rotator continuously checks real outbound connectivity and switches to a working server automatically:</p>
     <pre>[09:58:52] Successful switch: HollandFREE38 | Success: 14, Failed: 0
 [09:59:29] WATCHDOG: No outbound internet access via the VPN tunnel -> Immediate server switch.
 [09:59:36] Connecting new tunnel: wg-NL-FREE-2
@@ -53,12 +66,24 @@
   <div class="box">
     <h2>Core Features</h2>
     <ul>
-      <li><strong>Scheduled WireGuard Tunnel Rotation:</strong> Automatically rotates through your configured WireGuard endpoints at custom intervals.</li>
-      <li><strong>Zero-Downtime Watchdog:</strong> Detects stalled tunnels and triggers an immediate failover in under 10 seconds.</li>
-      <li><strong>Cloudflare WARP Fallback:</strong> Seamlessly routes traffic through WARP if all primary WireGuard peers become unreachable.</li>
-      <li><strong>Lightweight Windows System Tray App:</strong> Native background execution with minimal resource footprint.</li>
+      <li><strong>Scheduled WireGuard IP Rotation:</strong> Cycles through Free, Pro, or custom VPS WireGuard <code>.conf</code> files on your chosen schedule.</li>
+      <li><strong>Zero-Downtime Watchdog Failover:</strong> Detects frozen tunnels with no internet access and switches immediately to the next healthy node.</li>
+      <li><strong>Cloudflare WARP Fallback:</strong> Routes traffic through Cloudflare WARP automatically whenever all primary WireGuard servers are offline.</li>
+      <li><strong>Traffic-Aware Switching &amp; Banking Mode:</strong> Pauses IP rotation during heavy downloads or locks your IP during online banking sessions.</li>
+      <li><strong>Lightweight Windows Tray Utility:</strong> Runs quietly in the background with built-in leak protection and minimal memory usage.</li>
     </ul>
+  </div>
+
+  <div class="box">
+    <h2>Frequently Asked Questions</h2>
+    <h3>How can I automatically switch WireGuard servers on Windows?</h3>
+    <p>Put your WireGuard <code>.conf</code> files in your config folder and run Bassiana VPN Rotator. It sits in the Windows system tray and rotates between your configured servers at set intervals.</p>
+    <h3>What happens if a free WireGuard server stops responding?</h3>
+    <p>The Watchdog tests actual outbound internet traffic rather than just checking the WireGuard handshake. If a tunnel freezes, it flushes the dead connection and switches to a working server.</p>
+    <h3>Can Cloudflare WARP act as an automatic backup for WireGuard?</h3>
+    <p>Yes. Whenever all configured WireGuard peers become unreachable or are disabled, Bassiana VPN Rotator turns on Cloudflare WARP fallback so your connection remains protected.</p>
   </div>
 
 </body>
 </html>
+
