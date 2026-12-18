@@ -1,0 +1,19 @@
+# Bassiana VPN Rotator
+
+> Automated, lightweight Windows system tray utility for continuous privacy, dynamic IP management over WireGuard tunnels, instant Watchdog failover, Banking Mode IP lock, and Cloudflare WARP fallback.
+
+Bassiana VPN Rotator is a native Windows background tool designed to prevent dead or stalled VPN connections. Unlike standard WireGuard clients that only monitor handshakes, it actively verifies real outbound internet connectivity and automatically rotates through configured endpoints.
+
+## Core Capabilities
+
+- **Scheduled WireGuard Tunnel Rotation:** Automatically cycles through Free, Pro, or custom VPS WireGuard `.conf` files at user-defined intervals.
+- **Zero-Downtime Watchdog Failover:** Actively monitors outbound tunnel traffic and switches to a healthy server in under 10 seconds if a node stalls or drops.
+- **Cloudflare WARP Fallback:** Seamlessly routes traffic through Cloudflare WARP if all primary WireGuard peers become unreachable.
+- **Banking Mode & Leak Protection:** Locks the active IP address during sensitive sessions and includes built-in kill-switch and DNS/IP leak protection.
+- **Traffic-Aware Switching & Alerts:** Smart switching logic that avoids interrupting active high-throughput transfers, paired with optional SMTP email notifications.
+- **Lightweight System Tray Integration:** Runs natively in the Windows system tray with minimal CPU and RAM overhead.
+
+## Official Resources
+
+- [Main Download & Documentation Portal](https://github.io): Latest Windows release installer, setup instructions, and full user guide available in 9 languages (English, Hungarian, German, Spanish, Portuguese, Turkish, Russian, Polish, Czech).
+- [GitHub Repository](https://github.com): Official project releases, issue tracker, and changelog.
