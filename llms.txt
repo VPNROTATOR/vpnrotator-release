@@ -15,5 +15,5 @@ Bassiana VPN Rotator is a native Windows background tool designed to prevent dea
 
 ## Official Resources
 
-- [Main Download & Documentation Portal](https://github.io): Latest Windows release installer, setup instructions, and full user guide available in 9 languages (English, Hungarian, German, Spanish, Portuguese, Turkish, Russian, Polish, Czech).
-- [GitHub Repository](https://github.com): Official project releases, issue tracker, and changelog.
+- [Main Download & Documentation Portal](https://vpnrotator.github.io/vpnrotator-release/): Latest Windows release installer, setup instructions, and full user guide available in 9 languages (English, Hungarian, German, Spanish, Portuguese, Turkish, Russian, Polish, Czech).
+- [GitHub Repository](https://github.com/VPNROTATOR/vpnrotator-release/): Official project releases, issue tracker, and changelog.
