@@ -6,7 +6,7 @@
 [![Buy Lifetime License](buy_button.png)](https://kotya6.gumroad.com/l/dacvu)
 [![Total Downloads](https://img.shields.io/github/downloads/VPNROTATOR/vpnrotator-release/total?style=for-the-badge&color=blue)](../../releases)
 [![User Guide](https://img.shields.io/badge/Read-User%20Guide%20%26%20Help-orange?style=for-the-badge&logo=bookstack)](https://vpnrotator.github.io/vpnrotator-release/readmeEN-US.html)
-
+[![WinGet](https://img.shields.io/winget/v/Bassiana-VPN-Software.BassianaVPNRotator?style=for-the-badge&logo=windows)
 
 ### What's New in v38.5.0.0
 
