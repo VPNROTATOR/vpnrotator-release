@@ -6,7 +6,8 @@
 [![Buy Lifetime License](buy_button.png)](https://kotya6.gumroad.com/l/dacvu)
 [![Total Downloads](https://img.shields.io/github/downloads/VPNROTATOR/vpnrotator-release/total?style=for-the-badge&color=blue)](../../releases)
 [![User Guide](https://img.shields.io/badge/Read-User%20Guide%20%26%20Help-orange?style=for-the-badge&logo=bookstack)](https://vpnrotator.github.io/vpnrotator-release/readmeEN-US.html)
-**[🎉 50% OFF Launch Offer ($15) — Use code: LAUNCH50 (Click here to buy)]([https://gumroad.com](https://kotya6.gumroad.com/l/dacvu))**
+**[🎉 50% OFF Launch Offer ($15) — Use code: LAUNCH50 (Click here to buy)](https://kotya6.gumroad.com/l/dacvu)**
+
 
 
 ### What's New in v38.5.0.0
