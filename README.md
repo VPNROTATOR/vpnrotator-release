@@ -19,6 +19,8 @@ The application features built-in NAT-PMP Port Forwarding support, which automat
 * **Other P2P / File-Sharing Clients (Transmission, Deluge, etc.):** Click the **Active Port** item in the tray menu — the program copies the port number to the clipboard so you can paste it into your client.
 * **Zero IP-Leak Pro Tip:** In qBittorrent, go to `Options → Advanced → Network interface` and bind it to the WireGuard adapter so no traffic can ever leak during server rotation.
 
+<img width="811" height="486" alt="Képernyőkép 2026-12-26 103343" src="https://github.com/user-attachments/assets/d8185ee3-c7c2-4ba1-be9b-a01886b220a2" />
+
 
 
 ### What's New in v38.5.0.0
