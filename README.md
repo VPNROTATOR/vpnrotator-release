@@ -8,6 +8,8 @@
 [![User Guide](https://img.shields.io/badge/Read-User%20Guide%20%26%20Help-orange?style=for-the-badge&logo=bookstack)](https://vpnrotator.github.io/vpnrotator-release/readmeEN-US.html)
 
 
+### What's New in v39.0.0.0
+
 
 
 ### What's New in v38.5.0.0
