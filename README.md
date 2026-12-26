@@ -10,6 +10,16 @@
 
 ### What's New in v39.0.0.0
 
+🔌 PORT FORWARDING - P2P / FILE SHARING (MAXIMUM SPEED & SECURITY):
+
+The application features built-in NAT-PMP Port Forwarding support, which automatically opens and keeps the external port alive every 45 seconds through the VPN tunnel. With an open port (active mode), P2P clients can accept incoming connections, making legitimate file sharing and data transfers significantly faster and more reliable.
+
+    VPN Requirement: Works with any WireGuard VPN provider that supports standard NAT-PMP port forwarding (e.g., Proton VPN Plus P2P servers). (Note: Most free VPN servers block P2P traffic.)
+    Automatic qBittorrent Sync: Enable Port Forwarding - Torrent in the tray menu (default port: 8080). In qBittorrent, go to Tools → Options → Web UI, enable the Web User Interface, and check "Bypass authentication for clients on localhost". Your listening port will now update automatically on every server switch!
+    Other P2P / File-Sharing Clients (Transmission, Deluge, etc.): Click the Active Port item in the tray menu — the program copies the port number to the clipboard so you can paste it into your client.
+    Zero IP-Leak Pro Tip: In qBittorrent, go to Options → Advanced → Network interface and bind it to the WireGuard adapter so no traffic can ever leak during server rotation.
+
+
 
 
 ### What's New in v38.5.0.0
