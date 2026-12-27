@@ -1,0 +1,14 @@
+<svg xmlns="http://w3.org" width="286" height="28" role="img" aria-label="DOWNLOAD: LATEST RELEASE (V39.0)">
+  <title>DOWNLOAD: LATEST RELEASE (V39.0)</title>
+  <g shape-rendering="crispEdges">
+    <rect width="109" height="28" fill="#555"/>
+    <rect x="109" width="177" height="28" fill="#4c1"/>
+  </g>
+  <g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="100">
+    <svg x="9" y="7" width="14" height="14" viewBox="0 0 24 24" fill="#fff">
+      <path d="M0 3.449L9.75 2.1v9.451H0m10.949-9.602L24 0v11.4H10.949M0 12.6h9.75v9.451L0 20.699M10.949 12.6H24V24l-12.9-1.801"/>
+    </svg>
+    <text transform="scale(.1)" x="635" y="175" textLength="730" fill="#fff">DOWNLOAD</text>
+    <text transform="scale(.1)" x="1975" y="175" textLength="1530" fill="#fff" font-weight="bold">LATEST RELEASE (V39.0)</text>
+  </g>
+</svg>
