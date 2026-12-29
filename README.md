@@ -1,6 +1,6 @@
 ![Bassiana VPN Rotator](Bassiana_GitHub_Social_Preview.png)
 > [!NOTE]
-> **Upcoming Feature Preview:** While all core features (including Auto IP Rotation, Self-Healing Watchdog, Banking Mode, and Standalone WARP Backup) are already live in the current release, **Cross-Border Multi-Hop (Double Tunnel)** routing (`JP -> SG`, `NL -> DE`, `US -> CA`) is currently in final pre-release testing and will arrive in the next update.
+> **Upcoming Feature Preview:** 
 
 
 
