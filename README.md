@@ -1,4 +1,7 @@
 ![Bassiana VPN Rotator](Bassiana_GitHub_Social_Preview.png)
+> [!IMPORTANT]
+> **Upcoming Release Preview:** The Cross-Border Multi-Hop (`JP -> SG`, `NL -> DE`, `US -> CA`) and Self-Healing Watchdog engine shown above is currently in **pre-release / final testing** and will be available in the upcoming update.
+
 
 > 🌐 **Official Website & Full Documentation (9 Languages):** https://vpnrotator.github.io/vpnrotator-release/
 
