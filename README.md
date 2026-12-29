@@ -1,4 +1,4 @@
-![Bassiana VPN Rotator](Bassiana_VPN_Rotator_System_Final.png)
+![Bassiana VPN Rotator](Bassiana_GitHub_Social_Preview.png)
 
 > 🌐 **Official Website & Full Documentation (9 Languages):** https://vpnrotator.github.io/vpnrotator-release/
 
