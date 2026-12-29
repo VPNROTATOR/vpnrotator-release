@@ -1,6 +1,6 @@
 ![Bassiana VPN Rotator](Bassiana_GitHub_Social_Preview.png)
 > [!NOTE]
-> **Upcoming Feature Preview:** 
+> **Upcoming Feature Preview:** Version 40 – Pre-release phase; v40.5–v41 – Testing phase
 
 
 
