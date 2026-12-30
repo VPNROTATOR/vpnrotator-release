@@ -133,13 +133,12 @@ Older or traditional email providers also work directly with your regular email 
 * **HWID-Bound Activation:** After the trial period, a license key is required (**[Buy Lifetime License on Official Store](https://kotya6.gumroad.com/l/dacvu)** or via the *About & Registration* window). Each license key is bound to a single PC's unique Hardware ID (**HWID**).
 * **Hardware Change / Reinstall:** We understand that PC upgrades and occasional Windows reinstalls happen—free replacement keys are happily provided upon sharing your original order ID and new HWID *(within reasonable limits; frequent or recurring monthly resets cannot be covered)*.
 
-**(Click here to buy)](https://kotya6.gumroad.com/l/dacvu)**
+**[Click here to buy](https://kotya6.gumroad.com/l/dacvu)**
 
 
 
 
 ---
-
 ## Screenshots
 
 <img width="1600" height="1100" alt="Brassiana_VPN_Rotator_System_Final" src="https://github.com/user-attachments/assets/80c0b753-e8d1-4f7f-bcb6-7ce1d9c2c0ba" />
