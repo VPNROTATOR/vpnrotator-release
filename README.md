@@ -1,5 +1,7 @@
-> [!NOTE]
-> 🌐 **Official Website & Full Documentation (9 Languages):** https://vpnrotator.github.io/vpnrotator-release/
+>🌐 **Official Website & Full Documentation (9 Languages):** https://vpnrotator.github.io/vpnrotator-release/
+>
+>[!NOTE]
+> 
 >
 > **Upcoming Feature Preview:** Version 40 – Pre-release phase: ⛓️ MULTI-HOP DOUBLE VPN ⛓️
 >
