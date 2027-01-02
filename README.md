@@ -8,7 +8,7 @@
 ><img width="820" height="146" alt="log_v40" src="https://github.com/user-attachments/assets/166ef6a6-0eec-4896-b47b-1cc914473c4b" />
 >
 >[NOTE]
->**In Development:** [v40.5 – v41 – Testing phase]
+>> 🛠️ **Next Milestone:** [v40.5 – v41 – Testing phase]
 
 
 
