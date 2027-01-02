@@ -4,7 +4,7 @@
 > 
 ><img width="396" height="41" alt="Képernyőkép 2027-01-02 150708" src="https://github.com/user-attachments/assets/7456facc-24aa-4d2a-8573-c3fffb828e40" />
 > 
-> <img width="365" height="118" alt="hud_en" src="https://github.com/user-attachments/assets/20cacac7-1f0b-4d51-baec-edb626c4460e" />
+> <img width="365" height="118" alt="hud_en" src="https://github.com/user-attachments/assets/14133e3f-dcc7-4258-aac5-3f146991d22d" />
 ><img width="820" height="146" alt="log_v40" src="https://github.com/user-attachments/assets/166ef6a6-0eec-4896-b47b-1cc914473c4b" />
 
 
