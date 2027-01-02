@@ -1,4 +1,4 @@
-> 🌐 **Official Website & Full Documentation (9 Languages):** https://vpnrotator.github.io/vpnrotator-release/
+ 🌐 **Official Website & Full Documentation (9 Languages):** https://vpnrotator.github.io/vpnrotator-release/
 
 > [!NOTE]
 > 
