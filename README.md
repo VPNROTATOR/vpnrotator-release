@@ -1,6 +1,6 @@
 
 > [!NOTE]
-> **Upcoming Feature Preview:** Version 40 – Pre-release phase; [⛓️ MULTI-HOP DOUBLE VPN ⛓️]
+> **Upcoming Feature Preview:** Version 40 – Pre-release phase: [⛓️ MULTI-HOP DOUBLE VPN ⛓️]
 > v40.5 – v41 – Testing phase]
 
 
