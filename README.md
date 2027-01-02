@@ -1,6 +1,7 @@
 
 > [!NOTE]
 > **Upcoming Feature Preview:** Version 40 – Pre-release phase: [⛓️ MULTI-HOP DOUBLE VPN ⛓️]
+<img width="396" height="41" alt="Képernyőkép 2027-01-02 150708" src="https://github.com/user-attachments/assets/7456facc-24aa-4d2a-8573-c3fffb828e40" />
 > v40.5 – v41 – Testing phase]
 
 
