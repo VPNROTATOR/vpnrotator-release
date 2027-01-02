@@ -112,7 +112,7 @@ Older or traditional email providers also work directly with your regular email 
 <img width="190" height="152" alt="softpedia_100_clean" src="https://github.com/user-attachments/assets/38be5f2c-a7d6-4c7c-b337-c9f6401ac307" />
 
 
-🛡️ **[Read Official Softpedia Review (4.5/5 ⭐)](https://www.softpedia.com/get/Internet/Secure-Browsing-VPN/Bassiana-VPN-Rotator.shtml)**
+🛡️ **[Read Official Softpedia Review (4.5/5 ⭐ Editor · 4.9/5 ⭐ User Rating, 38 votes)](https://www.softpedia.com/get/Internet/Secure-Browsing-VPN/Bassiana-VPN-Rotator.shtml)**
 
 ---
 
