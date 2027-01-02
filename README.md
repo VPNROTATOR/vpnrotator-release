@@ -9,7 +9,9 @@
 > <img width="365" height="118" alt="hud_en" src="https://github.com/user-attachments/assets/14133e3f-dcc7-4258-aac5-3f146991d22d" />
 > <img width="820" height="146" alt="log_v40" src="https://github.com/user-attachments/assets/166ef6a6-0eec-4896-b47b-1cc914473c4b" />
 >
+> > [!IMPORTANT]
 > 🛠️ **Next Milestone:** [v40.5 – v41 – Testing phase]
+
 
 
 
