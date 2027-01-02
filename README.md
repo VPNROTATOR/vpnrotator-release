@@ -44,6 +44,16 @@ The application features built-in NAT-PMP Port Forwarding support, which automat
 
 <img width="416" height="258" alt="Képernyőkép 2026-12-26 103838" src="https://github.com/user-attachments/assets/81e85f7c-edb0-4040-89fc-bcb234e31124" />
 
+### 🎥 Video Walkthrough
+
+👉 **[Watch Full 7-Minute Demo Video on YouTube](https://www.youtube.com/watch?v=rvjGzi-8P5g)**
+
+
+<img width="190" height="152" alt="softpedia_100_clean" src="https://github.com/user-attachments/assets/38be5f2c-a7d6-4c7c-b337-c9f6401ac307" />
+
+
+🛡️ **[Read Official Softpedia Review (4.5/5 ⭐ Editor · 4.9/5 ⭐ User Rating, 38 votes)](https://www.softpedia.com/get/Internet/Secure-Browsing-VPN/Bassiana-VPN-Rotator.shtml)**
+
 
 
 
